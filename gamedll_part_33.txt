@@ -1,0 +1,4481 @@
+  return;
+}
+
+
+
+void FUN_10197150(void)
+
+{
+  PTR_s_blood_101e0b94 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197160(void)
+
+{
+  PTR_s_metal_101e0b98 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197170(void)
+
+{
+  PTR_s_trophy_hit_101e0b9c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197180(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0ba0,0x14,0x11,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101971a0(void)
+
+{
+  PTR_s__material_ui_icon_a_joker_mat_101e0d0c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101971b0(void)
+
+{
+  PTR_s_area_map_101e0d10 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101971c0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0d14,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101971e0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s__models_vehicles_atv_f_wheel_pmd_101e0d2c,4,4,FUN_100176e0)
+  ;
+  return;
+}
+
+
+
+void FUN_10197200(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_DAT_101e0d3c,4,4,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197220(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s__models_vehicles_atv_atv_fl_pma_101e0d4c,4,4,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197240(void)
+
+{
+  PTR_DAT_101e0d68 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197250(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0d6c,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197270(void)
+
+{
+  PTR_DAT_101e0d84 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197280(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0d88,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101972a0(void)
+
+{
+  PTR_s_blind_101e0da0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101972b0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0da4,0x14,2,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101972d0(void)
+
+{
+  PTR_DAT_101e0dcc = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101972e0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0dd0,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197300(void)
+
+{
+  PTR_s_dropable_101e0de4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197310(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0de8,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197330(void)
+
+{
+  PTR_s_horse_101a32c6_2_101e0e00 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197340(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s_horse_on_101e0ee8,8,10,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197360(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0e04,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197380(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s_mount_101e0e18,8,0x1a,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_101973a0(void)
+
+{
+  PTR_DAT_101e0f44 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101973b0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0f48,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101973d0(void)
+
+{
+  PTR_s_item_simple_101e0f84 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101973e0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s_raise_101e0f74,8,2,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197400(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0f88,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197420(void)
+
+{
+  PTR_s_scent_101e0f9c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197430(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0fa0,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197450(void)
+
+{
+  PTR_s_scope_101e0fb4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197460(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0fb8,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197480(void)
+
+{
+  PTR_s_treestand_101e0fd0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197490(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0fd4,0x14,2,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101974b0(void)
+
+{
+  PTR_s_vehicle_101e1000 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101974c0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1008,0x14,7,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101974e0(void)
+
+{
+  PTR_s_weapon_101e1098 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101974f0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e109c,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197510(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s_raise_101e10b0,8,0x16,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197530(void)
+
+{
+  PTR_s_weapon_bow_101e1184 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197540(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1188,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197560(void)
+
+{
+  PTR_s_weapon_rifle_101e119c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197570(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e11a0,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197590(void)
+
+{
+  PTR_s__material_decal_animal_shadow_ma_101e11b8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101975a0(void)
+
+{
+  PTR_s__script_particle_animal_breath_s_101e11bc = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101975b0(void)
+
+{
+  PTR_s__script_particle_animal_step_san_101e11c0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101975c0(void)
+
+{
+  PTR_s__script_particle_animal_step_dir_101e11c4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101975d0(void)
+
+{
+  PTR_s__impact_absorption_101e13a8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101975e0(void)
+
+{
+  PTR_s__travel_absorption_101e13ac = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101975f0(void)
+
+{
+  PTR_s__impact_damage_101e13b0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197600(void)
+
+{
+  PTR_s__travel_damage_101e13b4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197610(void)
+
+{
+  PTR_s__vital_101e13b8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197620(void)
+
+{
+  PTR_s__instant_101e13bc = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197630(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s_s_dirt1_101e13c0,4,0xd,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197650(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_DAT_101e13f4,4,3,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197670(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_DAT_101e1400,4,0x15,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197690(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s___aa_move___101e1458,4,0x15,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_101976b0(void)
+
+{
+  PTR_s_ai_actor_101e14ac = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101976e0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_DAT_101e11c8,0x20,0xf,FUN_100ac920);
+  return;
+}
+
+
+
+void FUN_10197700(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e14b0,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197720(void)
+
+{
+  PTR_s_ai_animal_101a4d2d_3_101e14d0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197730(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e14d4,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197750(void)
+
+{
+  PTR_DAT_101e14f4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197760(void)
+
+{
+  PTR_DAT_101e14f8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197770(void)
+
+{
+  PTR_DAT_101e14fc = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197780(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_DAT_101e1538,8,5,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_101977a0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_DAT_101e1560,4,9,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_101977c0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s_stand_101e1500,8,7,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_101977e0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_DAT_101e1590,4,9,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197800(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s_food_appetite_101e15b4,4,2,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197820(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s___aa_foodappetite___101e15bc,4,2,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197840(void)
+
+{
+  PTR_s_ai_camera_101e15d0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197850(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e15d4,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197870(void)
+
+{
+  PTR_DAT_101e15f4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197880(void)
+
+{
+  PTR_s_ai_deer_101e15f8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197890(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e15fc,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101978b0(void)
+
+{
+  PTR_s_fadeout_time_101e1610 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101978c0(void)
+
+{
+  PTR_s_attract_101e1614 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101978d0(void)
+
+{
+  PTR_s_repell_101e1618 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101978e0(void)
+
+{
+  PTR_DAT_101e161c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101978f0(void)
+
+{
+  PTR_s_sexual_101e1620 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197900(void)
+
+{
+  PTR_DAT_101e1624 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197910(void)
+
+{
+  PTR_s_species_101e1628 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197920(void)
+
+{
+  PTR_s_index_101e162c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197930(void)
+
+{
+  PTR_s_gender_101e1630 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197940(void)
+
+{
+  PTR_s_attract_type_101e1634 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197950(void)
+
+{
+  PTR_s_visual_101e1638 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197960(void)
+
+{
+  PTR_s_smell_101e163c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197970(void)
+
+{
+  PTR_s_hunter_attached_101e1640 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197980(void)
+
+{
+  PTR_s_effect_range_101e1644 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197990(void)
+
+{
+  PTR_DAT_101e1654 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101979a0(void)
+
+{
+  PTR_s_ai_in_editor_101e1664 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101979b0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1668,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101979d0(void)
+
+{
+  PTR_s_ai_in_trophy_room_101e1694 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101979e0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1698,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197a00(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s_stand_101e16b0,8,0x38,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197a20(void)
+
+{
+  PTR_s__models_weapons_bullethole_weapo_101e187c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197a30(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_DAT_101e1880,4,8,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197a50(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s_anywhere_101e18a0,4,3,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197a70(void)
+
+{
+  PTR_s_ai_simple_101e18ac = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197a80(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e18b0,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197aa0(void)
+
+{
+  PTR_s_ambient_animal_base_101e18c8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197ab0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e18d0,0x14,5,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197ad0(void)
+
+{
+  return;
+}
+
+
+
+void FUN_10197ae0(void)
+
+{
+  PTR_s_ambient_animal_bird_101a65cf_1_101e195c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197af0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1960,0x14,5,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197b10(void)
+
+{
+  PTR_s_ambient_animal_fish_101e19c4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197b20(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e19c8,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197b40(void)
+
+{
+  PTR_s_ambient_animal_fly_101e19dc = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197b50(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e19e0,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197b70(void)
+
+{
+  PTR_s_ambient_animal_quadruped_101e19f4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197b80(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e19f8,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197ba0(void)
+
+{
+  PTR_s_ambient_animals_server_101e1a10 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197bb0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1a18,0x14,6,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197bd0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s_left_antler_101e1aa8,4,2,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197bf0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_DAT_101e1ab0,4,2,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197c10(void)
+
+{
+  PTR_s_antler_desc_101e1ab8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197c20(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1ac0,0x14,9,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197c40(void)
+
+{
+  PTR_s_antler_factory_101e1b90 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197c50(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1b98,0x14,6,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197c70(void)
+
+{
+  PTR_s_antler_pair_score_101e1c28 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197c80(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1c30,0x14,5,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197ca0(void)
+
+{
+  PTR_s_antler_score_101e1cb0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197cb0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1cb8,0x14,10,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197cd0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_DAT_101e1d98,4,2,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197cf0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s_beams_101e1da0,4,4,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197d10(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s_trunk_101e1db0,4,5,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10197d30(void)
+
+{
+  PTR_s_antler_part_101e1dc4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197d40(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1dc8,0x14,3,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197d60(void)
+
+{
+  PTR_s_antler_part_atypical_101e1e1c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197d70(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1e20,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197d90(void)
+
+{
+  PTR_s_antler_part_beam_101e1e34 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197da0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1e38,0x14,2,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197dc0(void)
+
+{
+  PTR_s_antler_part_simple_101e1e60 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197dd0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1e68,0x14,4,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197df0(void)
+
+{
+  PTR_s_antler_part_typical_101e1eb8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197e00(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1ebc,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197e20(void)
+
+{
+  PTR_s_action_101e1edc = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197e30(void)
+
+{
+  PTR_s_param_101e1ee0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197e40(void)
+
+{
+  PTR_s_fade_hunter_101e1ee4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197e50(void)
+
+{
+  PTR_s_fade_enemy_101e1ee8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197e60(void)
+
+{
+  PTR_s_fade_prey_101e1eec = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197e70(void)
+
+{
+  PTR_s_fade_mate_101e1ef0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197e80(void)
+
+{
+  PTR_s_fade_partner_101e1ef4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197e90(void)
+
+{
+  PTR_s_fade_rival_101e1ef8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197ea0(void)
+
+{
+  PTR_s_fade_pain_101e1efc = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197eb0(void)
+
+{
+  PTR_s_fact_hunter_101e1f00 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197ec0(void)
+
+{
+  PTR_s_fact_enemy_101e1f04 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197ed0(void)
+
+{
+  PTR_s_fact_prey_101e1f08 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197ee0(void)
+
+{
+  PTR_s_fact_mate_101e1f0c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197ef0(void)
+
+{
+  PTR_s_fact_partner_101e1f10 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197f00(void)
+
+{
+  PTR_s_fact_rival_101e1f14 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197f10(void)
+
+{
+  PTR_s_fact_pain_101e1f18 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197f20(void)
+
+{
+  PTR_s_fact_hunter_perception_101e1f1c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197f30(void)
+
+{
+  PTR_s_fact_enemy_perception_101e1f20 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197f40(void)
+
+{
+  PTR_s_fact_prey_perception_101e1f24 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197f50(void)
+
+{
+  PTR_s_fact_mate_perception_101e1f28 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197f60(void)
+
+{
+  PTR_s_fact_partner_perception_101e1f2c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197f70(void)
+
+{
+  PTR_s_fact_rival_perception_101e1f30 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197f80(void)
+
+{
+  PTR_s_fact_pain_perception_101e1f34 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197f90(void)
+
+{
+  PTR_s_fact_call_perception_101e1f38 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197fa0(void)
+
+{
+  PTR_s_status_stress_101e1f3c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197fb0(void)
+
+{
+  PTR_s_actor_101e1f44 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197fc0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1f48,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197fe0(void)
+
+{
+  PTR_s_avatar_101e1f74 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197ff0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1f78,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198010(void)
+
+{
+  PTR_s_camera_101e1f8c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198020(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1f90,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198040(void)
+
+{
+  PTR_s_game_unit_base_101e1fbc = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198050(void)
+
+{
+  PTR_s_game_unit_101e1fd4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198060(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1fd8,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198080(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e1fc0,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101980a0(void)
+
+{
+  PTR_s_world_101e22e8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101980b0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e22f0,0x14,6,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101980d0(void)
+
+{
+  PTR_s_landscape_101e238c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101980e0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2390,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198100(void)
+
+{
+  PTR_s_landscape_chunk_piece_101e23d8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198110(void)
+
+{
+  PTR_s__material_decal_simple_mat_101a8ad5_3_101e23bc = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198120(void)
+
+{
+  PTR_s_landscape_chunk_101e23c0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198130(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e23dc,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198150(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e23c4,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198170(void)
+
+{
+  PTR_s_landscape_folder_101e2420 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198180(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2424,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101981a0(void)
+
+{
+  PTR_s_body_actor_desc_101e2450 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101981b0(void)
+
+{
+  FUN_100e2970();
+  return;
+}
+
+
+
+void FUN_101981c0(void)
+
+{
+  FUN_100e2970();
+  return;
+}
+
+
+
+void FUN_101981d0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2468,0x14,4,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101981f0(void)
+
+{
+  PTR_s_body_actor_inst_101e24b8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198200(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e24bc,0x14,2,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198220(void)
+
+{
+  PTR_s_body_desc_101e24e8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198230(void)
+
+{
+  FUN_100e2970();
+  return;
+}
+
+
+
+void FUN_10198240(void)
+
+{
+  FUN_100e2970();
+  return;
+}
+
+
+
+void FUN_10198250(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2500,0x14,7,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198270(void)
+
+{
+  PTR_s_body_inst_101e2590 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198280(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2594,0x14,2,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101982a0(void)
+
+{
+  PTR_s_flagpole_inst_101e25c0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101982b0(void)
+
+{
+  FUN_100e2970();
+  return;
+}
+
+
+
+void FUN_101982c0(void)
+
+{
+  FUN_100e2970();
+  return;
+}
+
+
+
+void FUN_101982d0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e25d8,0x14,6,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101982f0(void)
+
+{
+  PTR_s_ground_inst_101e2650 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198300(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2680,0x14,5,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198340(void)
+
+{
+  PTR_s_plant_desc_101e26e4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198350(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e26e8,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198370(void)
+
+{
+  PTR_s_plant_inst_101e2700 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198380(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2704,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101983a0(void)
+
+{
+  PTR_s_attract_area_101e2718 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101983b0(void)
+
+{
+  _eh_vector_destructor_iterator_(&DAT_101e274c,8,6,FUN_100e2970);
+  return;
+}
+
+
+
+void FUN_101983d0(void)
+
+{
+  _eh_vector_destructor_iterator_(&DAT_101e277c,8,2,FUN_100e2970);
+  return;
+}
+
+
+
+void FUN_101983f0(void)
+
+{
+  _eh_vector_destructor_iterator_(&DAT_101e278c,8,2,FUN_100e2970);
+  return;
+}
+
+
+
+void FUN_10198410(void)
+
+{
+  _eh_vector_destructor_iterator_(&DAT_101e271c,8,6,FUN_100e2970);
+  return;
+}
+
+
+
+void FUN_10198430(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e27a0,0x14,4,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198450(void)
+
+{
+  PTR_s_body_container_101e27f0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198460(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e27f4,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198480(void)
+
+{
+  PTR_s_ladder_base_101e2820 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198490(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2828,0x14,7,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101984b0(void)
+
+{
+  PTR_s_ladder_top_101e28b8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101984c0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e28c0,0x14,6,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101984e0(void)
+
+{
+  PTR_s_particle_emitter_101e2938 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101984f0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2940,0x14,8,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198510(void)
+
+{
+  PTR_s_sound_loop_101e29e0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198520(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e29e8,0x14,6,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198540(void)
+
+{
+  PTR_s_start_point_101e2a60 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198550(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2a64,0x14,2,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198570(void)
+
+{
+  FUN_100e2970();
+  return;
+}
+
+
+
+void FUN_10198580(void)
+
+{
+  PTR_s_target_101e2a90 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198590(void)
+
+{
+  FUN_100e2970();
+  return;
+}
+
+
+
+void FUN_101985a0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2aa8,0x14,5,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101985e0(void)
+
+{
+  PTR_s_ambient_loop_101e2b0c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101985f0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2b10,0x14,3,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198610(void)
+
+{
+  PTR_s_ambient_sound_101e2b68 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198620(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2b70,0x14,8,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198640(void)
+
+{
+  PTR_s_ambient_sounds_101e2c28 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198650(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2c2c,0x14,3,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198670(void)
+
+{
+  PTR_s_environment_101e2c80 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198680(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2c88,0x14,0xe,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101986a0(void)
+
+{
+  PTR_DAT_101e2db8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101986b0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2dc0,0x14,7,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101986d0(void)
+
+{
+  PTR_s_humidity_101e2e64 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101986e0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2e68,0x14,3,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198700(void)
+
+{
+  PTR_s_lightning_101e2ec0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198710(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2ec8,0x14,10,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198730(void)
+
+{
+  PTR_DAT_101e2fa8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198740(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e2fb0,0x14,0xb,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198760(void)
+
+{
+  PTR_s_scenic_music_101e3130 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198770(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e3138,0x14,6,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198790(void)
+
+{
+  PTR_s_skybox_101e31c8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101987a0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e31cc,0x14,2,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101987c0(void)
+
+{
+  PTR_DAT_101e3210 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101987d0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e3218,0x14,9,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198800(void)
+
+{
+  PTR_DAT_101e3370 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198810(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e3378,0x14,4,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198830(void)
+
+{
+  PTR_s_temperature_101e33e0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198840(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e33e4,0x14,3,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198860(void)
+
+{
+  PTR_DAT_101e3438 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198870(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e343c,0x14,3,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198890(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s___g_hd_wind0___101e3478,0xc,5,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_101988b0(void)
+
+{
+  PTR_s_grass_101aaac5_3_101e34d0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101988c0(void)
+
+{
+  PTR_s_grass_cell_101e3510 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101988d0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e3514,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101988f0(void)
+
+{
+  PTR_s_grass_property_101e3528 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198900(void)
+
+{
+  _eh_vector_destructor_iterator_(&DAT_101e3544,8,3,FUN_100e2970);
+  return;
+}
+
+
+
+void FUN_10198920(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e3560,0x14,0xc,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198940(void)
+
+{
+  PTR_s_grass_set_101e3650 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198950(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e3654,0x14,3,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198970(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e34d4,0x14,3,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198990(void)
+
+{
+  _eh_vector_destructor_iterator_(&DAT_101e352c,8,3,FUN_100e2970);
+  return;
+}
+
+
+
+void FUN_101989c0(void)
+
+{
+  PTR_s_billboard_101e3d60 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101989d0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e3d68,0x14,6,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101989f0(void)
+
+{
+  PTR_s_billboard_data_101e3df8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198a00(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e3dfc,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198a20(void)
+
+{
+  PTR_s_billboard_setup_101e3eb8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198a30(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e3ec0,0x14,5,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198a50(void)
+
+{
+  PTR_s_panel_101e3f40 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198a60(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e3f44,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10198a80(void)
+
+{
+  PTR_s_kswlibftga_101e57a8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198a90(void)
+
+{
+  PTR_s__home_controls_def_101e57ac = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198ab0(void)
+
+{
+  int iVar1;
+  int *piVar2;
+  
+  piVar2 = DAT_102d0a18;
+  if ((DAT_102d0a18 == (int *)0x0) ||
+     (iVar1 = DAT_102d0a18[10], DAT_102d0a18[10] = iVar1 + -1, iVar1 + -1 != 0)) {
+    return;
+  }
+                    // WARNING: Could not recover jumptable at 0x10198aca. Too many branches
+                    // WARNING: Treating indirect jump as call
+  (**(code **)(*piVar2 + 0x18))();
+  return;
+}
+
+
+
+void FUN_10198ad0(void)
+
+{
+  FUN_100f8980();
+  return;
+}
+
+
+
+void FUN_10198ae0(void)
+
+{
+  if (DAT_102d1228 != (undefined4 *)0x0) {
+    (**(code **)*DAT_102d1228)(1);
+  }
+  return;
+}
+
+
+
+void FUN_10198b00(void)
+
+{
+  if (DAT_102d122c != (undefined4 *)0x0) {
+    (**(code **)*DAT_102d122c)(1);
+  }
+  return;
+}
+
+
+
+void FUN_10198b20(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s___g_hour_00___101e57c0,4,0x16,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10198b40(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s___g_clock_00___101e5818,4,0x16,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10198b60(void)
+
+{
+  PTR_s_clear_101e5870 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198b70(void)
+
+{
+  PTR_s___game_name___101e5880 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198b80(void)
+
+{
+  PTR_s_trophy_room_101e5884 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198b90(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198ba0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198bb0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198bc0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198bd0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198be0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198bf0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198c00(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198c10(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198c20(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198c30(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198c40(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198c50(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198c60(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198c70(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198c80(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198c90(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198ca0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198cb0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198cc0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198cd0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198ce0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void FUN_10198cf0(void)
+
+{
+  _eh_vector_destructor_iterator_(&DAT_102d20dc,0xc,3,FUN_100aca80);
+  return;
+}
+
+
+
+void FUN_10198d10(void)
+
+{
+  FUN_10145400();
+  return;
+}
+
+
+
+void FUN_10198d20(void)
+
+{
+  FUN_10142b20();
+  return;
+}
+
+
+
+void FUN_10198d30(void)
+
+{
+  FUN_10132c10();
+  return;
+}
+
+
+
+void FUN_10198d40(void)
+
+{
+  FUN_1013f900();
+  return;
+}
+
+
+
+void FUN_10198d50(void)
+
+{
+  FUN_10139ce0();
+  return;
+}
+
+
+
+void FUN_10198d60(void)
+
+{
+  FUN_101454c0();
+  return;
+}
+
+
+
+void FUN_10198d70(void)
+
+{
+  FUN_10137dc0();
+  return;
+}
+
+
+
+void FUN_10198d80(void)
+
+{
+  FUN_10137dc0();
+  return;
+}
+
+
+
+void FUN_10198d90(void)
+
+{
+  FUN_10137dc0();
+  return;
+}
+
+
+
+void FUN_10198da0(void)
+
+{
+  FUN_10137dc0();
+  return;
+}
+
+
+
+void FUN_10198db0(void)
+
+{
+  return;
+}
+
+
+
+void FUN_10198dc0(void)
+
+{
+  PTR_s_hu4pp_model_101e5e1c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198dd0(void)
+
+{
+  PTR_s_hu4pp_light_101e5e5c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198de0(void)
+
+{
+  PTR_s_hu4pp_terrain_uv_101e5ec4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198df0(void)
+
+{
+  PTR_s_hu4pp_texture_transform_101e5edc = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198e00(void)
+
+{
+  PTR_s_hu4pp_light_modulator_101e5ef4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198e10(void)
+
+{
+  PTR_s_hu_effect_101e5f0c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198e20(void)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  
+  puVar1 = (undefined4 *)&DAT_101e5e6c;
+  iVar2 = 3;
+  do {
+    puVar1 = puVar1 + -5;
+    iVar2 = iVar2 + -1;
+    *puVar1 = 0;
+  } while (iVar2 != 0);
+  return;
+}
+
+
+
+void FUN_10198e40(void)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  
+  puVar1 = (undefined4 *)&DAT_101e5ed4;
+  iVar2 = 5;
+  do {
+    puVar1 = puVar1 + -5;
+    iVar2 = iVar2 + -1;
+    *puVar1 = 0;
+  } while (iVar2 != 0);
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10198e60(void)
+
+{
+  _DAT_101e5ed8 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10198e70(void)
+
+{
+  _DAT_101e5ef0 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10198e80(void)
+
+{
+  _DAT_101e5f08 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10198e90(void)
+
+{
+  _DAT_101e5f20 = 0;
+  return;
+}
+
+
+
+void FUN_10198ea0(void)
+
+{
+  PTR_s_hu_dif_101e5fc0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198eb0(void)
+
+{
+  PTR_s_hu_dif_pass_101e5fd8 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10198ec0(void)
+
+{
+  _DAT_101e5fd4 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10198ed0(void)
+
+{
+  _DAT_101e5fec = 0;
+  return;
+}
+
+
+
+void FUN_10198ee0(void)
+
+{
+  PTR_s_hu_dif_opac_101e5ffc = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198ef0(void)
+
+{
+  PTR_s_hu_dif_opac_pass_101e6014 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198f00(void)
+
+{
+  PTR_s_hu_dif_opac_tm0_pass_101e602c = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10198f10(void)
+
+{
+  _DAT_101e6010 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10198f20(void)
+
+{
+  _DAT_101e6028 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10198f30(void)
+
+{
+  _DAT_101e6040 = 0;
+  return;
+}
+
+
+
+void FUN_10198f40(void)
+
+{
+  PTR_s_hu_water_pass_101e6050 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198f50(void)
+
+{
+  PTR_s_hu_water_101e6088 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10198f60(void)
+
+{
+  _DAT_101e6064 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10198f70(void)
+
+{
+  _DAT_101e609c = 0;
+  return;
+}
+
+
+
+void FUN_10198f80(void)
+
+{
+  PTR_s_hu_terrain_101e60ac = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198f90(void)
+
+{
+  PTR_s_hu_terrain_pass_shared_101e60c4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198fa0(void)
+
+{
+  PTR_s_hu_terrain_single_1l_pass_101e60dc = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198fb0(void)
+
+{
+  PTR_s_hu_terrain_single_2l_pass_101e60f4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198fc0(void)
+
+{
+  PTR_s_hu_terrain_single_3l_pass_101e610c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198fd0(void)
+
+{
+  PTR_s_hu_terrain_multi_1p_pass_101e6124 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198fe0(void)
+
+{
+  PTR_s_hu_terrain_multi_2p_pass_101e613c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10198ff0(void)
+
+{
+  PTR_s_hu_terrain_multi_3p_pass_101e6154 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199000(void)
+
+{
+  _DAT_101e60c0 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199010(void)
+
+{
+  _DAT_101e60d8 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199020(void)
+
+{
+  _DAT_101e60f0 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199030(void)
+
+{
+  _DAT_101e6108 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199040(void)
+
+{
+  _DAT_101e6120 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199050(void)
+
+{
+  _DAT_101e6138 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199060(void)
+
+{
+  _DAT_101e6150 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199070(void)
+
+{
+  _DAT_101e6168 = 0;
+  return;
+}
+
+
+
+void FUN_10199080(void)
+
+{
+  PTR_s_hu_untextured_101e6178 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10199090(void)
+
+{
+  PTR_s_hu_untextured_pass_101e6190 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101990a0(void)
+
+{
+  _DAT_101e618c = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101990b0(void)
+
+{
+  _DAT_101e61a4 = 0;
+  return;
+}
+
+
+
+void FUN_101990c0(void)
+
+{
+  PTR_s_hu_dif_spec_nm_offs_env_101e61b4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101990d0(void)
+
+{
+  PTR_s_hu_dif_spec_nm_offs_env_pass_101e61cc = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101990e0(void)
+
+{
+  PTR_s_hu_dif_spec_nm_offs_no_env_pass_101e61e4 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101990f0(void)
+
+{
+  _DAT_101e61c8 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199100(void)
+
+{
+  _DAT_101e61e0 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199110(void)
+
+{
+  _DAT_101e61f8 = 0;
+  return;
+}
+
+
+
+void FUN_10199120(void)
+
+{
+  PTR_s_hu_dif_spec_nm_env_101e6208 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10199130(void)
+
+{
+  PTR_s_hu_dif_spec_nm_env_pass_101e6220 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199140(void)
+
+{
+  _DAT_101e621c = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199150(void)
+
+{
+  _DAT_101e6234 = 0;
+  return;
+}
+
+
+
+void FUN_10199160(void)
+
+{
+  PTR_s_hu_dif_spec_nm_offs_101e6244 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10199170(void)
+
+{
+  PTR_s_hu_dif_spec_nm_offs_pass_101e625c = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199180(void)
+
+{
+  _DAT_101e6258 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199190(void)
+
+{
+  _DAT_101e6270 = 0;
+  return;
+}
+
+
+
+void FUN_101991a0(void)
+
+{
+  PTR_s_hu_dif_spec_nm_101e6280 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101991b0(void)
+
+{
+  PTR_s_hu_dif_spec_nm_pass_101e6298 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101991c0(void)
+
+{
+  _DAT_101e6294 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101991d0(void)
+
+{
+  _DAT_101e62ac = 0;
+  return;
+}
+
+
+
+void FUN_101991e0(void)
+
+{
+  PTR_s_hu_dif_nm_offs_101e62bc = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101991f0(void)
+
+{
+  PTR_s_hu_dif_nm_offs_pass_101e62d4 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199200(void)
+
+{
+  _DAT_101e62d0 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199210(void)
+
+{
+  _DAT_101e62e8 = 0;
+  return;
+}
+
+
+
+void FUN_10199220(void)
+
+{
+  PTR_s_hu_dif_nm_101e62f8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10199230(void)
+
+{
+  PTR_s_hu_dif_nm_pass_101e6310 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199240(void)
+
+{
+  _DAT_101e630c = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199250(void)
+
+{
+  _DAT_101e6324 = 0;
+  return;
+}
+
+
+
+void FUN_10199260(void)
+
+{
+  PTR_s_hu_dif_opac_attn_101e6358 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10199270(void)
+
+{
+  PTR_s_hu_dif_opac_attn_pass_101e6370 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199280(void)
+
+{
+  _DAT_101e636c = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199290(void)
+
+{
+  _DAT_101e6384 = 0;
+  return;
+}
+
+
+
+void FUN_101992a0(void)
+
+{
+  PTR_s_hu_dif_spec_env_101e6394 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101992b0(void)
+
+{
+  PTR_s_hu_dif_spec_env_pass_101e63ac = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101992c0(void)
+
+{
+  PTR_s_hu_dif_spec_no_env_pass_101e63c4 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101992d0(void)
+
+{
+  _DAT_101e63a8 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101992e0(void)
+
+{
+  _DAT_101e63c0 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101992f0(void)
+
+{
+  _DAT_101e63d8 = 0;
+  return;
+}
+
+
+
+void FUN_10199300(void)
+
+{
+  PTR_s_hu_dif_spec_101e63e8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10199310(void)
+
+{
+  PTR_s_hu_dif_spec_pass_101e6400 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199320(void)
+
+{
+  _DAT_101e63fc = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199330(void)
+
+{
+  _DAT_101e6414 = 0;
+  return;
+}
+
+
+
+void FUN_10199340(void)
+
+{
+  PTR_s_hu_effect_pass_101e6424 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199350(void)
+
+{
+  _DAT_101e6438 = 0;
+  return;
+}
+
+
+
+void FUN_10199360(void)
+
+{
+  PTR_s_particle_set_101e647c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10199370(void)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  
+  puVar1 = (undefined4 *)&DAT_101e64b8;
+  iVar2 = 2;
+  do {
+    puVar1 = puVar1 + -5;
+    iVar2 = iVar2 + -1;
+    *puVar1 = 0;
+  } while (iVar2 != 0);
+  return;
+}
+
+
+
+void FUN_10199390(void)
+
+{
+  PTR_s_particle_gen_101e64a8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101993a0(void)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  
+  puVar1 = (undefined4 *)&DAT_101e6664;
+  iVar2 = 0x15;
+  do {
+    puVar1 = puVar1 + -5;
+    iVar2 = iVar2 + -1;
+    *puVar1 = 0;
+  } while (iVar2 != 0);
+  return;
+}
+
+
+
+void FUN_101993c0(void)
+
+{
+                    // WARNING: Could not recover jumptable at 0x101993c5. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::resource_loader_t::~resource_loader_t((resource_loader_t *)&PTR_PTR_101e67e8);
+  return;
+}
+
+
+
+void FUN_101993d0(void)
+
+{
+  PTR_DAT_101e67d0 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101993e0(void)
+
+{
+  _DAT_101e67e4 = 0;
+  return;
+}
+
+
+
+void FUN_101993f0(void)
+
+{
+  PTR_s_tree_leaf_base_101e67f8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10199400(void)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  
+  puVar1 = (undefined4 *)&DAT_101e6834;
+  iVar2 = 2;
+  do {
+    puVar1 = puVar1 + -5;
+    iVar2 = iVar2 + -1;
+    *puVar1 = 0;
+  } while (iVar2 != 0);
+  return;
+}
+
+
+
+void FUN_10199420(void)
+
+{
+  PTR_s_gamesup_resource_101e6824 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199430(void)
+
+{
+  _DAT_101e6838 = 0;
+  return;
+}
+
+
+
+void FUN_10199440(void)
+
+{
+  PTR_s_phys_info_101e686c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10199450(void)
+
+{
+  DAT_101e6d70 = 0;
+  PTR_DAT_101e6d6c = (undefined *)0x0;
+  PTR_PTR_101e6d68 = (undefined *)&PTR_LAB_101a88cc;
+  return;
+}
+
+
+
+void FUN_10199470(void)
+
+{
+  PTR_s_dry_pass_101e6dc4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10199480(void)
+
+{
+  PTR_DAT_101e6ddc = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199490(void)
+
+{
+  _DAT_101e6df0 = 0;
+  return;
+}
+
+
+
+void FUN_101994a0(void)
+
+{
+  PTR_s_drypp_texprojection_101e6df4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101994b0(void)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  
+  puVar1 = (undefined4 *)&DAT_101e6e30;
+  iVar2 = 2;
+  do {
+    puVar1 = puVar1 + -5;
+    iVar2 = iVar2 + -1;
+    *puVar1 = 0;
+  } while (iVar2 != 0);
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101994d0(void)
+
+{
+  _DAT_101e6dd8 = 0;
+  return;
+}
+
+
+
+void FUN_101994e0(void)
+
+{
+                    // WARNING: Could not recover jumptable at 0x101994e5. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::bmem_manager_t::~bmem_manager_t((bmem_manager_t *)&DAT_102d39fc);
+  return;
+}
+
+
+
+void FUN_101994f0(void)
+
+{
+  PTR_s_pba_proc_101e6ed0 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199500(void)
+
+{
+  _DAT_101e6ee4 = 0;
+  return;
+}
+
+
+
+void FUN_10199510(void)
+
+{
+  PTR_s_pba_inst_101e6f0c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10199520(void)
+
+{
+                    // WARNING: Could not recover jumptable at 0x10199525. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::bmem_manager_t::~bmem_manager_t((bmem_manager_t *)&DAT_102d3a18);
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199530(void)
+
+{
+  _DAT_101e6f20 = 0;
+  return;
+}
+
+
+
+void FUN_10199540(void)
+
+{
+  PTR_DAT_101e6f54 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10199550(void)
+
+{
+                    // WARNING: Could not recover jumptable at 0x10199555. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::resource_loader_t::~resource_loader_t((resource_loader_t *)&DAT_102d3a2c);
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199560(void)
+
+{
+  _DAT_101e6f68 = 0;
+  return;
+}
+
+
+
+void FUN_10199570(void)
+
+{
+                    // WARNING: Could not recover jumptable at 0x10199575. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::vptrhash_t::~vptrhash_t((vptrhash_t *)&DAT_102dc0e0);
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199580(void)
+
+{
+  _DAT_102dc170 = &PTR_FUN_1019ad98;
+  if (DAT_102dc174 != *(int *)NUL_CHAR_exref) {
+    (**(code **)p3core_system_delete_vector_exref)(DAT_102dc174);
+  }
+  _DAT_102dc170 = &PTR_LAB_1019ad14;
+  DAT_102dc174 = 0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101995c0(void)
+
+{
+  _DAT_102dc248 = &PTR_FUN_1019ad98;
+  if (DAT_102dc24c != *(int *)NUL_CHAR_exref) {
+    (**(code **)p3core_system_delete_vector_exref)(DAT_102dc24c);
+  }
+  _DAT_102dc248 = &PTR_LAB_1019ad14;
+  DAT_102dc24c = 0;
+  return;
+}
+
+
+
+void FUN_10199600(void)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  
+  iVar2 = 10;
+  puVar1 = (undefined4 *)&DAT_102dc250;
+  do {
+    puVar1[-6] = &PTR_FUN_1019ad98;
+    if (puVar1[-5] != *(int *)NUL_CHAR_exref) {
+      (**(code **)p3core_system_delete_vector_exref)(puVar1[-5]);
+    }
+    iVar2 = iVar2 + -1;
+    puVar1[-6] = &PTR_LAB_1019ad14;
+    puVar1[-5] = 0;
+    puVar1 = puVar1 + -5;
+  } while (iVar2 != 0);
+  return;
+}
+
+
+
+void FUN_10199650(void)
+
+{
+  return;
+}
+
+
+
+void FUN_10199660(void)
+
+{
+  return;
+}
+
+
+
+void FUN_10199670(void)
+
+{
+  return;
+}
+
+
+
+void FUN_10199680(void)
+
+{
+  return;
+}
+
+
+
+void FUN_10199690(void)
+
+{
+  return;
+}
+
+
+
+void FUN_101996a0(void)
+
+{
+  return;
+}
+
+
+
+void FUN_101996b0(void)
+
+{
+  return;
+}
+
+
+
+void FUN_101996c0(void)
+
+{
+                    // WARNING: Could not recover jumptable at 0x101996c5. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::bmem_manager_t::~bmem_manager_t((bmem_manager_t *)&DAT_102e0598);
+  return;
+}
+
+
+
+void FUN_101996d0(void)
+
+{
+  PTR_DAT_101e92cc = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101996e0(void)
+
+{
+  PTR_DAT_101e92d0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101996f0(void)
+
+{
+  PTR_s_model_duplicate_101e9870 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199700(void)
+
+{
+  _DAT_101e9884 = 0;
+  return;
+}
+
+
+
+void FUN_10199710(void)
+
+{
+  PTR_s_model_inst_101e9894 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199720(void)
+
+{
+  _DAT_101e98a8 = 0;
+  return;
+}
+
+
+
+void FUN_10199730(void)
+
+{
+  PTR_s_model_object_101e9ae4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10199740(void)
+
+{
+  undefined **ppuVar1;
+  int iVar2;
+  
+  ppuVar1 = &PTR_DAT_101e9b34;
+  iVar2 = 3;
+  do {
+    ppuVar1 = ppuVar1 + -5;
+    iVar2 = iVar2 + -1;
+    *ppuVar1 = (undefined *)0x0;
+  } while (iVar2 != 0);
+  return;
+}
+
+
+
+void FUN_10199760(void)
+
+{
+                    // WARNING: Could not recover jumptable at 0x10199765. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::resource_loader_t::~resource_loader_t((resource_loader_t *)&PTR_PTR_101e9b30);
+  return;
+}
+
+
+
+void FUN_10199770(void)
+
+{
+                    // WARNING: Could not recover jumptable at 0x10199775. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::resource_loader_t::~resource_loader_t((resource_loader_t *)&PTR_PTR_101e9b40);
+  return;
+}
+
+
+
+void FUN_10199780(void)
+
+{
+                    // WARNING: Could not recover jumptable at 0x10199785. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::resource_loader_t::~resource_loader_t((resource_loader_t *)&PTR_PTR_101e9b50);
+  return;
+}
+
+
+
+void FUN_10199790(void)
+
+{
+  PTR_s_model_geom_101e9b6c = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101997a0(void)
+
+{
+  _DAT_101e9b80 = 0;
+  return;
+}
+
+
+
+void FUN_101997b0(void)
+
+{
+  PTR_s_model_desc_101e9bb4 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101997c0(void)
+
+{
+  _DAT_101e9bc8 = 0;
+  return;
+}
+
+
+
+void FUN_101997d0(void)
+
+{
+  PTR_s_model_template_101e9bfc = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101997e0(void)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  
+  puVar1 = (undefined4 *)&DAT_101e9c88;
+  iVar2 = 6;
+  do {
+    puVar1 = puVar1 + -5;
+    iVar2 = iVar2 + -1;
+    *puVar1 = 0;
+  } while (iVar2 != 0);
+  return;
+}
+
+
+
+void FUN_10199800(void)
+
+{
+  PTR_s_model_hookup_101e9c90 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199810(void)
+
+{
+  _DAT_101e9ca4 = 0;
+  return;
+}
+
+
+
+void FUN_10199820(void)
+
+{
+  PTR_s_model_coll_101e9ccc = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199830(void)
+
+{
+  _DAT_101e9ce0 = 0;
+  return;
+}
+
+
+
+void FUN_10199840(void)
+
+{
+  PTR_s_model_anim_101e9d08 = (undefined *)0x0;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10199850(void)
+
+{
+  _DAT_101e9d1c = 0;
+  return;
+}
+
+

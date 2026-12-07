@@ -1,0 +1,10000 @@
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101881e0(void)
+
+{
+  FUN_100d03a0();
+  return;
+}
+
+
+
+void Unwind_101881e8(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188200(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188220(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188240(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188260(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188280(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101882a0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101882a8(void)
+
+{
+  FUN_100d7a70();
+  return;
+}
+
+
+
+void Unwind_101882b0(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_101882b8(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_101882c0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101882c8(void)
+
+{
+  FUN_100d7a70();
+  return;
+}
+
+
+
+void Unwind_101882d0(void)
+
+{
+  FUN_1000f1f0();
+  return;
+}
+
+
+
+void Unwind_101882d8(void)
+
+{
+  FUN_100d2db0();
+  return;
+}
+
+
+
+void Unwind_101882e0(void)
+
+{
+  FUN_1000f130();
+  return;
+}
+
+
+
+void Unwind_101882e8(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_101882f0(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_101882f8(void)
+
+{
+  FUN_100f8980();
+  return;
+}
+
+
+
+void Unwind_10188300(void)
+
+{
+  FUN_100d2db0();
+  return;
+}
+
+
+
+void Unwind_10188308(void)
+
+{
+  FUN_1000f130();
+  return;
+}
+
+
+
+void Unwind_10188320(void)
+
+{
+  FUN_100d03e0();
+  return;
+}
+
+
+
+void Unwind_10188328(void)
+
+{
+  FUN_100ff680();
+  return;
+}
+
+
+
+void Unwind_10188333(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_1018833e(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188349(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188354(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_1018835f(void)
+
+{
+  FUN_100074f0();
+  return;
+}
+
+
+
+void Unwind_1018836a(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188390(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_101883b0(void)
+
+{
+  FUN_100d03e0();
+  return;
+}
+
+
+
+void Unwind_101883b8(void)
+
+{
+  int unaff_EBP;
+  
+  if (*(int *)(unaff_EBP + -0x10) == 0) {
+    *(undefined4 *)(unaff_EBP + -0x14) = 0;
+  }
+  else {
+    *(int *)(unaff_EBP + -0x14) = *(int *)(unaff_EBP + -0x10) + 0x20;
+  }
+  FUN_100ff680();
+  return;
+}
+
+
+
+void Unwind_101883df(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_101883ea(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_101883f5(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188400(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_1018840b(void)
+
+{
+  FUN_100074f0();
+  return;
+}
+
+
+
+void Unwind_10188416(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188430(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188438(void)
+
+{
+  thunk_FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188442(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018844a(void)
+
+{
+  thunk_FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188454(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018845c(void)
+
+{
+  thunk_FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188466(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018846e(void)
+
+{
+  thunk_FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188478(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188480(void)
+
+{
+  thunk_FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_1018848a(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188492(void)
+
+{
+  thunk_FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_1018849c(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101884a4(void)
+
+{
+  thunk_FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_101884ae(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101884c0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101884e0(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x101884e3. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_101884e9(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188500(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188520(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188540(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188560(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10188563. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188569(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188580(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_101885a0(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_101885c0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101885e0(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_10188600(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_10188620(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10188623. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188629(void)
+
+{
+  FUN_100e5ce0();
+  return;
+}
+
+
+
+void Unwind_10188640(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188660(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188680(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10188683. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188689(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188694(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_1018869f(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_101886aa(void)
+
+{
+  FUN_100e6660();
+  return;
+}
+
+
+
+void Unwind_101886b5(void)
+
+{
+  FUN_100e6660();
+  return;
+}
+
+
+
+void Unwind_101886c0(void)
+
+{
+  FUN_100e6660();
+  return;
+}
+
+
+
+void Unwind_101886cb(void)
+
+{
+  FUN_100e6660();
+  return;
+}
+
+
+
+void Unwind_101886d6(void)
+
+{
+  FUN_100e6660();
+  return;
+}
+
+
+
+void Unwind_101886e1(void)
+
+{
+  FUN_100e6660();
+  return;
+}
+
+
+
+void Unwind_101886ec(void)
+
+{
+  FUN_100e6660();
+  return;
+}
+
+
+
+void Unwind_101886f7(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188702(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188720(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188740(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188748(void)
+
+{
+  int unaff_EBP;
+  
+  if ((*(uint *)(unaff_EBP + -0x18) & 1) == 0) {
+    return;
+  }
+  *(uint *)(unaff_EBP + -0x18) = *(uint *)(unaff_EBP + -0x18) & 0xfffffffe;
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188770(void)
+
+{
+  FUN_10037ab0();
+  return;
+}
+
+
+
+void Unwind_10188778(void)
+
+{
+  int unaff_EBP;
+  
+  if ((*(uint *)(unaff_EBP + -0x78) & 1) == 0) {
+    return;
+  }
+  *(uint *)(unaff_EBP + -0x78) = *(uint *)(unaff_EBP + -0x78) & 0xfffffffe;
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188791(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10188794. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_load_t::~unit_load_t((unit_load_t *)(unaff_EBP + -100));
+  return;
+}
+
+
+
+void Unwind_1018879a(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_101887b0(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_101887d0(void)
+
+{
+  FUN_10037ab0();
+  return;
+}
+
+
+
+void Unwind_101887d8(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101887e0(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_101887e8(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_101887f0(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_101887f8(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188810(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188830(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188850(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188870(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10188873. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188890(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_101888b0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101888d0(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_101888f0(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x101888f3. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_101888f9(void)
+
+{
+  FUN_10001ae0();
+  return;
+}
+
+
+
+void Unwind_10188910(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188930(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188938(void)
+
+{
+  FUN_100e7fb0();
+  return;
+}
+
+
+
+void Unwind_10188950(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188970(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188990(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_101889b0(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x101889b3. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_101889b9(void)
+
+{
+  FUN_100d7a70();
+  return;
+}
+
+
+
+void Unwind_101889c4(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_101889cf(void)
+
+{
+  FUN_100e92e0();
+  return;
+}
+
+
+
+void Unwind_101889dd(void)
+
+{
+  FUN_100e8ba0();
+  return;
+}
+
+
+
+void Unwind_101889eb(void)
+
+{
+  FUN_100e8ba0();
+  return;
+}
+
+
+
+void Unwind_101889f9(void)
+
+{
+  FUN_10037ab0();
+  return;
+}
+
+
+
+void Unwind_10188a20(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188a40(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188a60(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10188a63. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188a69(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188a74(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188a7f(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188a8a(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188a95(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188aa0(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188aab(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188ab6(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188ac1(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188acc(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188af0(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188af8(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188b00(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188b08(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188b10(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188b30(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188b50(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188b70(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188b78(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188b80(void)
+
+{
+  FUN_1000f1f0();
+  return;
+}
+
+
+
+void Unwind_10188ba0(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188bc0(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10188bc3. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188bc9(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188bd4(void)
+
+{
+  FUN_100d7a70();
+  return;
+}
+
+
+
+void Unwind_10188bdf(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188bea(void)
+
+{
+  FUN_100074f0();
+  return;
+}
+
+
+
+void Unwind_10188bf5(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188c00(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188c0b(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188c20(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188c40(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_10188c60(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10188c63. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188c69(void)
+
+{
+  FUN_100d7a70();
+  return;
+}
+
+
+
+void Unwind_10188c74(void)
+
+{
+  FUN_100eb390();
+  return;
+}
+
+
+
+void Unwind_10188c7f(void)
+
+{
+  FUN_100e8ba0();
+  return;
+}
+
+
+
+void Unwind_10188c8d(void)
+
+{
+  FUN_100e8ba0();
+  return;
+}
+
+
+
+void Unwind_10188c9b(void)
+
+{
+  FUN_100eb770();
+  return;
+}
+
+
+
+void Unwind_10188ca9(void)
+
+{
+  FUN_100eb790();
+  return;
+}
+
+
+
+void Unwind_10188cd0(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10188cd3. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188cd9(void)
+
+{
+  FUN_100d7a70();
+  return;
+}
+
+
+
+void Unwind_10188ce4(void)
+
+{
+  FUN_100eb390();
+  return;
+}
+
+
+
+void Unwind_10188cef(void)
+
+{
+  FUN_100e8ba0();
+  return;
+}
+
+
+
+void Unwind_10188cfd(void)
+
+{
+  FUN_100e8ba0();
+  return;
+}
+
+
+
+void Unwind_10188d0b(void)
+
+{
+  FUN_100eb770();
+  return;
+}
+
+
+
+void Unwind_10188d19(void)
+
+{
+  FUN_100eb790();
+  return;
+}
+
+
+
+void Unwind_10188d27(void)
+
+{
+  FUN_10037ab0();
+  return;
+}
+
+
+
+void Unwind_10188d40(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188d60(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188d80(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10188d83. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188d89(void)
+
+{
+  FUN_1008d480();
+  return;
+}
+
+
+
+void Unwind_10188d94(void)
+
+{
+  FUN_1008d480();
+  return;
+}
+
+
+
+void Unwind_10188d9f(void)
+
+{
+  FUN_1008d480();
+  return;
+}
+
+
+
+void Unwind_10188daa(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188db8(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188dd0(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10188dd3. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188dd9(void)
+
+{
+  FUN_1008d480();
+  return;
+}
+
+
+
+void Unwind_10188de4(void)
+
+{
+  FUN_1008d480();
+  return;
+}
+
+
+
+void Unwind_10188def(void)
+
+{
+  FUN_1008d480();
+  return;
+}
+
+
+
+void Unwind_10188dfa(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188e08(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188e16(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188e30(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188e50(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188e58(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188e60(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10188e68(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188e80(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188ea0(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10188ea3. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188ec0(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188ee0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188f00(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10188f03. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188f20(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188f40(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10188f60(void)
+
+{
+  FUN_100d7a70();
+  return;
+}
+
+
+
+void Unwind_10188f80(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10188f83. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10188f89(void)
+
+{
+  FUN_100e6660();
+  return;
+}
+
+
+
+void Unwind_10188f94(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10188fb0(void)
+
+{
+  FUN_100d7a70();
+  return;
+}
+
+
+
+void Unwind_10188fd0(void)
+
+{
+  FUN_100edfe0();
+  return;
+}
+
+
+
+void Unwind_10188ff0(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_10189010(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_10189030(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10189050(void)
+
+{
+  FUN_100edfd0();
+  return;
+}
+
+
+
+void Unwind_10189058(void)
+
+{
+  FUN_1008ede0();
+  return;
+}
+
+
+
+void Unwind_10189070(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_10189090(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10189093. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10189099(void)
+
+{
+  FUN_100efa40();
+  return;
+}
+
+
+
+void Unwind_101890a4(void)
+
+{
+  FUN_100ef060();
+  return;
+}
+
+
+
+void Unwind_101890c0(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_101890e0(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_10189100(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_10189120(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_10189140(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_100012d0(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10189160(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10189163. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10189169(void)
+
+{
+  FUN_100effa0();
+  return;
+}
+
+
+
+void Unwind_10189174(void)
+
+{
+  FUN_100f0050();
+  return;
+}
+
+
+
+void Unwind_1018917f(void)
+
+{
+  FUN_100d47e0();
+  return;
+}
+
+
+
+void Unwind_1018918a(void)
+
+{
+  FUN_100ef7c0();
+  return;
+}
+
+
+
+void Unwind_10189195(void)
+
+{
+  FUN_100074f0();
+  return;
+}
+
+
+
+void Unwind_101891b0(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x101891b3. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_101891b9(void)
+
+{
+  FUN_100effa0();
+  return;
+}
+
+
+
+void Unwind_101891c4(void)
+
+{
+  FUN_100f0050();
+  return;
+}
+
+
+
+void Unwind_101891cf(void)
+
+{
+  FUN_100d47e0();
+  return;
+}
+
+
+
+void Unwind_101891da(void)
+
+{
+  FUN_100ef7c0();
+  return;
+}
+
+
+
+void Unwind_101891f0(void)
+
+{
+  FUN_100eeac0();
+  return;
+}
+
+
+
+void Unwind_10189210(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10189213. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10189219(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10189230(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10189250(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10189270(void)
+
+{
+  FUN_100e6660();
+  return;
+}
+
+
+
+void Unwind_10189278(void)
+
+{
+  FUN_100f08c0();
+  return;
+}
+
+
+
+void Unwind_10189290(void)
+
+{
+  FUN_100e6660();
+  return;
+}
+
+
+
+void Unwind_101892b0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101892d0(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_101892f0(void)
+
+{
+  FUN_100f2a90();
+  return;
+}
+
+
+
+void Unwind_101892f8(void)
+
+{
+  FUN_10093280();
+  return;
+}
+
+
+
+void Unwind_10189310(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_10189330(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10189350(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10189358(void)
+
+{
+  FUN_100f2d20();
+  return;
+}
+
+
+
+void Unwind_10189363(void)
+
+{
+  FUN_100f2be0();
+  return;
+}
+
+
+
+void Unwind_10189380(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189388(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101893a0(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_101893c0(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_101893c8(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + 4));
+  return;
+}
+
+
+
+void Unwind_101893d3(void)
+
+{
+  FUN_10037ab0();
+  return;
+}
+
+
+
+void Unwind_101893db(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_101893e3(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10189400(void)
+
+{
+  FUN_100064d0();
+  return;
+}
+
+
+
+void Unwind_1018940b(void)
+
+{
+  FUN_10007b30();
+  return;
+}
+
+
+
+void Unwind_10189419(void)
+
+{
+  FUN_100074f0();
+  return;
+}
+
+
+
+void Unwind_10189427(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10189435(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018943d(void)
+
+{
+  FUN_10002f70();
+  return;
+}
+
+
+
+void Unwind_10189448(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_10189450(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189458(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189460(void)
+
+{
+  FUN_100d7a70();
+  return;
+}
+
+
+
+void Unwind_1018946b(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189473(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018947b(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189486(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10189491(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189499(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101894a4(void)
+
+{
+  FUN_100ac920();
+  return;
+}
+
+
+
+void Unwind_101894ac(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101894b7(void)
+
+{
+  FUN_100ac920();
+  return;
+}
+
+
+
+void Unwind_101894bf(void)
+
+{
+  FUN_100ae410();
+  return;
+}
+
+
+
+void Unwind_101894c7(void)
+
+{
+  FUN_100ae410();
+  return;
+}
+
+
+
+void Unwind_101894cf(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_101894d7(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101894f0(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_10189510(void)
+
+{
+  FUN_100f7380();
+  return;
+}
+
+
+
+void Unwind_10189518(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_10189520(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_10189528(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189540(void)
+
+{
+  FUN_10037ab0();
+  return;
+}
+
+
+
+void Unwind_10189560(void)
+
+{
+  FUN_10151ae0();
+  return;
+}
+
+
+
+void Unwind_10189568(void)
+
+{
+  FUN_10093280();
+  return;
+}
+
+
+
+void Unwind_10189573(void)
+
+{
+  FUN_100f2b40();
+  return;
+}
+
+
+
+void Unwind_1018957e(void)
+
+{
+  FUN_100ef190();
+  return;
+}
+
+
+
+void Unwind_101895a0(void)
+
+{
+  FUN_10037ab0();
+  return;
+}
+
+
+
+void Unwind_101895c0(void)
+
+{
+  FUN_10093280();
+  return;
+}
+
+
+
+void Unwind_101895c8(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_101895e0(void)
+
+{
+  FUN_100f7c80();
+  return;
+}
+
+
+
+void Unwind_10189600(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10189608(void)
+
+{
+  int unaff_EBP;
+  
+  if ((*(uint *)(unaff_EBP + -0x10) & 1) == 0) {
+    return;
+  }
+  *(uint *)(unaff_EBP + -0x10) = *(uint *)(unaff_EBP + -0x10) & 0xfffffffe;
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10189630(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10189638(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_10189640(void)
+
+{
+  FUN_100f8980();
+  return;
+}
+
+
+
+void Unwind_10189660(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10189680(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_101896a0(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x101896a3. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_101896a9(void)
+
+{
+  FUN_100d7a70();
+  return;
+}
+
+
+
+void Unwind_101896b4(void)
+
+{
+  FUN_100f9b70();
+  return;
+}
+
+
+
+void Unwind_101896bf(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_101896ca(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_101896d5(void)
+
+{
+  FUN_1008c150();
+  return;
+}
+
+
+
+void Unwind_101896e0(void)
+
+{
+  FUN_10093280();
+  return;
+}
+
+
+
+void Unwind_10189700(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10189720(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189740(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_10189760(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10189780(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10189783. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10189789(void)
+
+{
+  FUN_10093280();
+  return;
+}
+
+
+
+void Unwind_10189794(void)
+
+{
+  FUN_100f2b40();
+  return;
+}
+
+
+
+void Unwind_1018979f(void)
+
+{
+  FUN_100f9fe0();
+  return;
+}
+
+
+
+void Unwind_101897c0(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_101897e0(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x101897e3. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_101897e9(void)
+
+{
+  FUN_10093280();
+  return;
+}
+
+
+
+void Unwind_101897f4(void)
+
+{
+  FUN_100f2b40();
+  return;
+}
+
+
+
+void Unwind_101897ff(void)
+
+{
+  FUN_100f9fe0();
+  return;
+}
+
+
+
+void Unwind_1018980a(void)
+
+{
+  FUN_100074f0();
+  return;
+}
+
+
+
+void Unwind_10189820(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189840(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_10189860(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10189863. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10189869(void)
+
+{
+  FUN_100d7a70();
+  return;
+}
+
+
+
+void Unwind_10189874(void)
+
+{
+  FUN_100fa6e0();
+  return;
+}
+
+
+
+void Unwind_1018987f(void)
+
+{
+  FUN_100fa6e0();
+  return;
+}
+
+
+
+void Unwind_101898a0(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_101898c0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101898e0(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x101898e3. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_101898e9(void)
+
+{
+  FUN_10093280();
+  return;
+}
+
+
+
+void Unwind_101898f4(void)
+
+{
+  FUN_100f9fe0();
+  return;
+}
+
+
+
+void Unwind_101898ff(void)
+
+{
+  FUN_100074f0();
+  return;
+}
+
+
+
+void Unwind_1018990a(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10189915(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10189930(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10189950(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10189953. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_t::~unit_t(*(unit_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10189959(void)
+
+{
+  FUN_10093280();
+  return;
+}
+
+
+
+void Unwind_10189964(void)
+
+{
+  FUN_100f9fe0();
+  return;
+}
+
+
+
+void Unwind_1018996f(void)
+
+{
+  FUN_100074f0();
+  return;
+}
+
+
+
+void Unwind_10189990(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_101899b0(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_100aca80(*(undefined4 *)(unaff_EBP + -0x10),*(undefined4 *)(unaff_EBP + 4));
+  return;
+}
+
+
+
+void Unwind_101899c1(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + 4));
+  return;
+}
+
+
+
+void Unwind_101899e0(void)
+
+{
+  FUN_10015c30();
+  return;
+}
+
+
+
+void Unwind_101899e8(void)
+
+{
+  int unaff_EBP;
+  
+  _eh_vector_destructor_iterator_((void *)(*(int *)(unaff_EBP + -0x10) + 0xbc),0xc,2,FUN_100014b0);
+  return;
+}
+
+
+
+void Unwind_10189a10(void)
+
+{
+  FUN_10015c30();
+  return;
+}
+
+
+
+void Unwind_10189a18(void)
+
+{
+  FUN_10002f20();
+  return;
+}
+
+
+
+void Unwind_10189a26(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10189a40(void)
+
+{
+  FUN_10015c30();
+  return;
+}
+
+
+
+void Unwind_10189a48(void)
+
+{
+  FUN_10002f20();
+  return;
+}
+
+
+
+void Unwind_10189a60(void)
+
+{
+  FUN_10015c30();
+  return;
+}
+
+
+
+void Unwind_10189a68(void)
+
+{
+  int unaff_EBP;
+  
+  _eh_vector_destructor_iterator_((void *)(*(int *)(unaff_EBP + -0x10) + 0xbc),0xc,8,FUN_100014b0);
+  return;
+}
+
+
+
+void Unwind_10189a90(void)
+
+{
+  FUN_10015c30();
+  return;
+}
+
+
+
+void Unwind_10189ab0(void)
+
+{
+  FUN_1005e810();
+  return;
+}
+
+
+
+void Unwind_10189ad0(void)
+
+{
+  FUN_10015c30();
+  return;
+}
+
+
+
+void Unwind_10189ad8(void)
+
+{
+  FUN_10002f20();
+  return;
+}
+
+
+
+void Unwind_10189ae6(void)
+
+{
+  FUN_10038e70();
+  return;
+}
+
+
+
+void Unwind_10189af4(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10189b10(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10189b1b(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10189b30(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_100aca80(*(undefined4 *)(unaff_EBP + -0x10),*(undefined4 *)(unaff_EBP + 4));
+  return;
+}
+
+
+
+void Unwind_10189b41(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + 4));
+  return;
+}
+
+
+
+void Unwind_10189b60(void)
+
+{
+  FUN_100fe370();
+  return;
+}
+
+
+
+void Unwind_10189b80(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189b88(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189ba0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189bc0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189bc8(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10189bd0(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10189bd8(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189be0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189c00(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189c08(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10189c10(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189c30(void)
+
+{
+  FUN_1001f0e0();
+  return;
+}
+
+
+
+void Unwind_10189c50(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189c58(void)
+
+{
+  FUN_100d7a70();
+  return;
+}
+
+
+
+void Unwind_10189c60(void)
+
+{
+  int unaff_EBP;
+  
+  if ((*(uint *)(unaff_EBP + -0x14) & 1) == 0) {
+    return;
+  }
+  *(uint *)(unaff_EBP + -0x14) = *(uint *)(unaff_EBP + -0x14) & 0xfffffffe;
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_10189c79(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189c90(void)
+
+{
+  FUN_100fe370();
+  return;
+}
+
+
+
+void Unwind_10189c98(void)
+
+{
+  FUN_100f8980();
+  return;
+}
+
+
+
+void Unwind_10189cb0(void)
+
+{
+  FUN_100fe370();
+  return;
+}
+
+
+
+void Unwind_10189cd0(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10189cd8(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10189ce0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189ce8(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189cf0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189cf8(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189d00(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189d20(void)
+
+{
+  FUN_1001f0e0();
+  return;
+}
+
+
+
+void Unwind_10189d40(void)
+
+{
+  FUN_10002f20();
+  return;
+}
+
+
+
+void Unwind_10189d60(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_10189d6b(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_10189d76(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_10189d81(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_10189da0(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_10189dab(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_10189dc0(void)
+
+{
+  FUN_100f8980();
+  return;
+}
+
+
+
+void Unwind_10189de0(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_10189deb(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189df6(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189e01(void)
+
+{
+  FUN_100f8980();
+  return;
+}
+
+
+
+void Unwind_10189e0c(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189e17(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189e22(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189e2d(void)
+
+{
+  FUN_100f8980();
+  return;
+}
+
+
+
+void Unwind_10189e50(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10189e53. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::dlguard_proc_t::~dlguard_proc_t(*(dlguard_proc_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10189e59(void)
+
+{
+  FUN_101011f0();
+  return;
+}
+
+
+
+void Unwind_10189e67(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + 4));
+  return;
+}
+
+
+
+void Unwind_10189e80(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_10189ea0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189ea8(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189eb0(void)
+
+{
+  FUN_10037ab0();
+  return;
+}
+
+
+
+void Unwind_10189eb8(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x10189ebb. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::unit_load_t::~unit_load_t((unit_load_t *)(unaff_EBP + -100));
+  return;
+}
+
+
+
+void Unwind_10189ec1(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + 0x10));
+  return;
+}
+
+
+
+void Unwind_10189ee0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_10189f00(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10189f08(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10189f13(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10189f1e(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10189f29(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_10189f40(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_10189f60(void)
+
+{
+  FUN_10101cc0();
+  return;
+}
+
+
+
+void Unwind_10189f68(void)
+
+{
+  FUN_1008ede0();
+  return;
+}
+
+
+
+void Unwind_10189f80(void)
+
+{
+  FUN_10101cb0();
+  return;
+}
+
+
+
+void Unwind_10189f88(void)
+
+{
+  FUN_101020a0();
+  return;
+}
+
+
+
+void Unwind_10189f90(void)
+
+{
+  FUN_10101de0();
+  return;
+}
+
+
+
+void Unwind_10189f9b(void)
+
+{
+  FUN_10101d50();
+  return;
+}
+
+
+
+void Unwind_10189fa6(void)
+
+{
+  FUN_101020c0();
+  return;
+}
+
+
+
+void Unwind_10189fc0(void)
+
+{
+  FUN_10101cb0();
+  return;
+}
+
+
+
+void Unwind_10189fc8(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x14));
+  return;
+}
+
+
+
+void Unwind_10189fd3(void)
+
+{
+  FUN_101020a0();
+  return;
+}
+
+
+
+void Unwind_10189fdb(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x14));
+  return;
+}
+
+
+
+void Unwind_10189fe6(void)
+
+{
+  FUN_10101de0();
+  return;
+}
+
+
+
+void Unwind_10189ff1(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x14));
+  return;
+}
+
+
+
+void Unwind_10189ffc(void)
+
+{
+  FUN_10101d50();
+  return;
+}
+
+
+
+void Unwind_1018a007(void)
+
+{
+  FUN_101020c0();
+  return;
+}
+
+
+
+void Unwind_1018a012(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a01a(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a030(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a038(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a040(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a048(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a050(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a070(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a078(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_1018a080(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_1018a0a0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a0ab(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_1018a0b6(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a0c1(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x238));
+  return;
+}
+
+
+
+void Unwind_1018a0cf(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a0da(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a0e5(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a100(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a108(void)
+
+{
+  FUN_10002f20();
+  return;
+}
+
+
+
+void Unwind_1018a120(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a140(void)
+
+{
+  FUN_100f8980();
+  return;
+}
+
+
+
+void Unwind_1018a14b(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a160(void)
+
+{
+  FUN_10002f20();
+  return;
+}
+
+
+
+void Unwind_1018a168(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a170(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a178(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a180(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a188(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a1a0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a1c0(void)
+
+{
+  int unaff_EBP;
+  
+  if ((*(uint *)(unaff_EBP + -0x60) & 1) == 0) {
+    return;
+  }
+  *(uint *)(unaff_EBP + -0x60) = *(uint *)(unaff_EBP + -0x60) & 0xfffffffe;
+                    // WARNING: Could not recover jumptable at 0x1018a1d3. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::viewport_t::~viewport_t(*(viewport_t **)(unaff_EBP + 4));
+  return;
+}
+
+
+
+void Unwind_1018a1f0(void)
+
+{
+  FUN_1009f5f0();
+  return;
+}
+
+
+
+void Unwind_1018a1fb(void)
+
+{
+  int unaff_EBP;
+  
+  _eh_vector_destructor_iterator_((void *)(unaff_EBP + -0x100),4,3,FUN_100176e0);
+  return;
+}
+
+
+
+void Unwind_1018a211(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x1018a217. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::def_pool_t::~def_pool_t((def_pool_t *)(unaff_EBP + -0xb8));
+  return;
+}
+
+
+
+void Unwind_1018a21d(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a228(void)
+
+{
+  FUN_10037ab0();
+  return;
+}
+
+
+
+void Unwind_1018a233(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a250(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a270(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a290(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a298(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a2a0(void)
+
+{
+  FUN_10002f20();
+  return;
+}
+
+
+
+void Unwind_1018a2a8(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a2b0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a2b8(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a2c0(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a2e0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a2e8(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a2f0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a2f8(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a300(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a308(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a320(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a328(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a330(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a338(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a350(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a358(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a360(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a380(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a388(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a390(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_1018a3b0(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a3b8(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a3d0(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_1018a3d8(void)
+
+{
+  FUN_100f8980();
+  return;
+}
+
+
+
+void Unwind_1018a3e0(void)
+
+{
+  FUN_10037ab0();
+  return;
+}
+
+
+
+void Unwind_1018a3e8(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_1018a3f0(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a3f8(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a410(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_1018a430(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_1018a438(void)
+
+{
+  int unaff_EBP;
+  
+  if ((*(uint *)(unaff_EBP + -0x10) & 1) == 0) {
+    return;
+  }
+  *(uint *)(unaff_EBP + -0x10) = *(uint *)(unaff_EBP + -0x10) & 0xfffffffe;
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_1018a460(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a468(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_1018a480(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a488(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a490(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a498(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a4a0(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a4a8(void)
+
+{
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a4b0(void)
+
+{
+  FUN_10037ab0();
+  return;
+}
+
+
+
+void Unwind_1018a4b8(void)
+
+{
+  FUN_10001ae0();
+  return;
+}
+
+
+
+void Unwind_1018a4c0(void)
+
+{
+  int unaff_EBP;
+  
+  if ((*(uint *)(unaff_EBP + -0x68) & 1) == 0) {
+    return;
+  }
+  *(uint *)(unaff_EBP + -0x68) = *(uint *)(unaff_EBP + -0x68) & 0xfffffffe;
+  FUN_100176e0();
+  return;
+}
+
+
+
+void Unwind_1018a4d9(void)
+
+{
+  FUN_100014b0();
+  return;
+}
+
+
+
+void Unwind_1018a4e1(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_1018a500(void)
+
+{
+  FUN_101026a0();
+  return;
+}
+
+
+
+void Unwind_1018a508(void)
+
+{
+  FUN_1008ede0();
+  return;
+}
+
+
+
+void Unwind_1018a520(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x1018a523. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::common_proc_t::~common_proc_t(*(common_proc_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_1018a529(void)
+
+{
+  FUN_10102690();
+  return;
+}
+
+
+
+void Unwind_1018a537(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x1018a540. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::data_cache_t::~data_cache_t((data_cache_t *)(*(int *)(unaff_EBP + -0x10) + 600));
+  return;
+}
+
+
+
+void Unwind_1018a546(void)
+
+{
+  FUN_101060e0();
+  return;
+}
+
+
+
+void Unwind_1018a554(void)
+
+{
+  FUN_10002f20();
+  return;
+}
+
+
+
+void Unwind_1018a562(void)
+
+{
+  FUN_10105140();
+  return;
+}
+
+
+
+void Unwind_1018a570(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x1018a579. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::viewport_t::~viewport_t((viewport_t *)(*(int *)(unaff_EBP + -0x10) + 0x2a4));
+  return;
+}
+
+
+
+void Unwind_1018a57f(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_1018a58d(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_1018a5b0(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_1018a5d0(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_1018a5d8(void)
+
+{
+  FUN_10002f20();
+  return;
+}
+
+
+
+void Unwind_1018a5e0(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a600(void)
+
+{
+  FUN_10002f70();
+  return;
+}
+
+
+
+void Unwind_1018a608(void)
+
+{
+  FUN_1007b120();
+  return;
+}
+
+
+
+void Unwind_1018a610(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_1018a630(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x1018a633. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::common_proc_t::~common_proc_t(*(common_proc_t **)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_1018a639(void)
+
+{
+  int unaff_EBP;
+  
+  if (*(int *)(unaff_EBP + -0x10) == 0) {
+    *(undefined4 *)(unaff_EBP + -0x14) = 0;
+  }
+  else {
+    *(int *)(unaff_EBP + -0x14) = *(int *)(unaff_EBP + -0x10) + 600;
+  }
+  FUN_10102690();
+  return;
+}
+
+
+
+void Unwind_1018a662(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x1018a66b. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::data_cache_t::~data_cache_t((data_cache_t *)(*(int *)(unaff_EBP + -0x10) + 600));
+  return;
+}
+
+
+
+void Unwind_1018a671(void)
+
+{
+  FUN_101060e0();
+  return;
+}
+
+
+undefined DAT_101e9d64;
+undefined LAB_10178478;
+undefined DAT_101e9d6c;
+undefined LAB_10178618;
+undefined DAT_101e9d70;
+undefined LAB_101786e8;
+undefined DAT_101e9d74;
+undefined LAB_10178988;
+undefined DAT_101e9d78;
+undefined LAB_10178f88;
+undefined DAT_101e9d7c;
+undefined LAB_10179128;
+undefined DAT_101e9d80;
+undefined LAB_10179188;
+undefined DAT_101e9d84;
+undefined LAB_101791c8;
+undefined DAT_101e9d88;
+undefined LAB_10179258;
+undefined DAT_101e9d8c;
+undefined LAB_10179388;
+undefined DAT_101e9d94;
+undefined LAB_10179708;
+undefined DAT_101e9d98;
+undefined LAB_10179768;
+undefined DAT_101e9d9c;
+undefined LAB_101799e8;
+undefined DAT_101e9da0;
+undefined LAB_10179a28;
+undefined DAT_101e9da4;
+undefined LAB_10179b08;
+undefined DAT_101e9da8;
+undefined LAB_10179ba8;
+undefined DAT_101e9db0;
+undefined LAB_10179c58;
+undefined DAT_101e9db4;
+undefined LAB_10179cb8;
+undefined DAT_101e9db8;
+undefined LAB_10179e48;
+undefined DAT_101e9dbc;
+undefined LAB_10179e68;
+undefined DAT_101e9dc0;
+undefined LAB_10179f28;
+undefined DAT_101e9dc4;
+undefined LAB_10179f48;
+undefined DAT_101ee5b8;
+undefined LAB_101815c8;
+undefined DAT_101ee5bc;
+undefined LAB_10181708;
+undefined DAT_101ee5c0;
+undefined LAB_10181788;
+undefined DAT_101ee5c4;
+undefined LAB_101818a8;
+undefined DAT_101ee5c8;
+undefined LAB_10181948;
+undefined DAT_101ee5cc;
+undefined LAB_10181a08;
+undefined DAT_101ee5d0;
+undefined LAB_10182238;
+undefined DAT_101ee5d4;
+undefined LAB_10182298;
+undefined DAT_101ee5d8;
+undefined LAB_101823d8;
+undefined DAT_101ee5dc;
+undefined LAB_10182548;
+undefined DAT_101ee5e8;
+undefined LAB_10182a98;
+undefined DAT_101ee5ec;
+undefined LAB_10182b58;
+undefined DAT_101ee5f4;
+undefined LAB_10182bf8;
+undefined DAT_101ee5f8;
+undefined LAB_10182d78;
+undefined DAT_101ee5fc;
+undefined LAB_10182f08;
+undefined DAT_101ee600;
+undefined LAB_10183198;
+undefined DAT_101ee604;
+undefined LAB_101833d8;
+undefined DAT_101ee608;
+undefined LAB_10183538;
+undefined DAT_101ee60c;
+undefined LAB_10183598;
+undefined DAT_101ee610;
+undefined LAB_10183668;
+undefined DAT_101ee614;
+undefined LAB_10183708;
+undefined DAT_101ee628;
+undefined LAB_10183918;
+undefined DAT_101ee62c;
+undefined LAB_10183e38;
+undefined DAT_101ee630;
+undefined LAB_10183fd8;
+undefined DAT_101ee634;
+undefined LAB_10184218;
+undefined DAT_101ee648;
+undefined LAB_10184928;
+undefined DAT_101ee64c;
+undefined LAB_10184968;
+undefined DAT_101ee650;
+undefined LAB_10184b88;
+undefined DAT_101ee654;
+undefined LAB_10184c68;
+undefined DAT_101ee65c;
+undefined LAB_10185198;
+undefined DAT_101ee660;
+undefined LAB_101852c8;
+undefined DAT_101ee670;
+undefined LAB_101856a8;
+undefined DAT_101ee674;
+undefined LAB_10185818;
+undefined DAT_101ee678;
+undefined LAB_101858c8;
+undefined DAT_101ee67c;
+undefined LAB_10185908;
+undefined DAT_101ee680;
+undefined LAB_10185948;
+undefined DAT_101ee684;
+undefined LAB_101859c8;
+undefined DAT_101ee688;
+undefined LAB_10185b58;
+undefined DAT_101ee68c;
+undefined LAB_10185c58;
+undefined DAT_101ee690;
+undefined LAB_10185f88;
+undefined DAT_101ee694;
+undefined LAB_10186068;
+undefined DAT_101ee698;
+undefined LAB_101860c8;
+undefined DAT_101ee69c;
+undefined LAB_10186418;
+undefined DAT_101ee6a0;
+undefined LAB_10186478;
+undefined DAT_101ee6a4;
+undefined LAB_101864d8;
+undefined DAT_101ee6a8;
+undefined LAB_10186538;
+undefined DAT_101ee6ac;
+undefined LAB_10186598;
+undefined DAT_101ee6b0;
+undefined LAB_10186768;
+undefined DAT_101ee6b4;
+undefined LAB_10186788;
+undefined DAT_101ee6b8;
+undefined LAB_101867e8;
+undefined DAT_101ee6bc;
+undefined LAB_10186828;
+undefined DAT_101ee6c0;
+undefined DAT_101ee6d4;
+undefined DAT_101ee6e0;
+undefined LAB_10187258;
+undefined DAT_101ee6f8;
+undefined LAB_10187668;
+undefined DAT_101ee708;
+undefined DAT_101ee70c;
+undefined LAB_10187768;
+undefined DAT_101ee710;
+undefined LAB_10187818;
+undefined DAT_101ee730;
+undefined LAB_10187968;
+undefined DAT_101ee734;
+undefined LAB_10187a78;
+undefined DAT_101ee738;
+undefined LAB_10187be8;
+undefined DAT_101ee73c;
+undefined LAB_10187d98;
+undefined DAT_101ee740;
+undefined LAB_10187dd8;
+undefined DAT_101ee750;
+undefined LAB_10187e88;
+undefined DAT_101ee770;
+undefined LAB_10187f58;
+undefined DAT_101ee774;
+undefined LAB_10187f98;
+undefined DAT_101ee778;
+undefined LAB_10188068;
+undefined DAT_101ee77c;
+undefined LAB_101880e8;
+undefined DAT_101ee780;
+undefined LAB_10188128;
+undefined DAT_101ee784;
+undefined LAB_101881c8;
+undefined DAT_101ee788;
+undefined LAB_10188248;
+undefined DAT_101ee78c;
+undefined LAB_10188288;
+undefined4 DAT_101ee7a0;
+undefined4 DAT_101ee7b4;
+undefined4 DAT_101ee7c8;
+undefined4 DAT_101ee7dc;
+undefined4 DAT_101ee7f0;
+undefined4 DAT_101ee804;
+undefined4 DAT_101ee818;
+undefined4 DAT_101ee82c;
+undefined LAB_101884b6;
+undefined LAB_101985c0;
+undefined DAT_101a9ad8;
+undefined DAT_101a9adc;
+undefined DAT_101a9ae0;
+undefined DAT_101a9ae4;
+undefined DAT_101a9ae8;
+undefined DAT_101a9aec;
+undefined DAT_101a9af0;
+undefined DAT_101a9af4;
+undefined DAT_101ee830;
+undefined LAB_101884c8;
+undefined DAT_101ee834;
+undefined LAB_10188548;
+undefined DAT_101ee838;
+undefined LAB_101885c8;
+undefined DAT_101ee83c;
+undefined LAB_10188668;
+undefined DAT_101ee840;
+undefined LAB_10188818;
+undefined DAT_101ee844;
+undefined LAB_10188858;
+undefined DAT_101ee848;
+undefined LAB_101888b8;
+undefined DAT_101ee84c;
+undefined LAB_10188958;
+undefined DAT_101ee850;
+undefined LAB_10188a48;
+undefined DAT_101ee854;
+undefined LAB_10188b58;
+undefined DAT_101ee858;
+undefined LAB_10188c28;
+undefined DAT_101ee8e8;
+undefined LAB_10188d68;
+undefined DAT_101ee8ec;
+undefined LAB_10188e88;
+undefined DAT_101ee8f0;
+undefined LAB_10188ee8;
+undefined DAT_101ee8f4;
+undefined LAB_10188f48;
+undefined DAT_101f0510;
+undefined LAB_101892b8;
+undefined DAT_101f0514;
+undefined DAT_101f0518;
+undefined DAT_101f051c;
+undefined DAT_101f05a0;
+undefined LAB_10189728;
+undefined DAT_102205a0;
+undefined LAB_10189828;
+undefined DAT_102205b4;
+undefined LAB_101898c8;
+undefined DAT_102d0590;
+undefined LAB_10189998;
+undefined DAT_102d09cc;
+undefined LAB_10189ee8;
+undefined DAT_102d09d0;
+undefined DAT_102d09d4;
+undefined DAT_102d09d8;
+undefined DAT_102d09dc;
+undefined DAT_102d09e0;
+undefined DAT_102d09e4;
+undefined DAT_102d09e8;
+undefined DAT_102d09ec;
+undefined DAT_102d09f0;
+undefined DAT_102d09f4;
+undefined DAT_102d09f8;
+undefined DAT_102d09fc;
+undefined DAT_102d0a00;
+undefined DAT_102d0a04;
+undefined DAT_102d0a08;
+undefined DAT_102d0a0c;
+undefined DAT_102d0a10;
+undefined DAT_102d0a14;
+undefined DAT_102d20c8;
+undefined *PTR_s_animaldb_ctrl_101def90;
+pointer PTR_PTR_101def94;
+undefined FUN_10001090;
+undefined *PTR_s_base_ctrl_101defa8;
+pointer PTR_PTR_101defac;
+undefined *PTR_s_edit_ctrl_101defd8;
+pointer PTR_PTR_101defdc;
+undefined *PTR_s_game_ctrl_101df044;
+pointer PTR_PTR_101df048;
+undefined *PTR_s_map_ctrl_101df05c;
+pointer PTR_PTR_101df060;
+undefined *PTR_s_menu_ctrl_101df098;
+pointer PTR_DAT_101df078;
+pointer PTR_PTR_101df09c;
+undefined *PTR_s_trophy_ctrl_101df0b0;
+pointer PTR_PTR_101df0b4;
+undefined *PTR_s_actor_camera_1019b7d2+2_101df0c8;
+pointer PTR_PTR_101df0cc;
+undefined *PTR_s_animaldb_avatar_1019b8ca+2_101df0ec;
+pointer PTR_PTR_101df0f0;
+undefined *PTR_s_editor_avatar_1019b9c7+1_101df124;
+pointer PTR_PTR_101df128;
+undefined *PTR_s_hunter_101df140;
+pointer PTR_PTR_101df144;
+undefined *PTR_s_menu_avatar_101df164;
+pointer PTR_PTR_101df168;
+undefined *PTR_s_projectile_101df184;
+pointer PTR_PTR_101df188;
+undefined *PTR_s_solid_avatar_1019bfe2+2_101df278;
+pointer PTR_PTR_101df27c;
+undefined *PTR_s_trophy_avatar_101df290;
+pointer PTR_PTR_101df294;
+undefined *PTR_s_dead_visor_101df2ac;
+pointer PTR_PTR_101df2b0;
+undefined *PTR_s_fps_visor_101df2c8;
+pointer PTR_PTR_101df2cc;
+undefined *PTR_s_ladder_visor_101df2e4;
+pointer PTR_PTR_101df2e8;
+undefined *PTR_s_photopose_visor_101df30c;
+pointer PTR_PTR_101df310;
+undefined *PTR_s_third_person_visor_1019c58a+2_101df328;
+pointer PTR_PTR_101df32c;
+undefined *PTR_s_vehicle_visor_101df344;
+pointer PTR_PTR_101df348;
+undefined *PTR_s_visor_101df360;
+pointer PTR_PTR_101df364;
+undefined *PTR_s_pml_effect_101e0670;
+pointer PTR_PTR_101e0674;
+undefined *PTR_s_uifx_composite_101e06a0;
+pointer PTR_PTR_101e06a8;
+undefined *PTR_s_uifx_nop_101e06f8;
+pointer PTR_PTR_101e06fc;
+undefined *PTR_s_uifx_scale_101e0728;
+pointer PTR_PTR_101e0730;
+undefined *PTR_s_uifx_scroll_101e0794;
+pointer PTR_PTR_101e0798;
+undefined *PTR_s_uifx_smoke_101e07c0;
+pointer PTR_PTR_101e07c8;
+undefined *PTR_s_trophy_101e0910;
+pointer PTR_PTR_101e0918;
+undefined *PTR_s_trophy_group_101e0b4c;
+pointer PTR_PTR_101e0b50;
+undefined *PTR_s_/models/weapons/bullethole/weapo_101e0b90;
+undefined *PTR_s_blood_101e0b94;
+undefined *PTR_s_metal_101e0b98;
+undefined *PTR_s_trophy_hit_101e0b9c;
+pointer PTR_PTR_101e0ba0;
+undefined *PTR_s_/material/ui/icon/a_joker.mat_101e0d0c;
+undefined *PTR_s_area_map_101e0d10;
+pointer PTR_PTR_101e0d14;
+undefined *PTR_DAT_101e0d68;
+pointer PTR_PTR_101e0d6c;
+undefined *PTR_DAT_101e0d84;
+pointer PTR_PTR_101e0d88;
+undefined *PTR_s_blind_101e0da0;
+pointer PTR_PTR_101e0da4;
+undefined *PTR_DAT_101e0dcc;
+pointer PTR_PTR_101e0dd0;
+undefined *PTR_s_dropable_101e0de4;
+pointer PTR_PTR_101e0de8;
+undefined *PTR_s_horse_101a32c6+2_101e0e00;
+pointer PTR_PTR_101e0e04;
+undefined *PTR_DAT_101e0f44;
+pointer PTR_PTR_101e0f48;
+undefined *PTR_s_item_simple_101e0f84;
+pointer PTR_PTR_101e0f88;
+undefined *PTR_s_scent_101e0f9c;
+pointer PTR_PTR_101e0fa0;
+undefined *PTR_s_scope_101e0fb4;
+pointer PTR_PTR_101e0fb8;
+undefined *PTR_s_treestand_101e0fd0;
+pointer PTR_PTR_101e0fd4;
+undefined *PTR_s_vehicle_101e1000;
+pointer PTR_PTR_101e1008;
+undefined *PTR_s_weapon_101e1098;
+pointer PTR_PTR_101e109c;
+undefined *PTR_s_weapon_bow_101e1184;
+pointer PTR_PTR_101e1188;
+undefined *PTR_s_weapon_rifle_101e119c;
+pointer PTR_PTR_101e11a0;
+undefined *PTR_s_/material/decal/animal_shadow.ma_101e11b8;
+undefined *PTR_s_/script/particle/animal_breath.s_101e11bc;
+undefined *PTR_s_/script/particle/animal_step_san_101e11c0;
+undefined *PTR_s_/script/particle/animal_step_dir_101e11c4;
+undefined *PTR_s__impact_absorption_101e13a8;
+undefined *PTR_s__travel_absorption_101e13ac;
+undefined *PTR_s__impact_damage_101e13b0;
+undefined *PTR_s__travel_damage_101e13b4;
+undefined *PTR_s__vital_101e13b8;
+undefined *PTR_s__instant_101e13bc;
+undefined *PTR_s_ai_actor_101e14ac;
+undefined FUN_100ac920;
+pointer PTR_PTR_101e14b0;
+undefined *PTR_s_ai_animal_101a4d2d+3_101e14d0;
+pointer PTR_PTR_101e14d4;
+undefined *PTR_DAT_101e1590;
+undefined *PTR_s_ai_camera_101e15d0;
+pointer PTR_PTR_101e15d4;
+undefined *PTR_DAT_101e15f4;
+undefined *PTR_s_ai_deer_101e15f8;
+pointer PTR_PTR_101e15fc;
+undefined *PTR_s_attract_101e1614;
+undefined *PTR_s_repell_101e1618;
+undefined *PTR_s_sexual_101e1620;
+undefined *PTR_s_smell_101e163c;
+undefined *PTR_s_ai_in_editor_101e1664;
+pointer PTR_PTR_101e1668;
+undefined *PTR_s_ai_in_trophy_room_101e1694;
+pointer PTR_PTR_101e1698;
+undefined *PTR_s_/models/weapons/bullethole/weapo_101e187c;
+undefined *PTR_s_ai_simple_101e18ac;
+undefined *PTR_PTR_101e18b0;
+undefined *PTR_s_ambient_animal_base_101e18c8;
+pointer PTR_PTR_101e18d0;
+undefined *PTR_s_ambient_animal_bird_101a65cf+1_101e195c;
+pointer PTR_PTR_101e1960;
+undefined *PTR_s_ambient_animal_fish_101e19c4;
+pointer PTR_PTR_101e19c8;
+undefined *PTR_s_ambient_animal_fly_101e19dc;
+pointer PTR_PTR_101e19e0;
+undefined *PTR_s_ambient_animal_quadruped_101e19f4;
+pointer PTR_PTR_101e19f8;
+undefined *PTR_s_ambient_animals_server_101e1a10;
+pointer PTR_PTR_101e1a18;
+undefined *PTR_s_antler_desc_101e1ab8;
+pointer PTR_PTR_101e1ac0;
+undefined *PTR_s_antler_factory_101e1b90;
+pointer PTR_PTR_101e1b98;
+undefined *PTR_s_antler_pair_score_101e1c28;
+pointer PTR_PTR_101e1c30;
+undefined *PTR_s_antler_score_101e1cb0;
+pointer PTR_PTR_101e1cb8;
+pointer PTR_DAT_101e1d98;
+undefined *PTR_s_beams_101e1da0;
+undefined *PTR_s_trunk_101e1db0;
+undefined *PTR_s_antler_part_101e1dc4;
+pointer PTR_PTR_101e1dc8;
+undefined *PTR_s_antler_part_atypical_101e1e1c;
+pointer PTR_PTR_101e1e20;
+undefined *PTR_s_antler_part_beam_101e1e34;
+pointer PTR_PTR_101e1e38;
+undefined *PTR_s_antler_part_simple_101e1e60;
+pointer PTR_PTR_101e1e68;
+undefined *PTR_s_antler_part_typical_101e1eb8;
+pointer PTR_PTR_101e1ebc;
+undefined *PTR_s_status_stress_101e1f3c;
+undefined *PTR_s_actor_101e1f44;
+pointer PTR_PTR_101e1f48;
+undefined *PTR_s_avatar_101e1f74;
+pointer PTR_PTR_101e1f78;
+undefined *PTR_s_camera_101e1f8c;
+pointer PTR_PTR_101e1f90;
+undefined *PTR_s_game_unit_base_101e1fbc;
+undefined *PTR_s_game_unit_101e1fd4;
+pointer PTR_PTR_101e1fd8;
+pointer PTR_PTR_101e1fc0;
+undefined *PTR_s_world_101e22e8;
+pointer PTR_PTR_101e22f0;
+undefined *PTR_s_landscape_101e238c;
+pointer PTR_PTR_101e2390;
+undefined *PTR_s_landscape_chunk_piece_101e23d8;
+undefined *PTR_s_/material/decal/simple.mat_101a8ad5+3_101e23bc;
+undefined *PTR_s_landscape_chunk_101e23c0;
+pointer PTR_PTR_101e23dc;
+pointer PTR_PTR_101e23c4;
+undefined *PTR_s_landscape_folder_101e2420;
+pointer PTR_PTR_101e2424;
+undefined *PTR_s_body_actor_desc_101e2450;
+pointer PTR_PTR_101e2468;
+pointer PTR_PTR_101e24bc;
+undefined *PTR_s_body_desc_101e24e8;
+pointer PTR_PTR_101e2500;
+pointer PTR_PTR_101e2594;
+undefined *PTR_s_flagpole_inst_101e25c0;
+pointer PTR_PTR_101e25d8;
+undefined *PTR_s_ground_inst_101e2650;
+pointer PTR_PTR_101e2680;
+undefined *PTR_s_plant_desc_101e26e4;
+pointer PTR_PTR_101e26e8;
+pointer PTR_PTR_101e2704;
+undefined *PTR_s_attract_area_101e2718;
+undefined DAT_101e274c;
+undefined FUN_100e2970;
+undefined DAT_101e277c;
+undefined DAT_101e278c;
+undefined DAT_101e271c;
+pointer PTR_PTR_101e27a0;
+undefined *PTR_s_body_container_101e27f0;
+pointer PTR_PTR_101e27f4;
+undefined *PTR_s_ladder_base_101e2820;
+pointer PTR_PTR_101e2828;
+undefined *PTR_s_ladder_top_101e28b8;
+pointer PTR_PTR_101e28c0;
+undefined *PTR_s_particle_emitter_101e2938;
+pointer PTR_PTR_101e2940;
+undefined *PTR_s_sound_loop_101e29e0;
+pointer PTR_PTR_101e29e8;
+undefined *PTR_s_start_point_101e2a60;
+pointer PTR_PTR_101e2a64;
+undefined *PTR_s_target_101e2a90;
+pointer PTR_PTR_101e2aa8;
+undefined *PTR_s_ambient_loop_101e2b0c;
+pointer PTR_PTR_101e2b10;
+undefined *PTR_s_ambient_sound_101e2b68;
+pointer PTR_PTR_101e2b70;
+undefined *PTR_s_ambient_sounds_101e2c28;
+pointer PTR_PTR_101e2c2c;
+undefined *PTR_s_environment_101e2c80;
+pointer PTR_PTR_101e2c88;
+undefined *PTR_DAT_101e2db8;
+pointer PTR_PTR_101e2dc0;
+undefined *PTR_s_humidity_101e2e64;
+pointer PTR_PTR_101e2e68;
+undefined *PTR_s_lightning_101e2ec0;
+pointer PTR_PTR_101e2ec8;
+undefined *PTR_DAT_101e2fa8;
+pointer PTR_PTR_101e2fb0;
+undefined *PTR_s_scenic_music_101e3130;
+pointer PTR_PTR_101e3138;
+undefined *PTR_s_skybox_101e31c8;
+pointer PTR_PTR_101e31cc;
+undefined *PTR_DAT_101e3210;
+pointer PTR_PTR_101e3218;
+undefined *PTR_DAT_101e3370;
+pointer PTR_PTR_101e3378;
+undefined *PTR_s_temperature_101e33e0;
+pointer PTR_PTR_101e33e4;
+undefined *PTR_DAT_101e3438;
+pointer PTR_PTR_101e343c;
+undefined *PTR_s_grass_101aaac5+3_101e34d0;
+undefined *PTR_s_grass_cell_101e3510;
+pointer PTR_PTR_101e3514;
+undefined *PTR_s_grass_property_101e3528;
+undefined DAT_101e3544;
+pointer PTR_PTR_101e3560;
+undefined *PTR_s_grass_set_101e3650;
+pointer PTR_PTR_101e3654;
+pointer PTR_PTR_101e34d4;
+undefined DAT_101e352c;
+undefined *PTR_s_billboard_101e3d60;
+pointer PTR_PTR_101e3d68;
+undefined *PTR_s_billboard_data_101e3df8;
+pointer PTR_PTR_101e3dfc;
+undefined *PTR_s_billboard_setup_101e3eb8;
+pointer PTR_PTR_101e3ec0;
+undefined *PTR_s_panel_101e3f40;
+pointer PTR_PTR_101e3f44;
+undefined *PTR_s_kswlibftga_101e57a8;
+undefined *PTR_s_/home/controls.def_101e57ac;
+undefined4 *DAT_102d122c;
+undefined *PTR_s_@@game_name@@_101e5880;
+undefined *PTR_s_trophy_room_101e5884;
+undefined *PTR_s_hu4pp_model_101e5e1c;
+undefined *PTR_s_hu4pp_light_101e5e5c;
+undefined *PTR_s_hu4pp_terrain_uv_101e5ec4;
+undefined *PTR_s_hu4pp_texture_transform_101e5edc;
+undefined *PTR_s_hu4pp_light_modulator_101e5ef4;
+undefined *PTR_s_hu_effect_101e5f0c;
+undefined DAT_101e5e6c;
+undefined DAT_101e5ed4;
+undefined DAT_101e5ed8;
+undefined DAT_101e5ef0;
+undefined DAT_101e5f08;
+undefined DAT_101e5f20;
+undefined *PTR_s_hu_dif_101e5fc0;
+undefined *PTR_s_hu_dif_pass_101e5fd8;
+undefined DAT_101e5fd4;
+undefined DAT_101e5fec;
+undefined *PTR_s_hu_dif_opac_101e5ffc;
+undefined *PTR_s_hu_dif_opac_pass_101e6014;
+undefined *PTR_s_hu_dif_opac_tm0_pass_101e602c;
+undefined DAT_101e6010;
+undefined DAT_101e6028;
+undefined DAT_101e6040;
+undefined *PTR_s_hu_water_pass_101e6050;
+undefined *PTR_s_hu_water_101e6088;
+undefined DAT_101e6064;
+undefined DAT_101e609c;
+undefined *PTR_s_hu_terrain_101e60ac;
+undefined *PTR_s_hu_terrain_pass_shared_101e60c4;
+undefined *PTR_s_hu_terrain_single_1l_pass_101e60dc;
+undefined *PTR_s_hu_terrain_single_2l_pass_101e60f4;
+undefined *PTR_s_hu_terrain_single_3l_pass_101e610c;
+undefined *PTR_s_hu_terrain_multi_1p_pass_101e6124;
+undefined *PTR_s_hu_terrain_multi_2p_pass_101e613c;
+undefined *PTR_s_hu_terrain_multi_3p_pass_101e6154;
+undefined DAT_101e60c0;
+undefined DAT_101e60d8;
+undefined DAT_101e60f0;
+undefined DAT_101e6108;
+undefined DAT_101e6120;
+undefined DAT_101e6138;
+undefined DAT_101e6150;
+undefined DAT_101e6168;
+undefined *PTR_s_hu_untextured_101e6178;
+undefined *PTR_s_hu_untextured_pass_101e6190;
+undefined DAT_101e618c;
+undefined DAT_101e61a4;
+undefined *PTR_s_hu_dif_spec_nm_offs_env_101e61b4;
+undefined *PTR_s_hu_dif_spec_nm_offs_env_pass_101e61cc;
+undefined *PTR_s_hu_dif_spec_nm_offs_no_env_pass_101e61e4;
+undefined DAT_101e61c8;
+undefined DAT_101e61e0;
+undefined DAT_101e61f8;
+undefined *PTR_s_hu_dif_spec_nm_env_101e6208;
+undefined *PTR_s_hu_dif_spec_nm_env_pass_101e6220;
+undefined DAT_101e621c;
+undefined DAT_101e6234;
+undefined *PTR_s_hu_dif_spec_nm_offs_101e6244;
+undefined *PTR_s_hu_dif_spec_nm_offs_pass_101e625c;
+undefined DAT_101e6258;
+undefined DAT_101e6270;
+undefined *PTR_s_hu_dif_spec_nm_101e6280;
+undefined *PTR_s_hu_dif_spec_nm_pass_101e6298;
+undefined DAT_101e6294;
+undefined DAT_101e62ac;
+undefined *PTR_s_hu_dif_nm_offs_101e62bc;
+undefined *PTR_s_hu_dif_nm_offs_pass_101e62d4;
+undefined DAT_101e62d0;
+undefined DAT_101e62e8;
+undefined *PTR_s_hu_dif_nm_101e62f8;
+undefined *PTR_s_hu_dif_nm_pass_101e6310;
+undefined DAT_101e630c;
+undefined DAT_101e6324;
+undefined *PTR_s_hu_dif_opac_attn_101e6358;
+undefined *PTR_s_hu_dif_opac_attn_pass_101e6370;
+undefined DAT_101e636c;
+undefined DAT_101e6384;
+undefined *PTR_s_hu_dif_spec_env_101e6394;
+undefined *PTR_s_hu_dif_spec_env_pass_101e63ac;
+undefined *PTR_s_hu_dif_spec_no_env_pass_101e63c4;
+undefined DAT_101e63a8;
+undefined DAT_101e63c0;
+undefined DAT_101e63d8;
+undefined *PTR_s_hu_dif_spec_101e63e8;
+undefined *PTR_s_hu_dif_spec_pass_101e6400;
+undefined DAT_101e63fc;
+undefined DAT_101e6414;
+undefined *PTR_s_hu_effect_pass_101e6424;
+undefined DAT_101e6438;
+undefined *PTR_s_particle_set_101e647c;
+undefined DAT_101e64b8;
+undefined *PTR_s_particle_gen_101e64a8;
+undefined DAT_101e6664;
+undefined *PTR_DAT_101e67d0;
+undefined DAT_101e67e4;
+undefined *PTR_s_tree_leaf_base_101e67f8;
+undefined DAT_101e6834;
+undefined *PTR_s_gamesup_resource_101e6824;
+undefined DAT_101e6838;
+undefined *PTR_s_phys_info_101e686c;
+undefined4 DAT_101e6d70;
+undefined *PTR_PTR_101e6d68;
+undefined *PTR_s_dry_pass_101e6dc4;
+undefined *PTR_DAT_101e6ddc;
+undefined DAT_101e6df0;
+undefined *PTR_s_drypp_texprojection_101e6df4;
+undefined DAT_101e6e30;
+undefined DAT_101e6dd8;
+undefined *PTR_s_pba_proc_101e6ed0;
+undefined DAT_101e6ee4;
+undefined *PTR_s_pba_inst_101e6f0c;
+undefined DAT_101e6f20;
+undefined *PTR_DAT_101e6f54;
+undefined DAT_101e6f68;
+int DAT_102dc174;
+int DAT_102dc24c;
+undefined DAT_102dc250;
+undefined *PTR_DAT_101e92cc;
+undefined *PTR_DAT_101e92d0;
+undefined *PTR_s_model_duplicate_101e9870;
+undefined DAT_101e9884;
+undefined *PTR_s_model_inst_101e9894;
+undefined DAT_101e98a8;
+undefined *PTR_s_model_object_101e9ae4;
+pointer PTR_DAT_101e9b34;
+pointer PTR_PTR_101e9b30;
+undefined *PTR_PTR_101e9b40;
+undefined *PTR_PTR_101e9b50;
+undefined *PTR_s_model_geom_101e9b6c;
+undefined DAT_101e9b80;
+undefined *PTR_s_model_desc_101e9bb4;
+undefined DAT_101e9bc8;
+undefined *PTR_s_model_template_101e9bfc;
+undefined DAT_101e9c88;
+undefined *PTR_s_model_hookup_101e9c90;
+undefined DAT_101e9ca4;
+undefined *PTR_s_model_coll_101e9ccc;
+undefined DAT_101e9ce0;
+undefined *PTR_s_model_anim_101e9d08;
+undefined DAT_101e9d1c;
+
+void Unwind_1018a67f(void)
+
+{
+  FUN_10002f20();
+  return;
+}
+
+
+
+void Unwind_1018a68d(void)
+
+{
+  FUN_10105140();
+  return;
+}
+
+
+
+void Unwind_1018a69b(void)
+
+{
+  int unaff_EBP;
+  
+                    // WARNING: Could not recover jumptable at 0x1018a6a4. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::viewport_t::~viewport_t((viewport_t *)(*(int *)(unaff_EBP + -0x10) + 0x2a4));
+  return;
+}
+
+
+
+void Unwind_1018a6aa(void)
+
+{
+  FUN_100d79b0();
+  return;
+}
+
+
+
+void Unwind_1018a6d0(void)
+
+{
+  FUN_10107180();
+  return;
+}
+
+
+
+void Unwind_1018a6f0(void)
+
+{
+  thunk_FUN_10107180();
+  return;
+}
+
+
+
+void Unwind_1018a6fb(void)
+
+{
+  thunk_FUN_10107180();
+  return;
+}
+
+
+
+void Unwind_1018a706(void)
+
+{
+  thunk_FUN_10107180();
+  return;
+}
+
+
+
+void Unwind_1018a711(void)
+
+{
+  thunk_FUN_10107180();
+  return;
+}
+
+
+
+void Unwind_1018a71c(void)
+
+{
+  thunk_FUN_10107180();
+  return;
+}
+
+
+
+void Unwind_1018a727(void)
+
+{
+  thunk_FUN_10107180();
+  return;
+}
+
+
+
+void Unwind_1018a740(void)
+
+{
+  FUN_10137dc0();
+  return;
+}
+
+
+
+void Unwind_1018a760(void)
+
+{
+  FUN_10137dc0();
+  return;
+}
+
+
+
+void Unwind_1018a780(void)
+
+{
+  FUN_10144a70();
+  return;
+}
+
+
+
+void Unwind_1018a7a0(void)
+
+{
+  FUN_10144fa0();
+  return;
+}
+
+
+
+void Unwind_1018a7c0(void)
+
+{
+  FUN_10144fa0();
+  return;
+}
+
+
+
+void Unwind_1018a7c8(void)
+
+{
+  FUN_100aca80();
+  return;
+}
+
+
+
+void Unwind_1018a7e0(void)
+
+{
+  FUN_10107180();
+  return;
+}
+
+
+
+void Unwind_1018a7e8(void)
+
+{
+  FUN_10137650();
+  return;
+}
+
+
+
+void Unwind_1018a7f6(void)
+
+{
+  FUN_10137660();
+  return;
+}
+
+
+
+void Unwind_1018a804(void)
+
+{
+  FUN_10137670();
+  return;
+}
+
+
+
+void Unwind_1018a820(void)
+
+{
+  FUN_10107180();
+  return;
+}
+
+
+
+void Unwind_1018a828(void)
+
+{
+  FUN_10137650();
+  return;
+}
+
+
+
+void Unwind_1018a836(void)
+
+{
+  FUN_10137660();
+  return;
+}
+
+
+
+void Unwind_1018a850(void)
+
+{
+  FUN_10145510();
+  return;
+}
+
+
+
+void Unwind_1018a858(void)
+
+{
+  FUN_10131d70();
+  return;
+}
+
+
+
+void Unwind_1018a870(void)
+
+{
+  FUN_10145340();
+  return;
+}
+
+
+
+void Unwind_1018a890(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + 4));
+  return;
+}
+
+
+
+void Unwind_1018a89b(void)
+
+{
+  FUN_10144f70();
+  return;
+}
+
+
+
+void Unwind_1018a8b0(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + 4));
+  return;
+}
+
+
+
+void Unwind_1018a8bb(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + 4));
+  return;
+}
+
+
+
+void Unwind_1018a8c6(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + 4));
+  return;
+}
+
+
+
+void Unwind_1018a8d1(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + 4));
+  return;
+}
+
+
+
+void Unwind_1018a8f0(void)
+
+{
+  FUN_10144a70();
+  return;
+}
+
+
+
+void Unwind_1018a910(void)
+
+{
+  FUN_10145620();
+  return;
+}
+
+
+
+void Unwind_1018a930(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + 4));
+  return;
+}
+
+
+
+void Unwind_1018a950(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x10));
+  return;
+}
+
+
+
+void Unwind_1018a970(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + -0x40));
+  return;
+}
+
+
+
+void Unwind_1018a97b(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_10001010(*(undefined4 *)(unaff_EBP + 4));
+  return;
+}
+
+
+
+void Unwind_1018a990(void)
+
+{
+  FUN_10146370();
+  return;
+}
+
+
+
+void Unwind_1018a9b0(void)
+
+{
+  FUN_10037ab0();
+  return;
+}
+
+
+
+void Unwind_1018a9d0(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_1018a9f0(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_100aca80(*(undefined4 *)(unaff_EBP + -0x10),*(undefined4 *)(unaff_EBP + 4));
+  return;
+}
+
+
+
+void Unwind_1018aa10(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_1018aa18(void)
+
+{
+  FUN_1000e940();
+  return;
+}
+
+
+
+void Unwind_1018aa30(void)
+
+{
+  FUN_10093280();
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018aa60(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10178478;
+  local_c = ExceptionList;
+  local_10 = "animaldb_ctrl_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9d64 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018aae0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10178618;
+  local_c = ExceptionList;
+  local_10 = "base_ctrl_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9d6c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ab80(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101786e8;
+  local_c = ExceptionList;
+  local_10 = "edit_ctrl_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9d70 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ac10(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10178988;
+  local_c = ExceptionList;
+  local_10 = "game_ctrl_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9d74 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ac90(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10178f88;
+  local_c = ExceptionList;
+  local_10 = "map_ctrl_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9d78 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ad20(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10179128;
+  local_c = ExceptionList;
+  local_10 = "menu_ctrl_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9d7c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ada0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10179188;
+  local_c = ExceptionList;
+  local_10 = "trophy_ctrl_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9d80 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ae20(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101791c8;
+  local_c = ExceptionList;
+  local_10 = "actor_camera_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9d84 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018aea0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10179258;
+  local_c = ExceptionList;
+  local_10 = "animaldb_avatar_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9d88 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018af20(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10179388;
+  local_c = ExceptionList;
+  local_10 = "editor_avatar_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9d8c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018afa0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10179708;
+  local_c = ExceptionList;
+  local_10 = "hunter_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9d94 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018b020(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10179768;
+  local_c = ExceptionList;
+  local_10 = "menu_avatar_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9d98 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018b0a0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101799e8;
+  local_c = ExceptionList;
+  local_10 = "projectile_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9d9c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018b120(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10179a28;
+  local_c = ExceptionList;
+  local_10 = "solid_avatar_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9da0 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018b1a0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10179b08;
+  local_c = ExceptionList;
+  local_10 = "trophy_avatar_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9da4 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018b220(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10179ba8;
+  local_c = ExceptionList;
+  local_10 = "dead_visor_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9da8 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018b2a0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10179c58;
+  local_c = ExceptionList;
+  local_10 = "fps_visor_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9db0 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018b320(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10179cb8;
+  local_c = ExceptionList;
+  local_10 = "ladder_visor_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9db4 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018b3a0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10179e48;
+  local_c = ExceptionList;
+  local_10 = "photopose_visor_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9db8 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018b420(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10179e68;
+  local_c = ExceptionList;
+  local_10 = "third_person_visor_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9dbc = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018b4a0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10179f28;
+  local_c = ExceptionList;
+  local_10 = "vehicle_visor_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9dc0 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018b520(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10179f48;
+  local_c = ExceptionList;
+  local_10 = "visor_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101e9dc4 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018c110(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101815c8;
+  local_c = ExceptionList;
+  local_10 = "pml_effect_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee5b8 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018c1b0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10181708;
+  local_c = ExceptionList;
+  local_10 = "uifx_composite_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee5bc = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018c230(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10181788;
+  local_c = ExceptionList;
+  local_10 = "uifx_nop_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee5c0 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018c2b0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101818a8;
+  local_c = ExceptionList;
+  local_10 = "uifx_scale_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee5c4 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018c330(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10181948;
+  local_c = ExceptionList;
+  local_10 = "uifx_scroll_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee5c8 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018c3b0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10181a08;
+  local_c = ExceptionList;
+  local_10 = "uifx_smoke_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee5cc = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018c430(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10182238;
+  local_c = ExceptionList;
+  local_10 = "trophy_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee5d0 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018c4d0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10182298;
+  local_c = ExceptionList;
+  local_10 = "trophy_group_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee5d4 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018c5a0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101823d8;
+  local_c = ExceptionList;
+  local_10 = "trophy_hit_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee5d8 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018c650(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10182548;
+  local_c = ExceptionList;
+  local_10 = "area_map_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee5dc = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018c720(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10182a98;
+  local_c = ExceptionList;
+  local_10 = "atv_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee5e8 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018c7a0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10182b58;
+  local_c = ExceptionList;
+  local_10 = "bait_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee5ec = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018c830(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10182bf8;
+  local_c = ExceptionList;
+  local_10 = "blind_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee5f4 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018c8b0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10182d78;
+  local_c = ExceptionList;
+  local_10 = "call_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee5f8 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018c930(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10182f08;
+  local_c = ExceptionList;
+  local_10 = "dropable_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee5fc = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018c9b0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10183198;
+  local_c = ExceptionList;
+  local_10 = "horse_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee600 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ca50(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101833d8;
+  local_c = ExceptionList;
+  local_10 = "item_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee604 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018cb00(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10183538;
+  local_c = ExceptionList;
+  local_10 = "item_simple_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee608 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018cb80(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10183598;
+  local_c = ExceptionList;
+  local_10 = "scent_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee60c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018cc00(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10183668;
+  local_c = ExceptionList;
+  local_10 = "scope_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee610 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018cc80(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10183708;
+  local_c = ExceptionList;
+  local_10 = "treestand_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee614 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018cd00(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10183918;
+  local_c = ExceptionList;
+  local_10 = "vehicle_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee628 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018cd80(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10183e38;
+  local_c = ExceptionList;
+  local_10 = "weapon_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee62c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ce10(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10183fd8;
+  local_c = ExceptionList;
+  local_10 = "weapon_bow_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee630 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ce90(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10184218;
+  local_c = ExceptionList;
+  local_10 = "weapon_rifle_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee634 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018d080(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10184928;
+  local_c = ExceptionList;
+  local_10 = "ai_actor_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee648 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018d100(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10184968;
+  local_c = ExceptionList;
+  local_10 = "ai_animal_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee64c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018d210(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10184b88;
+  local_c = ExceptionList;
+  local_10 = "ai_camera_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee650 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018d2a0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10184c68;
+  local_c = ExceptionList;
+  local_10 = "ai_deer_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee654 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018d410(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10185198;
+  local_c = ExceptionList;
+  local_10 = "ai_in_editor_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee65c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018d4b0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101852c8;
+  local_c = ExceptionList;
+  local_10 = "ai_in_trophy_room_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee660 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018d5c0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101856a8;
+  local_c = ExceptionList;
+  local_10 = "ai_simple_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee670 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018d640(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10185818;
+  local_c = ExceptionList;
+  local_10 = "ambient_animal_base_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee674 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018d6f0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101858c8;
+  local_c = ExceptionList;
+  local_10 = "ambient_animal_bird_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee678 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018d770(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10185908;
+  local_c = ExceptionList;
+  local_10 = "ambient_animal_fish_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee67c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018d7f0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10185948;
+  local_c = ExceptionList;
+  local_10 = "ambient_animal_fly_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee680 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018d870(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101859c8;
+  local_c = ExceptionList;
+  local_10 = "ambient_animal_quadruped_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee684 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018d8f0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10185b58;
+  local_c = ExceptionList;
+  local_10 = "ambient_animals_server_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee688 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018d9b0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10185c58;
+  local_c = ExceptionList;
+  local_10 = "antler_desc_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee68c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018da50(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10185f88;
+  local_c = ExceptionList;
+  local_10 = "antler_factory_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee690 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018daf0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10186068;
+  local_c = ExceptionList;
+  local_10 = "antler_pair_score_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee694 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018db90(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101860c8;
+  local_c = ExceptionList;
+  local_10 = "antler_score_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee698 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018dc60(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10186418;
+  local_c = ExceptionList;
+  local_10 = "antler_part_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee69c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018dd00(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10186478;
+  local_c = ExceptionList;
+  local_10 = "antler_part_atypical_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee6a0 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018dd80(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101864d8;
+  local_c = ExceptionList;
+  local_10 = "antler_part_beam_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee6a4 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018de00(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10186538;
+  local_c = ExceptionList;
+  local_10 = "antler_part_simple_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee6a8 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018de80(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10186598;
+  local_c = ExceptionList;
+  local_10 = "antler_part_typical_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee6ac = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018e090(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10186768;
+  local_c = ExceptionList;
+  local_10 = "actor_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee6b0 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018e130(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10186788;
+  local_c = ExceptionList;
+  local_10 = "avatar_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee6b4 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018e1b0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101867e8;
+  local_c = ExceptionList;
+  local_10 = "camera_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee6b8 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018e250(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10186828;
+  local_c = ExceptionList;
+  local_10 = "game_unit_base_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee6bc = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018e2f0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10186828;
+  local_c = ExceptionList;
+  local_10 = "game_unit_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee6c0 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018e390(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10187108;
+  local_c = ExceptionList;
+  local_10 = "world_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee6d4 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018e430(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10187258;
+  local_c = ExceptionList;
+  local_10 = "landscape_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee6e0 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018e4e0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10187668;
+  local_c = ExceptionList;
+  local_10 = "landscape_chunk_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee6f8 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018e580(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10187668;
+  local_c = ExceptionList;
+  local_10 = "landscape_chunk_piece_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee708 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018e620(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10187768;
+  local_c = ExceptionList;
+  local_10 = "landscape_folder_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee70c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018e6c0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10187818;
+  local_c = ExceptionList;
+  local_10 = "body_actor_desc_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee710 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018e760(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10187968;
+  local_c = ExceptionList;
+  local_10 = "body_actor_inst_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee730 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018e7e0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10187a78;
+  local_c = ExceptionList;
+  local_10 = "body_desc_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee734 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018e880(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10187be8;
+  local_c = ExceptionList;
+  local_10 = "body_inst_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee738 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018e900(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10187d98;
+  local_c = ExceptionList;
+  local_10 = "flagpole_inst_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee73c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018e9a0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10187dd8;
+  local_c = ExceptionList;
+  local_10 = "ground_inst_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee740 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ea20(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10187e88;
+  local_c = ExceptionList;
+  local_10 = "plant_desc_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee750 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018eaa0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10187f58;
+  local_c = ExceptionList;
+  local_10 = "plant_inst_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee770 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018eb20(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10187f98;
+  local_c = ExceptionList;
+  local_10 = "attract_area_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee774 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ebe0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10188068;
+  local_c = ExceptionList;
+  local_10 = "body_container_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee778 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ec80(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101880e8;
+  local_c = ExceptionList;
+  local_10 = "ladder_base_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee77c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ed00(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10188128;
+  local_c = ExceptionList;
+  local_10 = "ladder_top_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee780 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ed80(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101881c8;
+  local_c = ExceptionList;
+  local_10 = "particle_emitter_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee784 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ee00(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10188248;
+  local_c = ExceptionList;
+  local_10 = "sound_loop_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee788 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ee80(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10188288;
+  local_c = ExceptionList;
+  local_10 = "start_point_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee78c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018eef0(void)
+
+{
+  undefined *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101884b6;
+  local_c = ExceptionList;
+  local_10 = &DAT_101a9af4;
+  local_4 = 0;
+  ExceptionList = &local_c;
+  FUN_10015990(&local_10);
+  _DAT_101ee79c = 0;
+  DAT_101ee7a0 = 0xffffffff;
+  local_10 = &DAT_101a9af0;
+  local_4._0_1_ = 3;
+  FUN_10015990(&local_10);
+  _DAT_101ee7b0 = 0x41200000;
+  DAT_101ee7b4 = 0xffffffff;
+  local_10 = &DAT_101a9aec;
+  local_4._0_1_ = 6;
+  FUN_10015990(&local_10);
+  _DAT_101ee7c4 = 0x41a00000;
+  DAT_101ee7c8 = 0xffffffff;
+  local_10 = &DAT_101a9ae8;
+  local_4._0_1_ = 9;
+  FUN_10015990(&local_10);
+  _DAT_101ee7d8 = 0x41f00000;
+  DAT_101ee7dc = 0xffffffff;
+  local_10 = &DAT_101a9ae4;
+  local_4._0_1_ = 0xc;
+  FUN_10015990(&local_10);
+  _DAT_101ee7ec = 0x42200000;
+  DAT_101ee7f0 = 0xffffffff;
+  local_10 = &DAT_101a9ae0;
+  local_4._0_1_ = 0xf;
+  FUN_10015990(&local_10);
+  _DAT_101ee800 = 0x42480000;
+  DAT_101ee804 = 0xffffffff;
+  local_10 = &DAT_101a9adc;
+  local_4._0_1_ = 0x12;
+  FUN_10015990(&local_10);
+  _DAT_101ee814 = 0x42960000;
+  DAT_101ee818 = 0xffffffff;
+  local_10 = &DAT_101a9ad8;
+  local_4 = CONCAT31(local_4._1_3_,0x15);
+  FUN_10015990(&local_10);
+  _DAT_101ee828 = 0x42c80000;
+  DAT_101ee82c = 0xffffffff;
+  _atexit((_func_4879 *)&LAB_101985c0);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018f0a0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101884c8;
+  local_c = ExceptionList;
+  local_10 = "target_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee830 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018f140(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10188548;
+  local_c = ExceptionList;
+  local_10 = "ambient_loop_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee834 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018f1e0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101885c8;
+  local_c = ExceptionList;
+  local_10 = "ambient_sound_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee838 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018f280(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10188668;
+  local_c = ExceptionList;
+  local_10 = "ambient_sounds_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee83c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018f320(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10188818;
+  local_c = ExceptionList;
+  local_10 = "environment_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee840 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018f3c0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10188858;
+  local_c = ExceptionList;
+  local_10 = "fog_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee844 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018f460(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101888b8;
+  local_c = ExceptionList;
+  local_10 = "humidity_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee848 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018f500(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10188958;
+  local_c = ExceptionList;
+  local_10 = "lightning_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee84c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018f5d0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10188a48;
+  local_c = ExceptionList;
+  local_10 = "rain_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee850 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018f670(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10188b58;
+  local_c = ExceptionList;
+  local_10 = "scenic_music_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee854 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018f710(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10188c28;
+  local_c = ExceptionList;
+  local_10 = "skybox_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee858 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018f7e0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10188d68;
+  local_c = ExceptionList;
+  local_10 = "snow_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee8e8 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018f880(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10188e88;
+  local_c = ExceptionList;
+  local_10 = "sun_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee8ec = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018f920(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10188ee8;
+  local_c = ExceptionList;
+  local_10 = "temperature_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee8f0 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018f9c0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10188f48;
+  local_c = ExceptionList;
+  local_10 = "wind_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101ee8f4 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018fa80(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101892b8;
+  local_c = ExceptionList;
+  local_10 = "grass_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101f0510 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018fb20(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101892b8;
+  local_c = ExceptionList;
+  local_10 = "grass_cell_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101f0514 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018fbc0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101892b8;
+  local_c = ExceptionList;
+  local_10 = "grass_property_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101f0518 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018fc80(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101892b8;
+  local_c = ExceptionList;
+  local_10 = "grass_set_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101f051c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+void FUN_1018fd80(void)
+
+{
+  undefined4 local_24;
+  undefined4 local_20;
+  undefined4 local_1c;
+  undefined4 local_18;
+  undefined4 local_14;
+  undefined4 local_10;
+  undefined4 local_c;
+  undefined4 local_8;
+  undefined4 local_4;
+  
+  local_24 = 0;
+  local_20 = 0x3f800000;
+  local_1c = 0;
+  local_18 = 0;
+  local_14 = 0;
+  local_10 = 0x3f800000;
+  local_c = 0x3f800000;
+  local_8 = 0;
+  local_4 = 0;
+  prism::axial_t::set((axial_t *)&DAT_101f0520,(vec_t<float,3> *)&local_c,
+                      (vec_t<float,3> *)&local_18,(vec_t<float,3> *)&local_24);
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018fe00(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189728;
+  local_c = ExceptionList;
+  local_10 = "billboard_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_101f05a0 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018fee0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189828;
+  local_c = ExceptionList;
+  local_10 = "billboard_data_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102205a0 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_1018ff80(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_101898c8;
+  local_c = ExceptionList;
+  local_10 = "billboard_setup_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102205b4 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10190060(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189998;
+  local_c = ExceptionList;
+  local_10 = "panel_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d0590 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10190110(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "unit_base_t";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d09cc = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10190160(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "unit_t";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d09d0 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101901b0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "resource_unit_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d09d4 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10190200(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "def_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d09d8 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10190250(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "material_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d09dc = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101902a0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "parameter_packet_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d09e0 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101902f0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "parameter_packet_holder_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d09e4 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10190340(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "effect_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d09e8 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10190390(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "pp_camera_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d09ec = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101903e0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "pp_model_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d09f0 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10190430(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "pp_model_identity_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d09f4 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10190480(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "pp_fog_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d09f8 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101904d0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "ui::view_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d09fc = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10190520(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "ui::group_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d0a00 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10190570(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "ui::window_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d0a04 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101905c0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "ui::handler_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d0a08 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10190610(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "ui::common_template_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d0a0c = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_10190660(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "ui::template_manager_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d0a10 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+// WARNING: Globals starting with '_' overlap smaller symbols at the same address
+
+void FUN_101906b0(void)
+
+{
+  char *local_10;
+  void *local_c;
+  undefined1 *puStack_8;
+  undefined4 local_4;
+  
+  puStack_8 = &LAB_10189ee8;
+  local_c = ExceptionList;
+  local_10 = "sound_u";
+  local_4 = 0;
+  ExceptionList = &local_c;
+  _DAT_102d0a14 = prism::unit_system_t::compute_fingerprint((string *)&local_10);
+  ExceptionList = local_c;
+  return;
+}
+
+
+
+void FUN_10190bc0(void)
+
+{
+  undefined4 local_c;
+  undefined4 local_8;
+  undefined4 local_4;
+  
+  local_c = 0;
+  local_8 = 0x3f800000;
+  local_4 = 0;
+  prism::quat_t::set_axis_angle((quat_t *)&DAT_102d20c8,(vec_t<float,3> *)&local_c,1.5707964);
+  return;
+}
+
+
+
+void FUN_10196ab0(void)
+
+{
+  PTR_s_animaldb_ctrl_101def90 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196ac0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101def94,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196ae0(void)
+
+{
+  PTR_s_base_ctrl_101defa8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196af0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101defac,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196b10(void)
+
+{
+  PTR_s_edit_ctrl_101defd8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196b20(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101defdc,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196b40(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_DAT_101df000,4,0x11,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10196b60(void)
+
+{
+  PTR_s_game_ctrl_101df044 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196b70(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df048,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196b90(void)
+
+{
+  PTR_s_map_ctrl_101df05c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196ba0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df060,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196bc0(void)
+
+{
+  PTR_s_menu_ctrl_101df098 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196bd0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_DAT_101df078,8,4,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10196bf0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df09c,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196c10(void)
+
+{
+  PTR_s_trophy_ctrl_101df0b0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196c20(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df0b4,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196c40(void)
+
+{
+  PTR_s_actor_camera_1019b7d2_2_101df0c8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196c50(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df0cc,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196c70(void)
+
+{
+  PTR_s_animaldb_avatar_1019b8ca_2_101df0ec = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196c80(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df0f0,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196ca0(void)
+
+{
+  PTR_s_editor_avatar_1019b9c7_1_101df124 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196cb0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df128,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196cd0(void)
+
+{
+  PTR_s_hunter_101df140 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196ce0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df144,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196d00(void)
+
+{
+  PTR_s_menu_avatar_101df164 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196d10(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df168,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196d30(void)
+
+{
+  PTR_s_projectile_101df184 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196d40(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df188,0x14,0xc,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196d60(void)
+
+{
+  PTR_s_solid_avatar_1019bfe2_2_101df278 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196d70(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df27c,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196d90(void)
+
+{
+  PTR_s_trophy_avatar_101df290 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196da0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df294,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196dc0(void)
+
+{
+  PTR_s_dead_visor_101df2ac = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196dd0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df2b0,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196df0(void)
+
+{
+  PTR_s_fps_visor_101df2c8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196e00(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df2cc,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196e20(void)
+
+{
+  PTR_s_ladder_visor_101df2e4 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196e30(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df2e8,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196e50(void)
+
+{
+  PTR_s_photopose_visor_101df30c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196e60(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df310,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196e80(void)
+
+{
+  PTR_s_third_person_visor_1019c58a_2_101df328 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196e90(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df32c,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196eb0(void)
+
+{
+  PTR_s_vehicle_visor_101df344 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196ec0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df348,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196ee0(void)
+
+{
+  PTR_s_visor_101df360 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196ef0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101df364,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196f10(void)
+
+{
+  FUN_100f8980();
+  return;
+}
+
+
+
+void FUN_10196f20(void)
+
+{
+  FUN_100f8980();
+  return;
+}
+
+
+
+void FUN_10196f30(void)
+
+{
+                    // WARNING: Could not recover jumptable at 0x10196f35. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::bmem_manager_t::~bmem_manager_t((bmem_manager_t *)&DAT_101ee304);
+  return;
+}
+
+
+
+void FUN_10196f40(void)
+
+{
+                    // WARNING: Could not recover jumptable at 0x10196f45. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::bmem_manager_t::~bmem_manager_t((bmem_manager_t *)&DAT_101ee314);
+  return;
+}
+
+
+
+void FUN_10196f50(void)
+
+{
+  return;
+}
+
+
+
+void FUN_10196f60(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_s_stand_101e02c8,8,1,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10196f80(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_DAT_101e0308,8,2,FUN_100176e0);
+  return;
+}
+
+
+
+void FUN_10196fa0(void)
+
+{
+  FUN_100aca80();
+  return;
+}
+
+
+
+void FUN_10196fb0(void)
+
+{
+                    // WARNING: Could not recover jumptable at 0x10196fb5. Too many branches
+                    // WARNING: Treating indirect jump as call
+  prism::bmem_manager_t::~bmem_manager_t((bmem_manager_t *)&DAT_101ee594);
+  return;
+}
+
+
+
+void FUN_10196fc0(void)
+
+{
+  PTR_s_pml_effect_101e0670 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10196fd0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0674,0x14,1,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10196ff0(void)
+
+{
+  PTR_s_uifx_composite_101e06a0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197000(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e06a8,0x14,4,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197020(void)
+
+{
+  PTR_s_uifx_nop_101e06f8 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197030(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e06fc,0x14,2,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197050(void)
+
+{
+  PTR_s_uifx_scale_101e0728 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197060(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0730,0x14,5,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197080(void)
+
+{
+  PTR_s_uifx_scroll_101e0794 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197090(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0798,0x14,2,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101970b0(void)
+
+{
+  PTR_s_uifx_smoke_101e07c0 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101970c0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e07c8,0x14,9,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_101970e0(void)
+
+{
+  PTR_s_trophy_101e0910 = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_101970f0(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0918,0x14,0x1b,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197110(void)
+
+{
+  PTR_s_trophy_group_101e0b4c = (undefined *)0x0;
+  return;
+}
+
+
+
+void FUN_10197120(void)
+
+{
+  _eh_vector_destructor_iterator_(&PTR_PTR_101e0b50,0x14,2,FUN_10001090);
+  return;
+}
+
+
+
+void FUN_10197140(void)
+
+{
+  PTR_s__models_weapons_bullethole_weapo_101e0b90 = (undefined *)0x0;
