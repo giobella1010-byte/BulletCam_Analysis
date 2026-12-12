@@ -1,0 +1,2092 @@
+﻿HU2010 - ANALISI CONFIGURAZIONE E FONT
+Data: 12/12/2026 21:17:46
+
+========== CONFIG.CFG ==========
+
+----- config.cfg -----
+# prism3d variable config data
+
+uset r_path "5"
+uset r_fullscreen "0"
+uset r_mode "1024x768x32x75"
+uset g_lang "en"
+uset g_quality "-1"
+uset g_ai_debug "0"
+uset g_colbox "0"
+uset g_fps "0"
+uset g_minicon "0"
+uset g_console "0"
+uset ds8_mix_channels "2"
+uset ds8_mix_depth "16"
+uset ds8_mix_rate "44100"
+uset ds8_3d_emulated "0"
+uset ds8_sfx_enabled "1"
+uset ds8_music_enabled "1"
+uset ds8_sfx_volume "1.0"
+uset ds8_music_volume "1.000000"
+uset ds8_reverse_stereo "0"
+uset s_device "ds8"
+uset s_mix_channels "2"
+uset s_mix_depth "16"
+uset s_mix_rate "44100"
+uset s_3d_emulated "0"
+uset s_sfx_enabled "1"
+uset s_music_enabled "1"
+uset s_sfx_scheme "0"
+uset s_music_scheme "0"
+uset s_sfx_volume "1.0"
+uset s_music_volume "1.0"
+uset s_reverse_stereo "0"
+uset i_force_gain "1.0"
+uset i_feedback "1"
+uset i_joystick2 "-1"
+uset i_joystick1 "-1"
+uset i_deadzone "0.0"
+uset i_device "di8"
+uset m_invert "0"
+uset m_sensitivity "1.000000"
+uset m_filter "0"
+uset ai_animal_debug "1"
+uset g_ai_debug "0"
+uset model_rbuffer_size "3"
+uset s_acceleration "0"
+
+----- default.cfg -----
+# ---------------------------------------------------------------------
+# Prism3D configuration file
+# (c) 2002 SCS software
+# ---------------------------------------------------------------------
+
+
+========== LOCAL.DEF - FONT E CODIFICA ==========
+18: ### DYNAMIC FONT SETUP
+20: __fnt_text_x:"face=text_768.font spacing=1"
+21: __fnt_text_1200:"face=text_1200.font p2p=true spacing=1"
+22: __fnt_text_1024:"face=text_1024.font p2p=true spacing=1"
+23: __fnt_text_864:"face=text_864.font p2p=true spacing=1"
+24: __fnt_text_768:"face=text_768.font p2p=true spacing=1"
+25: __fnt_text_600:"face=text_600.font p2p=true spacing=1"
+26: __fnt_text_480:"face=text_480.font p2p=true spacing=1"
+27: __fnt_text_384:"face=text_384.font p2p=true spacing=1"
+29: __fnt_main_x:"face=main_768.font spacing=1"
+30: __fnt_main_1200:"face=main_1200.font p2p=true spacing=1"
+31: __fnt_main_1024:"face=main_1024.font p2p=true spacing=1"
+32: __fnt_main_864:"face=main_864.font p2p=true spacing=1"
+33: __fnt_main_768:"face=main_768.font p2p=true spacing=1"
+34: __fnt_main_600:"face=main_600.font p2p=true spacing=1"
+35: __fnt_main_480:"face=main_480.font p2p=true spacing=1"
+36: __fnt_main_384:"face=main_384.font p2p=true spacing=1"
+38: __fnt_caps_x:"face=caps_768.font spacing=1"
+39: __fnt_caps_1200:"face=caps_1200.font p2p=true spacing=1"
+40: __fnt_caps_1024:"face=caps_1024.font p2p=true spacing=1"
+41: __fnt_caps_864:"face=caps_864.font p2p=true spacing=1"
+42: __fnt_caps_768:"face=caps_768.font p2p=true spacing=1"
+43: __fnt_caps_600:"face=caps_600.font p2p=true spacing=1"
+44: __fnt_caps_480:"face=caps_480.font p2p=true spacing=1"
+45: __fnt_caps_384:"face=caps_384.font p2p=true spacing=1"
+47: __fnt_menu_x:"face=menu_768.font spacing=1"
+48: __fnt_menu_1200:"face=menu_1200.font p2p=true spacing=1"
+49: __fnt_menu_1024:"face=menu_1024.font p2p=true spacing=1"
+50: __fnt_menu_864:"face=menu_864.font p2p=true spacing=1"
+51: __fnt_menu_768:"face=menu_768.font p2p=true spacing=1"
+52: __fnt_menu_600:"face=menu_600.font p2p=true spacing=1"
+53: __fnt_menu_480:"face=menu_480.font p2p=true spacing=1"
+54: __fnt_menu_384:"face=menu_384.font p2p=true spacing=1"
+56: __fnt_menubig_x:"face=menubig_768.font spacing=1"
+57: __fnt_menubig_1200:"face=menubig_1200.font p2p=true spacing=1"
+58: __fnt_menubig_1024:"face=menubig_1024.font p2p=true spacing=1"
+59: __fnt_menubig_864:"face=menubig_864.font p2p=true spacing=1"
+60: __fnt_menubig_768:"face=menubig_768.font p2p=true spacing=1"
+61: __fnt_menubig_600:"face=menubig_600.font p2p=true spacing=1"
+62: __fnt_menubig_480:"face=menubig_480.font p2p=true spacing=1"
+63: __fnt_menubig_384:"face=menubig_384.font p2p=true spacing=1"
+65: fnt_ammo:"face=ammo.font xscale=0.4 yscale=0.4"
+102: rgb_shadow:"aa000000"		# font shadow
+432: df_area_alberta_desc:"From the rugged mountains to rolling hills and farmland, the Northern Rockies is a hunter's paradise. With a plethora of hunting outfitters, you will have everything you need to have the hunt of a lifetime. Moose, bear, deer, turkey and elk are just a few of the species here for you. Take home a record trophy from this expansive and varied locale."
+540: df_desc1_wtail:"With over 30 sub-species of White-tailed deer in existence, their range is quite extensive. White-tails range throughout the US and southern Canada as well as Central America and into Bolivia. The coloration varies depending on the sub-species in question and its locale, but generally range from a redder coat in the summer to more grey in the winter. <br offset=10>Whitetails (properly called 'White-tailed deer') generally roam in transitional areas, such as the edges of woods, groups of shrubs, or swamp. The grasses and trees supply not only their food, but also serve as a place to hide from predators, bed, and give birth. A group of deer will live within a 'home range' and will seldom extend beyond it.< br offset=10>Deer will peak physically between 5 and 8 years old, and live to be 10 to 20 years. Depending on location and sub-species, full grown bucks can be between 150 and 300 pounds. Does are slightly smaller and weigh between 90 and 200 pounds. With their intimate knowledge of their home range, deer can avoid danger by just standing still. If the need arises, a deer can outrun most of its predators including bear, wolves, and humans. They have excellent sense of smell and hearing."
+1800: g_lc_miniadvanced:"<font xscale=3.0 yscale=3.0>ROUND %u</font>"
+
+========== ESTRAZIONE FONT ==========
+
+----- font\3d.font -----
+Dimensione: 9604 byte
+# SCS Font
+# based on trebucbd.ttf
+# Max width: 25
+# Max advance: 25
+# Typical height 'above the line': 20 (height of letter 'M')
+# Max pixels 'above the line': 26
+# Max pixels 'below the line': 7
+vert_span:33  # max difference between lowest and highest pixel in any two glyphs
+line_spacing:2  # suggested number of pixels to put between lines
+image:/font/3d.mat
+# P_x: starting column of glyph rectangle in the font bitmap
+# P_y: starting row of glyph rectangle in the font bitmap
+# W: width of the glyph rectangle
+# H: height of the glyph rectangle
+# L: left offset of the rectangle when placing it relative to current 'pen position'
+#    (negative value can be thought of as 'hard' kerning, but is used at the beginning of line too!)'
+# T: top offset of the rectangle when placing it relative to current 'pen position'
+#    (the 'pen' is expected to be at the level of topmost pixel of highest glyph)
+# A: advance of the 'pen' for rendering of the following glyph
+#NUM, P_x, P_y,  W,  H,  L,  T,  A     # char
+$032, 254,  30,  0,  0,  0, 26,  8     # ' '
+$033,  37,  30,  4, 21,  3,  5, 10     # '!'
+$034, 247,  96,  9,  6,  1,  6, 11     # '"'
+$035,  42,  30, 15, 21,  1,  5, 16     # '#'
+$036,  78,   1, 13, 26,  1,  3, 16     # '$'
+$037,  15,  53, 18, 20,  0,  6, 19     # '%'
+$038,  34,  53, 17, 20,  2,  6, 21     # '&'
+$039, 191, 117,  4,  6,  2,  6,  7     # '''
+$040,   1,   1,  7, 28,  2,  5, 10     # '('
+$041,   9,   1,  7, 28,  2,  5, 10     # ')'
+$042, 145, 117, 12, 11,  0,  5, 12     # '*'
+$043, 132, 117, 12, 12,  2, 11, 16     # '+'
+$044, 158, 117,  6,  9,  2, 22, 11     # ','
+$045, 223, 117,  7,  3,  1, 16, 10     # '-'
+$046, 196, 117,  5,  5,  2, 21, 10     # '.'
+$047,  52,  53, 11, 20,  0,  6, 11     # '/'
+$048,  64,  53, 14, 20,  1,  6, 16     # '0'
+$049,  79,  53,  9, 20,  3,  6, 17     # '1'
+$050,  89,  53, 14, 20,  1,  6, 16     # '2'
+$051, 104,  53, 13, 20,  1,  6, 16     # '3'
+$052, 118,  53, 15, 20,  1,  6, 17     # '4'
+$053, 134,  53, 13, 20,  2,  6, 16     # '5'
+$054,  58,  30, 13, 21,  2,  5, 16     # '6'
+$055, 148,  53, 14, 20,  2,  6, 17     # '7'
+$056, 163,  53, 13, 20,  2,  6, 17     # '8'
+$057,  72,  30, 13, 21,  2,  6, 17     # '9'
+$058, 145,  96,  5, 15,  2, 11, 10     # ':'
+$059,  86,  30,  6, 21,  1, 11, 10     # ';'
+$060, 108, 117, 11, 14,  3, 10, 17     # '<'
+$061, 165, 117, 12,  9,  2, 13, 16     # '='
+$062, 120, 117, 11, 14,  4, 10, 17     # '>'
+$063, 177,  53, 10, 20,  1,  6, 12     # '?'
+$064, 188,  53, 20, 20,  1,  8, 22     # '@'
+$065, 209,  53, 18, 20,  0,  6, 18     # 'A'
+$066, 228,  53, 14, 20,  2,  6, 17     # 'B'
+$067,   1,  75, 16, 20,  1,  6, 17     # 'C'
+$068,  18,  75, 15, 20,  2,  6, 18     # 'D'
+$069, 243,  53, 13, 20,  2,  6, 16     # 'E'
+$070,  34,  75, 14, 20,  2,  6, 16     # 'F'
+$071,  49,  75, 17, 20,  1,  6, 19     # 'G'
+$072,  67,  75, 15, 20,  2,  6, 19     # 'H'
+$073,  83,  75,  4, 20,  2,  6,  8     # 'I'
+$074,  88,  75, 14, 20,  0,  6, 15     # 'J'
+$075, 103,  75, 16, 20,  2,  6, 17     # 'K'
+$076, 120,  75, 13, 20,  2,  6, 15     # 'L'
+$077, 134,  75, 21, 20,  0,  6, 21     # 'M'
+$078, 156,  75, 15, 20,  2,  6, 19     # 'N'
+$079, 172,  75, 18, 20,  1,  6, 20     # 'O'
+$080, 191,  75, 13, 20,  2,  6, 16     # 'P'
+$081, 170,   1, 20, 24,  1,  6, 20     # 'Q'
+$082, 205,  75, 16, 20,  2,  6, 17     # 'R'
+$083, 222,  75, 13, 20,  0,  6, 14     # 'S'
+$084, 236,  75, 17, 20,  0,  6, 17     # 'T'
+$085,   1,  96, 15, 20,  2,  6, 19     # 'U'
+$086,  17,  96, 18, 20,  0,  6, 17     # 'V'
+$087,  36,  96, 25, 20,  0,  6, 25     # 'W'
+$088,  62,  96, 17, 20,  0,  6, 17     # 'X'
+$089,  80,  96, 18, 20,  0,  6, 17     # 'Y'
+$090,  99,  96, 14, 20,  1,  6, 16     # 'Z'
+$091,  17,   1,  8, 27,  2,  5, 11     # '['
+$092, 114,  96, 12, 20, -1,  6, 10     # '\'
+$093,  26,   1,  8, 27,  2,  5, 12     # ']'
+$094, 178, 117, 12,  8,  2,  6, 16     # '^'
+$095, 231, 117, 17,  3,  0, 28, 17     # '_'
+$096, 202, 117,  7,  4,  5,  5, 16     # '`'
+$097, 151,  96, 14, 15,  1, 11, 15     # 'a'
+$098, 205,   1, 14, 22,  2,  4, 17     # 'b'
+$099, 166,  96, 13, 15,  1, 11, 14     # 'c'
+$100, 220,   1, 14, 22,  1,  4, 16     # 'd'
+$101, 180,  96, 15, 15,  1, 11, 16     # 'e'
+$102,  93,  30, 11, 21,  0,  5, 10     # 'f'
+$103, 235,   1, 13, 22,  1, 10, 14     # 'g'
+$104,   1,  30, 13, 22,  2,  4, 17     # 'h'
+$105, 127,  96,  6, 20,  1,  6,  8     # 'i'
+$106,  92,   1,  9, 26, -1,  6, 10     # 'j'
+$107,  15,  30, 14, 22,  2,  4, 16     # 'k'
+$108,  30,  30,  6, 22,  2,  4,  8     # 'l'
+$109, 196,  96, 21, 15,  2, 11, 24     # 'm'
+$110, 218,  96, 13, 15,  2, 11, 17     # 'n'
+$111, 232,  96, 14, 15,  1, 11, 16     # 'o'
+$112, 105,  30, 14, 21,  2, 11, 17     # 'p'
+$113, 120,  30, 14, 21,  1, 11, 16     # 'q'
+$114,   1, 117, 11, 15,  2, 11, 12     # 'r'
+$115,  13, 117, 10, 15,  1, 11, 12     # 's'
+$116, 134,  96, 10, 20,  1,  6, 11     # 't'
+$117,  24, 117, 13, 15,  2, 11, 17     # 'u'
+$118,  38, 117, 15, 15,  0, 11, 15     # 'v'
+$119,  54, 117, 22, 15,  0, 11, 22     # 'w'
+$120,  77, 117, 16, 15,  0, 11, 15     # 'x'
+$121, 135,  30, 15, 21,  0, 11, 15     # 'y'
+$122,  94, 117, 13, 15,  1, 11, 15     # 'z'
+$123,  35,   1, 11, 27,  1,  5, 12     # '{'
+$124,  47,   1,  3, 27,  7,  5, 17     # '|'
+$125,  51,   1, 10, 27,  1,  5, 12     # '}'
+$126, 210, 117, 12,  4,  2, 15, 16     # '~'
+$138, 102,   1, 13, 26,  0,  0, 14     # '?'
+$193, 116,   1, 18, 26,  0,  0, 18     # '?'
+$218, 135,   1, 15, 26,  2,  0, 19     # '?'
+$154, 151,  30, 12, 21,  0,  5, 11     # '?'
+$225, 178,  30, 14, 21,  1,  5, 15     # '?'
+$232, 193,  30, 13, 21,  1,  5, 14     # '?'
+$248,   1,  53, 13, 21,  1,  5, 12     # '?'
+$236, 223,  30, 15, 21,  1,  5, 16     # '?'
+$253,  62,   1, 15, 27,  0,  5, 15     # '?'
+$249, 191,   1, 13, 23,  2,  3, 17     # '?'
+$237, 249,   1,  7, 21,  1,  5,  9     # '?'
+$243, 239,  30, 14, 21,  1,  5, 16     # '?'
+$233, 207,  30, 15, 21,  1,  5, 16     # '?'
+$158, 164,  30, 13, 21,  1,  5, 15     # '?'
+$221, 151,   1, 18, 26,  0,  0, 17     # '?'
+# kerning...
+kern: $032, $065, -2      # ' ' -> 'A'
+kern: $065, $032, -2      # 'A' -> ' '
+kern: $065, $084, -3      # 'A' -> 'T'
+kern: $065, $086, -2      # 'A' -> 'V'
+kern: $065, $087, -2      # 'A' -> 'W'
+kern: $065, $089, -2      # 'A' -> 'Y'
+kern: $070, $044, -3      # 'F' -> ','
+kern: $070, $046, -3      # 'F' -> '.'
+kern: $070, $065, -2      # 'F' -> 'A'
+kern: $070, $097, -1      # 'F' -> 'a'
+kern: $070, $101, -1      # 'F' -> 'e'
+kern: $070, $111, -1      # 'F' -> 'o'
+kern: $070, $117, -1      # 'F' -> 'u'
+kern: $076, $032, -1      # 'L' -> ' '
+kern: $076, $084, -2      # 'L' -> 'T'
+kern: $076, $086, -2      # 'L' -> 'V'
+kern: $076, $087, -2      # 'L' -> 'W'
+kern: $076, $089, -2      # 'L' -> 'Y'
+kern: $076, $121, -1      # 'L' -> 'y'
+kern: $080, $044, -4      # 'P' -> ','
+kern: $080, $046, -4      # 'P' -> '.'
+kern: $080, $065, -2      # 'P' -> 'A'
+kern: $080, $097, -1      # 'P' -> 'a'
+kern: $080, $101, -1      # 'P' -> 'e'
+kern: $080, $111, -1      # 'P' -> 'o'
+kern: $082, $084, -1      # 'R' -> 'T'
+kern: $082, $086, -1      # 'R' -> 'V'
+kern: $082, $087, -1      # 'R' -> 'W'
+kern: $082, $089, -2      # 'R' -> 'Y'
+kern: $084, $044, -3      # 'T' -> ','
+kern: $084, $045, -2      # 'T' -> '-'
+kern: $084, $046, -3      # 'T' -> '.'
+kern: $084, $058, -3      # 'T' -> ':'
+kern: $084, $059, -3      # 'T' -> ';'
+kern: $084, $065, -3      # 'T' -> 'A'
+kern: $084, $079, -2      # 'T' -> 'O'
+kern: $084, $097, -3      # 'T' -> 'a'
+kern: $084, $099, -3      # 'T' -> 'c'
+kern: $084, $101, -3      # 'T' -> 'e'
+kern: $084, $105, -1      # 'T' -> 'i'
+kern: $084, $111, -4      # 'T' -> 'o'
+kern: $084, $114, -3      # 'T' -> 'r'
+kern: $084, $115, -3      # 'T' -> 's'
+kern: $084, $117, -3      # 'T' -> 'u'
+kern: $084, $119, -2      # 'T' -> 'w'
+kern: $084, $121, -2      # 'T' -> 'y'
+kern: $086, $044, -3      # 'V' -> ','
+kern: $086, $045, -2      # 'V' -> '-'
+kern: $086, $046, -3      # 'V' -> '.'
+kern: $086, $058, -1      # 'V' -> ':'
+kern: $086, $059, -1      # 'V' -> ';'
+kern: $086, $065, -2      # 'V' -> 'A'
+kern: $086, $097, -2      # 'V' -> 'a'
+kern: $086, $101, -2      # 'V' -> 'e'
+kern: $086, $111, -2      # 'V' -> 'o'
+kern: $086, $114, -1      # 'V' -> 'r'
+kern: $086, $117, -1      # 'V' -> 'u'
+kern: $086, $121, -1      # 'V' -> 'y'
+kern: $087, $044, -2      # 'W' -> ','
+kern: $087, $046, -2      # 'W' -> '.'
+kern: $087, $065, -2      # 'W' -> 'A'
+kern: $087, $097, -1      # 'W' -> 'a'
+kern: $089, $044, -4      # 'Y' -> ','
+kern: $089, $045, -3      # 'Y' -> '-'
+kern: $089, $046, -4      # 'Y' -> '.'
+kern: $089, $058, -2      # 'Y' -> ':'
+kern: $089, $059, -2      # 'Y' -> ';'
+kern: $089, $065, -2      # 'Y' -> 'A'
+kern: $089, $097, -2      # 'Y' -> 'a'
+kern: $089, $101, -3      # 'Y' -> 'e'
+kern: $089, $105, -1      # 'Y' -> 'i'
+kern: $089, $111, -3      # 'Y' -> 'o'
+kern: $089, $112, -2      # 'Y' -> 'p'
+kern: $089, $113, -3      # 'Y' -> 'q'
+kern: $089, $117, -2      # 'Y' -> 'u'
+kern: $089, $118, -2      # 'Y' -> 'v'
+kern: $107, $097, -1      # 'k' -> 'a'
+kern: $114, $044, -3      # 'r' -> ','
+kern: $114, $046, -3      # 'r' -> '.'
+kern: $114, $097, -1      # 'r' -> 'a'
+kern: $118, $044, -4      # 'v' -> ','
+kern: $118, $046, -4      # 'v' -> '.'
+kern: $118, $105,  1      # 'v' -> 'i'
+kern: $119, $044, -3      # 'w' -> ','
+kern: $119, $046, -3      # 'w' -> '.'
+kern: $121, $044, -3      # 'y' -> ','
+kern: $121, $046, -3      # 'y' -> '.'
+
+----- font\ammo.font -----
+Dimensione: 1554 byte
+# SCS Font
+vert_span:84  # max difference between lowest and highest pixel in any two glyphs
+line_spacing:2  # suggested number of pixels to put between lines
+image:/font/ammo.mat
+# P_x: starting column of glyph rectangle in the font bitmap
+# P_y: starting row of glyph rectangle in the font bitmap
+# W: width of the glyph rectangle
+# H: height of the glyph rectangle
+# L: left offset of the rectangle when placing it relative to current 'pen position'
+#    (negative value can be thought of as 'hard' kerning, but is used at the beginning of line too!)'
+# T: top offset of the rectangle when placing it relative to current 'pen position'
+#    (the 'pen' is expected to be at the level of topmost pixel of highest glyph)
+# A: advance of the 'pen' for rendering of the following glyph
+#NUM, P_x, P_y,  W,  H,   L,  T,   A     # char
+$066, 218,   0, 39, 80, -38,-80, -40     # 'B' muzzleloader ball
+$067,  98,  86,158, 17,-158,-17,-160     # 'C' crossbow bolt
+$077, 152,   0, 28, 80, -28,-80, -30     # 'M' magnum rifle
+$082, 124,   0, 28, 80, -28,-80, -30     # 'R' non-magnum rifle
+$080, 184,   0, 33, 80, -33,-80, -35     # 'P' pistol
+$065,   0,   2, 33, 91, -33,-91, -35     # 'A' shotgun shell_brass
+$068,  32,   2, 33, 91, -33,-91, -35     # 'D' shotgun shell_brown
+$083,  66,   2, 33, 91, -33,-91, -35     # 'S' shotgun shell
+$108,   0, 102,256, 14,-256,-14,-258     # 'l' longbow arrow
+$114,   0, 115,256, 13,-256,-13,-258     # 'r' recurve bow arrow
+$073, 100,  44, 26, 34, -26,-34, -28     # 'I' air gun
+
+----- font\main_1024.font -----
+Dimensione: 8940 byte
+# SCS Font
+# Max width: 20
+# Max advance: 20
+# Typical height 'above the line': 16 (height of letter 'M')
+# Max pixels 'above the line': 21
+# Max pixels 'below the line': 5
+vert_span:26  # max difference between lowest and highest pixel in any two glyphs
+line_spacing:2  # suggested number of pixels to put between lines
+image:/font/main_1024.mat
+# P_x: starting column of glyph rectangle in the font bitmap
+# P_y: starting row of glyph rectangle in the font bitmap
+# W: width of the glyph rectangle
+# H: height of the glyph rectangle
+# L: left offset of the rectangle when placing it relative to current 'pen position'
+#    (negative value can be thought of as 'hard' kerning, but is used at the beginning of line too!)'
+# T: top offset of the rectangle when placing it relative to current 'pen position'
+#    (the 'pen' is expected to be at the level of topmost pixel of highest glyph)
+# A: advance of the 'pen' for rendering of the following glyph
+#NUM, P_x, P_y,  W,  H,  L,  T,  A     # char
+$032, 126,   1,  0,  0,  0, 21,  7     # ' '
+$033,   7,  24,  4, 17,  2,  4,  8     # '!'
+$034, 121,  95,  7,  5,  1,  5,  9     # '"'
+$035,  15,  43, 12, 16,  1,  5, 13     # '#'
+$036,  49,   1, 11, 21,  1,  3, 14     # '$'
+$037,  28,  43, 15, 16,  0,  5, 15     # '%'
+$038,  44,  43, 13, 16,  1,  5, 15     # '&'
+$039, 125, 112,  3,  5,  1,  5,  5     # '''
+$040,   1,   1,  5, 22,  2,  4,  8     # '('
+$041,   7,   1,  5, 22,  2,  4,  8     # ')'
+$042, 111, 129,  9,  9,  0,  4, 10     # '*'
+$043, 100, 129, 10, 10,  2,  9, 14     # '+'
+$044, 121, 129,  5,  8,  1, 18,  8     # ','
+$045,  28, 142,  6,  3,  1, 13,  8     # '-'
+$046,  23, 142,  4,  4,  2, 17,  8     # '.'
+$047,  58,  43,  9, 16,  0,  5,  9     # '/'
+$048,  68,  43, 12, 16,  1,  5, 14     # '0'
+$049,  81,  43,  7, 16,  2,  5, 13     # '1'
+$050,  89,  43, 12, 16,  1,  5, 14     # '2'
+$051, 102,  43, 11, 16,  1,  5, 14     # '3'
+$052, 114,  43, 12, 16,  1,  5, 14     # '4'
+$053,   1,  61, 10, 16,  1,  5, 13     # '5'
+$054,  12,  24, 11, 17,  1,  4, 13     # '6'
+$055,  12,  61, 11, 16,  2,  5, 14     # '7'
+$056,  24,  61, 11, 16,  1,  5, 13     # '8'
+$057,  24,  24, 11, 17,  1,  5, 13     # '9'
+$058, 124,  61,  4, 12,  2,  9,  8     # ':'
+$059,  36,  24,  5, 17,  1,  9,  8     # ';'
+$060,  39, 112,  9, 12,  2,  8, 13     # '<'
+$061,   1, 142, 10,  7,  2, 10, 13     # '='
+$062,  49, 112,  9, 12,  3,  8, 14     # '>'
+$063,  36,  61,  8, 16,  1,  5, 10     # '?'
+$064,  42,  24, 16, 17,  1,  5, 18     # '@'
+$065,  45,  61, 15, 16,  0,  5, 14     # 'A'
+$066,  61,  61, 11, 16,  2,  5, 14     # 'B'
+$067,  73,  61, 13, 16,  1,  5, 14     # 'C'
+$068,  87,  61, 12, 16,  2,  5, 15     # 'D'
+$069, 100,  61, 11, 16,  2,  5, 13     # 'E'
+$070, 112,  61, 11, 16,  2,  5, 14     # 'F'
+$071,   1,  78, 13, 16,  1,  5, 15     # 'G'
+$072,  15,  78, 12, 16,  2,  5, 16     # 'H'
+$073,  28,  78,  3, 16,  2,  5,  7     # 'I'
+$074,  32,  78, 11, 16,  0,  5, 12     # 'J'
+$075,  44,  78, 13, 16,  2,  5, 14     # 'K'
+$076,  58,  78, 11, 16,  2,  5, 13     # 'L'
+$077,  70,  78, 17, 16,  0,  5, 17     # 'M'
+$078,  88,  78, 12, 16,  2,  5, 16     # 'N'
+$079, 101,  78, 14, 16,  1,  5, 16     # 'O'
+$080, 116,  78, 11, 16,  2,  5, 14     # 'P'
+$081,  85,   1, 16, 19,  1,  5, 16     # 'Q'
+$082,   1,  95, 13, 16,  2,  5, 14     # 'R'
+$083,  15,  95, 11, 16,  0,  5, 12     # 'S'
+$084,  27,  95, 13, 16,  0,  5, 13     # 'T'
+$085,  41,  95, 12, 16,  2,  5, 16     # 'U'
+$086,  54,  95, 14, 16,  0,  5, 14     # 'V'
+$087,  69,  95, 20, 16,  0,  5, 20     # 'W'
+$088,  90,  95, 14, 16,  0,  5, 14     # 'X'
+$089, 105,  95, 15, 16, -1,  5, 13     # 'Y'
+$090,   1, 112, 11, 16,  1,  5, 13     # 'Z'
+$091,  13,   1,  6, 22,  2,  4,  9     # '['
+$092,  13, 112, 10, 16, -1,  5,  8     # '\'
+$093,  20,   1,  6, 22,  2,  4, 10     # ']'
+$094,  12, 142, 10,  6,  2,  5, 13     # '^'
+$095,  35, 142, 13,  3,  0, 22, 13     # '_'
+$096,  49, 142,  5,  3,  4,  4, 13     # '`'
+$097,  59, 112, 11, 12,  1,  9, 12     # 'a'
+$098,  59,  24, 11, 17,  1,  4, 13     # 'b'
+$099,  71, 112, 11, 12,  1,  9, 12     # 'c'
+$100,  71,  24, 11, 17,  1,  4, 13     # 'd'
+$101,  83, 112, 12, 12,  1,  9, 13     # 'e'
+$102,  83,  24,  9, 17,  0,  4,  8     # 'f'
+$103, 102,   1, 11, 18,  1,  8, 12     # 'g'
+$104,  93,  24, 11, 17,  1,  4, 13     # 'h'
+$105,  24, 112,  5, 16,  0,  5,  6     # 'i'
+$106,  61,   1,  7, 21, -1,  5,  8     # 'j'
+$107, 114,   1, 11, 18,  1,  3, 12     # 'k'
+$108,   1,  24,  5, 18,  2,  3,  7     # 'l'
+$109,  96, 112, 17, 12,  1,  9, 19     # 'm'
+$110, 114, 112, 10, 12,  1,  9, 12     # 'n'
+$111,   1, 129, 11, 12,  1,  9, 13     # 'o'
+$112, 105,  24, 11, 17,  1,  9, 13     # 'p'
+$113, 117,  24, 11, 17,  1,  9, 13     # 'q'
+$114,  13, 129,  9, 12,  1,  9,  9     # 'r'
+$115,  23, 129,  8, 12,  1,  9, 10     # 's'
+$116,  30, 112,  8, 16,  1,  5,  9     # 't'
+$117,  32, 129, 10, 12,  1,  9, 12     # 'u'
+$118,  43, 129, 12, 12,  0,  9, 12     # 'v'
+$119,  56, 129, 18, 12,  0,  9, 18     # 'w'
+$120,  75, 129, 13, 12,  0,  9, 12     # 'x'
+$121,   1,  43, 13, 17, -1,  9, 11     # 'y'
+$122,  89, 129, 10, 12,  1,  9, 12     # 'z'
+$123,  27,   1,  8, 22,  1,  4,  9     # '{'
+$124,  36,   1,  3, 22,  6,  4, 14     # '|'
+$125,  40,   1,  8, 22,  1,  4, 10     # '}'
+$126,  55, 142, 11,  3,  1, 13, 13     # '~'
+$193,  69,   1, 15, 21,  0,  0, 14     # '?'
+# kerning...
+kern: $032, $065, -1      # ' ' -> 'A'
+kern: $065, $032, -1      # 'A' -> ' '
+kern: $065, $084, -2      # 'A' -> 'T'
+kern: $065, $086, -2      # 'A' -> 'V'
+kern: $065, $087, -1      # 'A' -> 'W'
+kern: $065, $089, -2      # 'A' -> 'Y'
+kern: $070, $044, -3      # 'F' -> ','
+kern: $070, $046, -3      # 'F' -> '.'
+kern: $070, $065, -1      # 'F' -> 'A'
+kern: $070, $097, -1      # 'F' -> 'a'
+kern: $070, $101, -1      # 'F' -> 'e'
+kern: $070, $111, -1      # 'F' -> 'o'
+kern: $070, $117, -1      # 'F' -> 'u'
+kern: $076, $032, -1      # 'L' -> ' '
+kern: $076, $084, -2      # 'L' -> 'T'
+kern: $076, $086, -2      # 'L' -> 'V'
+kern: $076, $087, -2      # 'L' -> 'W'
+kern: $076, $089, -2      # 'L' -> 'Y'
+kern: $076, $121, -1      # 'L' -> 'y'
+kern: $080, $044, -3      # 'P' -> ','
+kern: $080, $046, -3      # 'P' -> '.'
+kern: $080, $065, -2      # 'P' -> 'A'
+kern: $080, $097, -1      # 'P' -> 'a'
+kern: $080, $101, -1      # 'P' -> 'e'
+kern: $080, $111, -1      # 'P' -> 'o'
+kern: $082, $084, -1      # 'R' -> 'T'
+kern: $082, $086, -1      # 'R' -> 'V'
+kern: $082, $087, -1      # 'R' -> 'W'
+kern: $082, $089, -1      # 'R' -> 'Y'
+kern: $084, $044, -3      # 'T' -> ','
+kern: $084, $045, -2      # 'T' -> '-'
+kern: $084, $046, -3      # 'T' -> '.'
+kern: $084, $058, -3      # 'T' -> ':'
+kern: $084, $059, -3      # 'T' -> ';'
+kern: $084, $065, -2      # 'T' -> 'A'
+kern: $084, $079, -1      # 'T' -> 'O'
+kern: $084, $097, -3      # 'T' -> 'a'
+kern: $084, $099, -3      # 'T' -> 'c'
+kern: $084, $101, -3      # 'T' -> 'e'
+kern: $084, $105, -1      # 'T' -> 'i'
+kern: $084, $111, -3      # 'T' -> 'o'
+kern: $084, $114, -2      # 'T' -> 'r'
+kern: $084, $115, -3      # 'T' -> 's'
+kern: $084, $117, -2      # 'T' -> 'u'
+kern: $084, $119, -2      # 'T' -> 'w'
+kern: $084, $121, -2      # 'T' -> 'y'
+kern: $086, $044, -3      # 'V' -> ','
+kern: $086, $045, -1      # 'V' -> '-'
+kern: $086, $046, -2      # 'V' -> '.'
+kern: $086, $058, -1      # 'V' -> ':'
+kern: $086, $059, -1      # 'V' -> ';'
+kern: $086, $065, -2      # 'V' -> 'A'
+kern: $086, $097, -2      # 'V' -> 'a'
+kern: $086, $101, -1      # 'V' -> 'e'
+kern: $086, $111, -2      # 'V' -> 'o'
+kern: $086, $114, -1      # 'V' -> 'r'
+kern: $086, $117, -1      # 'V' -> 'u'
+kern: $086, $121, -1      # 'V' -> 'y'
+kern: $087, $044, -2      # 'W' -> ','
+kern: $087, $046, -2      # 'W' -> '.'
+kern: $087, $065, -1      # 'W' -> 'A'
+kern: $087, $097, -1      # 'W' -> 'a'
+kern: $089, $044, -3      # 'Y' -> ','
+kern: $089, $045, -2      # 'Y' -> '-'
+kern: $089, $046, -3      # 'Y' -> '.'
+kern: $089, $058, -1      # 'Y' -> ':'
+kern: $089, $059, -1      # 'Y' -> ';'
+kern: $089, $065, -2      # 'Y' -> 'A'
+kern: $089, $097, -2      # 'Y' -> 'a'
+kern: $089, $101, -2      # 'Y' -> 'e'
+kern: $089, $105, -1      # 'Y' -> 'i'
+kern: $089, $111, -2      # 'Y' -> 'o'
+kern: $089, $112, -2      # 'Y' -> 'p'
+kern: $089, $113, -2      # 'Y' -> 'q'
+kern: $089, $117, -1      # 'Y' -> 'u'
+kern: $089, $118, -1      # 'Y' -> 'v'
+kern: $107, $097, -1      # 'k' -> 'a'
+kern: $114, $044, -3      # 'r' -> ','
+kern: $114, $046, -3      # 'r' -> '.'
+kern: $114, $097, -1      # 'r' -> 'a'
+kern: $118, $044, -3      # 'v' -> ','
+kern: $118, $046, -3      # 'v' -> '.'
+kern: $118, $105,  1      # 'v' -> 'i'
+kern: $119, $044, -2      # 'w' -> ','
+kern: $119, $046, -2      # 'w' -> '.'
+kern: $121, $044, -3      # 'y' -> ','
+kern: $121, $046, -3      # 'y' -> '.'
+
+----- font\main_1200.font -----
+Dimensione: 8940 byte
+# SCS Font
+# Max width: 24
+# Max advance: 23
+# Typical height 'above the line': 19 (height of letter 'M')
+# Max pixels 'above the line': 24
+# Max pixels 'below the line': 6
+vert_span:30  # max difference between lowest and highest pixel in any two glyphs
+line_spacing:2  # suggested number of pixels to put between lines
+image:/font/main_1200.mat
+# P_x: starting column of glyph rectangle in the font bitmap
+# P_y: starting row of glyph rectangle in the font bitmap
+# W: width of the glyph rectangle
+# H: height of the glyph rectangle
+# L: left offset of the rectangle when placing it relative to current 'pen position'
+#    (negative value can be thought of as 'hard' kerning, but is used at the beginning of line too!)'
+# T: top offset of the rectangle when placing it relative to current 'pen position'
+#    (the 'pen' is expected to be at the level of topmost pixel of highest glyph)
+# A: advance of the 'pen' for rendering of the following glyph
+#NUM, P_x, P_y,  W,  H,  L,  T,  A     # char
+$032, 127,  89,  0,  0,  0, 24,  8     # ' '
+$033, 111,  28,  4, 19,  3,  5, 10     # '!'
+$034, 120,  49,  8,  6,  1,  5, 10     # '"'
+$035,   1,  49, 14, 19,  1,  5, 15     # '#'
+$036,  16,   1, 13, 24,  1,  3, 15     # '$'
+$037,  16,  49, 17, 19,  0,  5, 18     # '%'
+$038,  34,  49, 16, 19,  1,  5, 18     # '&'
+$039,  51, 184,  4,  6,  2,  5,  7     # '''
+$040,   1,   1,  6, 26,  2,  4,  9     # '('
+$041,   8,   1,  7, 26,  2,  4, 10     # ')'
+$042, 117, 149, 11, 10,  0,  5, 12     # '*'
+$043,  12, 184, 12, 12,  2, 10, 16     # '+'
+$044, 123, 129,  5,  9,  2, 20, 10     # ','
+$045,  82, 184,  7,  3,  1, 15,  9     # '-'
+$046,  56, 184,  5,  5,  2, 19, 10     # '.'
+$047,  51,  49, 11, 19,  0,  5, 10     # '/'
+$048,  63,  49, 14, 19,  1,  5, 15     # '0'
+$049, 120,   1,  8, 19,  3,  5, 15     # '1'
+$050,  78,  49, 13, 19,  1,  5, 15     # '2'
+$051, 116,  28, 12, 19,  1,  5, 15     # '3'
+$052,  92,  49, 14, 19,  1,  5, 16     # '4'
+$053, 107,  49, 12, 19,  2,  5, 16     # '5'
+$054,   1,  28, 13, 20,  2,  4, 16     # '6'
+$055,   1,  69, 13, 19,  2,  5, 16     # '7'
+$056,  15,  69, 13, 19,  2,  5, 16     # '8'
+$057,  15,  28, 13, 20,  1,  5, 15     # '9'
+$058, 123,  69,  5, 14,  2, 10, 10     # ':'
+$059,  29,  28,  5, 20,  1, 10,  9     # ';'
+$060, 118, 169, 10, 13,  2,  9, 15     # '<'
+$061,  25, 184, 12,  8,  2, 12, 16     # '='
+$062,   1, 184, 10, 13,  3,  9, 15     # '>'
+$063,  29,  69, 10, 19,  1,  5, 11     # '?'
+$064,  40,  69, 19, 19,  1,  7, 21     # '@'
+$065,  60,  69, 17, 19,  0,  5, 17     # 'A'
+$066,  78,  69, 13, 19,  2,  5, 16     # 'B'
+$067,  92,  69, 15, 19,  1,  5, 16     # 'C'
+$068, 108,  69, 14, 19,  2,  5, 17     # 'D'
+$069,   1,  89, 12, 19,  2,  5, 15     # 'E'
+$070,  14,  89, 13, 19,  2,  5, 16     # 'F'
+$071,  28,  89, 16, 19,  1,  5, 18     # 'G'
+$072,  45,  89, 15, 19,  2,  5, 18     # 'H'
+$073,  61,  89,  4, 19,  2,  5,  7     # 'I'
+$074,  66,  89, 13, 19,  0,  5, 14     # 'J'
+$075,  80,  89, 15, 19,  2,  5, 16     # 'K'
+$076,  96,  89, 12, 19,  2,  5, 15     # 'L'
+$077,   1, 109, 20, 19,  0,  5, 20     # 'M'
+$078,  22, 109, 14, 19,  2,  5, 18     # 'N'
+$079, 109,  89, 17, 19,  1,  5, 18     # 'O'
+$080,  37, 109, 13, 19,  2,  5, 15     # 'P'
+$081, 100,   1, 19, 23,  1,  5, 19     # 'Q'
+$082,  51, 109, 15, 19,  2,  5, 16     # 'R'
+$083,  67, 109, 13, 19,  0,  5, 13     # 'S'
+$084,  81, 109, 16, 19,  0,  5, 16     # 'T'
+$085,  98, 109, 14, 19,  2,  5, 18     # 'U'
+$086,   1, 129, 17, 19,  0,  5, 16     # 'V'
+$087,  19, 129, 24, 19,  0,  5, 23     # 'W'
+$088,  44, 129, 16, 19,  0,  5, 16     # 'X'
+$089,  61, 129, 17, 19, -1,  5, 16     # 'Y'
+$090,  79, 129, 13, 19,  1,  5, 15     # 'Z'
+$091,  30,   1,  7, 24,  2,  5, 11     # '['
+$092,  93, 129, 11, 19, -1,  5,  9     # '\'
+$093,  38,   1,  8, 24,  1,  5, 10     # ']'
+$094,  38, 184, 12,  7,  2,  5, 16     # '^'
+$095,  90, 184, 16,  3,  0, 25, 16     # '_'
+$096,  62, 184,  7,  4,  4,  5, 16     # '`'
+$097,  40, 149, 13, 14,  1, 10, 14     # 'a'
+$098,  35,  28, 13, 20,  1,  4, 15     # 'b'
+$099,  54, 149, 12, 14,  1, 10, 14     # 'c'
+$100,  49,  28, 13, 20,  1,  4, 15     # 'd'
+$101,  67, 149, 14, 14,  1, 10, 15     # 'e'
+$102, 105, 129, 10, 19,  0,  5,  9     # 'f'
+$103,  63,  28, 13, 20,  1,  9, 14     # 'g'
+$104,  77,  28, 13, 20,  2,  4, 16     # 'h'
+$105, 116, 129,  6, 19,  0,  5,  7     # 'i'
+$106,  47,   1,  8, 24,  0,  5, 10     # 'j'
+$107,  91,  28, 13, 20,  2,  4, 15     # 'k'
+$108, 105,  28,  5, 20,  2,  4,  8     # 'l'
+$109,  82, 149, 20, 14,  2, 10, 23     # 'm'
+$110, 103, 149, 13, 14,  2, 10, 16     # 'n'
+$111,   1, 169, 14, 14,  1, 10, 15     # 'o'
+$112,   1, 149, 13, 19,  1, 10, 15     # 'p'
+$113,  15, 149, 13, 19,  1, 10, 15     # 'q'
+$114,  16, 169, 10, 14,  2, 10, 12     # 'r'
+$115,  27, 169, 10, 14,  1, 10, 12     # 's'
+$116,  29, 149, 10, 18,  1,  6, 11     # 't'
+$117,  38, 169, 13, 14,  2, 10, 16     # 'u'
+$118,  52, 169, 14, 14,  0, 10, 14     # 'v'
+$119,  67, 169, 21, 14,  0, 10, 21     # 'w'
+$120,  89, 169, 15, 14,  0, 10, 15     # 'x'
+$121, 113, 109, 15, 19,  0, 10, 15     # 'y'
+$122, 105, 169, 12, 14,  1, 10, 14     # 'z'
+$123,  56,   1, 10, 24,  1,  5, 12     # '{'
+$124,  67,   1,  3, 24,  7,  5, 16     # '|'
+$125,  71,   1, 10, 24,  1,  5, 12     # '}'
+$126,  70, 184, 11,  4,  2, 14, 16     # '~'
+$193,  82,   1, 17, 24,  0,  0, 17     # '?'
+# kerning...
+kern: $032, $065, -1      # ' ' -> 'A'
+kern: $065, $032, -1      # 'A' -> ' '
+kern: $065, $084, -3      # 'A' -> 'T'
+kern: $065, $086, -2      # 'A' -> 'V'
+kern: $065, $087, -1      # 'A' -> 'W'
+kern: $065, $089, -2      # 'A' -> 'Y'
+kern: $070, $044, -3      # 'F' -> ','
+kern: $070, $046, -3      # 'F' -> '.'
+kern: $070, $065, -1      # 'F' -> 'A'
+kern: $070, $097, -1      # 'F' -> 'a'
+kern: $070, $101, -1      # 'F' -> 'e'
+kern: $070, $111, -1      # 'F' -> 'o'
+kern: $070, $117, -1      # 'F' -> 'u'
+kern: $076, $032, -1      # 'L' -> ' '
+kern: $076, $084, -2      # 'L' -> 'T'
+kern: $076, $086, -2      # 'L' -> 'V'
+kern: $076, $087, -2      # 'L' -> 'W'
+kern: $076, $089, -2      # 'L' -> 'Y'
+kern: $076, $121, -1      # 'L' -> 'y'
+kern: $080, $044, -3      # 'P' -> ','
+kern: $080, $046, -3      # 'P' -> '.'
+kern: $080, $065, -2      # 'P' -> 'A'
+kern: $080, $097, -1      # 'P' -> 'a'
+kern: $080, $101, -1      # 'P' -> 'e'
+kern: $080, $111, -1      # 'P' -> 'o'
+kern: $082, $084, -1      # 'R' -> 'T'
+kern: $082, $086, -1      # 'R' -> 'V'
+kern: $082, $087, -1      # 'R' -> 'W'
+kern: $082, $089, -2      # 'R' -> 'Y'
+kern: $084, $044, -3      # 'T' -> ','
+kern: $084, $045, -2      # 'T' -> '-'
+kern: $084, $046, -3      # 'T' -> '.'
+kern: $084, $058, -3      # 'T' -> ':'
+kern: $084, $059, -3      # 'T' -> ';'
+kern: $084, $065, -3      # 'T' -> 'A'
+kern: $084, $079, -2      # 'T' -> 'O'
+kern: $084, $097, -3      # 'T' -> 'a'
+kern: $084, $099, -3      # 'T' -> 'c'
+kern: $084, $101, -3      # 'T' -> 'e'
+kern: $084, $105, -1      # 'T' -> 'i'
+kern: $084, $111, -3      # 'T' -> 'o'
+kern: $084, $114, -3      # 'T' -> 'r'
+kern: $084, $115, -3      # 'T' -> 's'
+kern: $084, $117, -2      # 'T' -> 'u'
+kern: $084, $119, -2      # 'T' -> 'w'
+kern: $084, $121, -2      # 'T' -> 'y'
+kern: $086, $044, -3      # 'V' -> ','
+kern: $086, $045, -1      # 'V' -> '-'
+kern: $086, $046, -2      # 'V' -> '.'
+kern: $086, $058, -1      # 'V' -> ':'
+kern: $086, $059, -1      # 'V' -> ';'
+kern: $086, $065, -2      # 'V' -> 'A'
+kern: $086, $097, -2      # 'V' -> 'a'
+kern: $086, $101, -1      # 'V' -> 'e'
+kern: $086, $111, -2      # 'V' -> 'o'
+kern: $086, $114, -1      # 'V' -> 'r'
+kern: $086, $117, -1      # 'V' -> 'u'
+kern: $086, $121, -1      # 'V' -> 'y'
+kern: $087, $044, -2      # 'W' -> ','
+kern: $087, $046, -2      # 'W' -> '.'
+kern: $087, $065, -1      # 'W' -> 'A'
+kern: $087, $097, -1      # 'W' -> 'a'
+kern: $089, $044, -3      # 'Y' -> ','
+kern: $089, $045, -2      # 'Y' -> '-'
+kern: $089, $046, -3      # 'Y' -> '.'
+kern: $089, $058, -1      # 'Y' -> ':'
+kern: $089, $059, -2      # 'Y' -> ';'
+kern: $089, $065, -2      # 'Y' -> 'A'
+kern: $089, $097, -2      # 'Y' -> 'a'
+kern: $089, $101, -2      # 'Y' -> 'e'
+kern: $089, $105, -1      # 'Y' -> 'i'
+kern: $089, $111, -2      # 'Y' -> 'o'
+kern: $089, $112, -2      # 'Y' -> 'p'
+kern: $089, $113, -2      # 'Y' -> 'q'
+kern: $089, $117, -1      # 'Y' -> 'u'
+kern: $089, $118, -1      # 'Y' -> 'v'
+kern: $107, $097, -1      # 'k' -> 'a'
+kern: $114, $044, -3      # 'r' -> ','
+kern: $114, $046, -3      # 'r' -> '.'
+kern: $114, $097, -1      # 'r' -> 'a'
+kern: $118, $044, -4      # 'v' -> ','
+kern: $118, $046, -4      # 'v' -> '.'
+kern: $118, $105,  1      # 'v' -> 'i'
+kern: $119, $044, -3      # 'w' -> ','
+kern: $119, $046, -3      # 'w' -> '.'
+kern: $121, $044, -3      # 'y' -> ','
+kern: $121, $046, -3      # 'y' -> '.'
+
+----- font\menu_1024.font -----
+Dimensione: 16295 byte
+# SCS Font
+# Max width: 24
+# Max advance: 24
+# Typical height 'above the line': 22 (height of letter 'M')
+# Max pixels 'above the line': 26
+# Max pixels 'below the line': 5
+vert_span:31  # max difference between lowest and highest pixel in any two glyphs
+line_spacing:2  # suggested number of pixels to put between lines
+image:/font/menu_1024.mat
+# P_x: starting column of glyph rectangle in the font bitmap
+# P_y: starting row of glyph rectangle in the font bitmap
+# W: width of the glyph rectangle
+# H: height of the glyph rectangle
+# L: left offset of the rectangle when placing it relative to current 'pen position'
+#    (negative value can be thought of as 'hard' kerning, but is used at the beginning of line too!)
+# T: top offset of the rectangle when placing it relative to current 'pen position'
+#    (the 'pen' is expected to be at the level of topmost pixel of highest glyph)
+# A: advance of the 'pen' for rendering of the following glyph
+#NUM, P_x, P_y,  W,  H,  L,  T,  A     # character / glyph name
+$032, 118, 163,  0,  0,  0, 26,  9     # ' ' / 'SPACE'
+$033, 138,  29,  5, 22,  1,  5,  7     # '!' / 'EXCLAMATION MARK'
+$034,  42, 163,  8,  6,  1,  5, 10     # '"' / 'QUOTATION MARK'
+$035, 217, 145, 14, 16,  0,  8, 14     # '#' / 'NUMBER SIGN'
+$036, 144,  29, 12, 22,  0,  5, 14     # '$' / 'DOLLAR SIGN'
+$037, 157,  29, 18, 22,  1,  5, 20     # '%' / 'PERCENT SIGN'
+$038, 176,  29, 16, 22,  1,  5, 17     # '&' / 'AMPERSAND'
+$039,  51, 163,  4,  6,  1,  5,  5     # ''' / 'APOSTROPHE'
+$040,   1,   1,  8, 27,  1,  2, 10     # '(' / 'LEFT PARENTHESIS'
+$041,  10,   1,  9, 27,  1,  2, 11     # ')' / 'RIGHT PARENTHESIS'
+$042, 129, 124, 18, 17,  0,  7, 19     # '*' / 'ASTERISK'
+$043,  27, 163,  8,  8,  1, 12, 10     # '+' / 'PLUS SIGN'
+$044,  36, 163,  5,  7,  1, 23,  7     # ',' / 'COMMA'
+$045,  94, 163,  7,  3,  1, 14,  9     # '-' / 'HYPHEN-MINUS'
+$046,  88, 163,  5,  4,  1, 23,  7     # '.' / 'FULL STOP'
+$047, 193,  29, 10, 22, -1,  5,  9     # '/' / 'SOLIDUS'
+$048, 204,  29, 14, 22,  1,  5, 16     # '0' / 'DIGIT ZERO'
+$049, 219,  29,  5, 22,  1,  5,  7     # '1' / 'DIGIT ONE'
+$050, 225,  29, 13, 22,  0,  5, 14     # '2' / 'DIGIT TWO'
+$051, 239,  29, 14, 22,  0,  5, 15     # '3' / 'DIGIT THREE'
+$052,   1,  55, 14, 22,  0,  5, 15     # '4' / 'DIGIT FOUR'
+$053,  16,  55, 14, 22,  0,  5, 15     # '5' / 'DIGIT FIVE'
+$054,  31,  55, 14, 22,  1,  5, 16     # '6' / 'DIGIT SIX'
+$055,  46,  55, 13, 22,  1,  5, 15     # '7' / 'DIGIT SEVEN'
+$056,  60,  55, 14, 22,  1,  5, 16     # '8' / 'DIGIT EIGHT'
+$057,  75,  55, 14, 22,  1,  5, 16     # '9' / 'DIGIT NINE'
+$058, 238, 145,  5, 13,  1, 14,  7     # ':' / 'COLON'
+$059, 232, 145,  5, 16,  1, 14,  7     # ';' / 'SEMICOLON'
+$060, 244, 145, 10, 13,  1,  9, 12     # '<' / 'LESS-THAN SIGN'
+$061,  56, 163,  8,  6,  1, 12, 10     # '=' / 'EQUALS SIGN'
+$062,   1, 163, 10, 13,  1,  9, 12     # '>' / 'GREATER-THAN SIGN'
+$063,  90,  55, 12, 22,  0,  5, 13     # '?' / 'QUESTION MARK'
+$064, 108, 124, 20, 19,  1,  8, 21     # '@' / 'COMMERCIAL AT'
+$065, 103,  55, 14, 22,  0,  5, 14     # 'A' / 'LATIN CAPITAL LETTER A'
+$066, 118,  55, 13, 22,  1,  5, 15     # 'B' / 'LATIN CAPITAL LETTER B'
+$067, 132,  55, 12, 22,  1,  5, 14     # 'C' / 'LATIN CAPITAL LETTER C'
+$068, 145,  55, 13, 22,  1,  5, 15     # 'D' / 'LATIN CAPITAL LETTER D'
+$069, 159,  55, 10, 22,  1,  5, 12     # 'E' / 'LATIN CAPITAL LETTER E'
+$070, 170,  55, 10, 22,  1,  5, 12     # 'F' / 'LATIN CAPITAL LETTER F'
+$071, 181,  55, 12, 22,  1,  5, 14     # 'G' / 'LATIN CAPITAL LETTER G'
+$072, 194,  55, 13, 22,  1,  5, 15     # 'H' / 'LATIN CAPITAL LETTER H'
+$073, 208,  55,  4, 22,  1,  5,  6     # 'I' / 'LATIN CAPITAL LETTER I'
+$074, 213,  55, 12, 22,  0,  5, 13     # 'J' / 'LATIN CAPITAL LETTER J'
+$075, 226,  55, 13, 22,  1,  5, 14     # 'K' / 'LATIN CAPITAL LETTER K'
+$076, 240,  55, 10, 22,  1,  5, 12     # 'L' / 'LATIN CAPITAL LETTER L'
+$077,   1,  78, 15, 22,  1,  5, 17     # 'M' / 'LATIN CAPITAL LETTER M'
+$078,  17,  78, 13, 22,  1,  5, 15     # 'N' / 'LATIN CAPITAL LETTER N'
+$079,  31,  78, 13, 22,  1,  5, 15     # 'O' / 'LATIN CAPITAL LETTER O'
+$080,  45,  78, 13, 22,  1,  5, 14     # 'P' / 'LATIN CAPITAL LETTER P'
+$081, 176,   1, 13, 26,  1,  5, 15     # 'Q' / 'LATIN CAPITAL LETTER Q'
+$082,  59,  78, 13, 22,  1,  5, 15     # 'R' / 'LATIN CAPITAL LETTER R'
+$083,  73,  78, 13, 22,  0,  5, 14     # 'S' / 'LATIN CAPITAL LETTER S'
+$084,  87,  78, 11, 22,  1,  5, 13     # 'T' / 'LATIN CAPITAL LETTER T'
+$085,  99,  78, 13, 22,  1,  5, 15     # 'U' / 'LATIN CAPITAL LETTER U'
+$086, 113,  78, 14, 22,  0,  5, 14     # 'V' / 'LATIN CAPITAL LETTER V'
+$087, 128,  78, 24, 22,  0,  5, 24     # 'W' / 'LATIN CAPITAL LETTER W'
+$088, 153,  78, 14, 22,  0,  5, 14     # 'X' / 'LATIN CAPITAL LETTER X'
+$089, 168,  78, 16, 22, -1,  5, 15     # 'Y' / 'LATIN CAPITAL LETTER Y'
+$090, 185,  78, 13, 22,  1,  5, 15     # 'Z' / 'LATIN CAPITAL LETTER Z'
+$091, 190,   1,  7, 26,  1,  2,  9     # '[' / 'LEFT SQUARE BRACKET'
+$092, 199,  78, 10, 22, -1,  5,  9     # '\' / 'REVERSE SOLIDUS'
+$093, 198,   1,  7, 26,  1,  2,  9     # ']' / 'RIGHT SQUARE BRACKET'
+$094,  12, 163, 14,  9, -1, 11, 12     # '^' / 'CIRCUMFLEX ACCENT'
+$095, 102, 163, 15,  3,  1, 26, 17     # '_' / 'LOW LINE'
+$096,  65, 163,  7,  6, -1,  0,  5     # '`' / 'GRAVE ACCENT'
+$097, 148, 124, 11, 17,  0, 10, 11     # 'a' / 'LATIN SMALL LETTER A'
+$098, 160, 124, 10, 17,  1, 10, 12     # 'b' / 'LATIN SMALL LETTER B'
+$099, 171, 124, 10, 17,  1, 10, 11     # 'c' / 'LATIN SMALL LETTER C'
+$100, 182, 124, 10, 17,  1, 10, 12     # 'd' / 'LATIN SMALL LETTER D'
+$101, 193, 124,  8, 17,  1, 10, 10     # 'e' / 'LATIN SMALL LETTER E'
+$102, 202, 124,  8, 17,  1, 10, 10     # 'f' / 'LATIN SMALL LETTER F'
+$103, 211, 124, 10, 17,  1, 10, 12     # 'g' / 'LATIN SMALL LETTER G'
+$104, 222, 124, 10, 17,  1, 10, 12     # 'h' / 'LATIN SMALL LETTER H'
+$105, 251,  55,  4, 17,  1, 10,  6     # 'i' / 'LATIN SMALL LETTER I'
+$106, 233, 124, 10, 17,  0, 10, 11     # 'j' / 'LATIN SMALL LETTER J'
+$107, 244, 124, 11, 17,  1, 10, 12     # 'k' / 'LATIN SMALL LETTER K'
+$108,   1, 145,  8, 17,  1, 10, 10     # 'l' / 'LATIN SMALL LETTER L'
+$109,  10, 145, 12, 17,  1, 10, 14     # 'm' / 'LATIN SMALL LETTER M'
+$110,  23, 145, 10, 17,  1, 10, 12     # 'n' / 'LATIN SMALL LETTER N'
+$111,  34, 145, 10, 17,  1, 10, 12     # 'o' / 'LATIN SMALL LETTER O'
+$112,  45, 145, 10, 17,  1, 10, 12     # 'p' / 'LATIN SMALL LETTER P'
+$113, 186, 101, 10, 20,  1, 10, 12     # 'q' / 'LATIN SMALL LETTER Q'
+$114,  56, 145, 10, 17,  1, 10, 12     # 'r' / 'LATIN SMALL LETTER R'
+$115,  67, 145, 10, 17,  0, 10, 11     # 's' / 'LATIN SMALL LETTER S'
+$116,  78, 145,  9, 17,  1, 10, 11     # 't' / 'LATIN SMALL LETTER T'
+$117,  88, 145, 10, 17,  1, 10, 12     # 'u' / 'LATIN SMALL LETTER U'
+$118,  99, 145, 11, 17,  0, 10, 11     # 'v' / 'LATIN SMALL LETTER V'
+$119, 111, 145, 19, 17,  0, 10, 18     # 'w' / 'LATIN SMALL LETTER W'
+$120, 131, 145, 12, 17,  0, 10, 12     # 'x' / 'LATIN SMALL LETTER X'
+$121, 144, 145, 13, 17, -1, 10, 12     # 'y' / 'LATIN SMALL LETTER Y'
+$122, 158, 145, 10, 17,  1, 10, 12     # 'z' / 'LATIN SMALL LETTER Z'
+$124, 252,   1,  2, 24,  1,  5,  4     # '|' / 'VERTICAL LINE'
+$126,  73, 163, 14,  6,  0, 12, 13     # '~' / 'TILDE'
+$128, 210,  78, 14, 22,  1,  5, 16     # '?' / 'EURO SIGN'
+$192,  20,   1, 14, 27,  0,  0, 14     # '?' / 'LATIN CAPITAL LETTER A WITH GRAVE'
+$193,  35,   1, 14, 27,  0,  0, 14     # '?' / 'LATIN CAPITAL LETTER A WITH ACUTE'
+$194, 206,   1, 14, 25,  0,  2, 14     # '?' / 'LATIN CAPITAL LETTER A WITH CIRCUMFLEX'
+$195, 221,   1, 14, 25,  0,  2, 14     # '?' / 'LATIN CAPITAL LETTER A WITH TILDE'
+$196, 236,   1, 15, 25, -1,  2, 14     # '?' / 'LATIN CAPITAL LETTER A WITH DIAERESIS'
+$197,  50,   1, 15, 27,  0,  0, 15     # '?' / 'LATIN CAPITAL LETTER A WITH RING ABOVE'
+$198, 225,  78, 18, 22,  0,  5, 19     # '?' / 'LATIN CAPITAL LETTER AE'
+$199,   1,  29, 12, 25,  1,  5, 14     # '?' / 'LATIN CAPITAL LETTER C WITH CEDILLA'
+$200,  66,   1, 10, 27,  1,  0, 12     # '?' / 'LATIN CAPITAL LETTER E WITH GRAVE'
+$201,  77,   1, 10, 27,  1,  0, 12     # '?' / 'LATIN CAPITAL LETTER E WITH ACUTE'
+$202,  14,  29, 10, 25,  1,  2, 12     # '?' / 'LATIN CAPITAL LETTER E WITH CIRCUMFLEX'
+$203,  25,  29, 10, 25,  1,  2, 12     # '?' / 'LATIN CAPITAL LETTER E WITH DIAERESIS'
+$204,  88,   1,  6, 27,  0,  0,  6     # '?' / 'LATIN CAPITAL LETTER I WITH GRAVE'
+$205,  95,   1,  7, 27,  0,  0,  6     # '?' / 'LATIN CAPITAL LETTER I WITH ACUTE'
+$206,  36,  29,  8, 25, -1,  2,  6     # '?' / 'LATIN CAPITAL LETTER I WITH CIRCUMFLEX'
+$207,  45,  29,  8, 25,  0,  2,  7     # '?' / 'LATIN CAPITAL LETTER I WITH DIAERESIS'
+$208,   1, 101, 15, 22,  0,  5, 15     # '?' / 'LATIN CAPITAL LETTER ETH'
+$209,  54,  29, 13, 25,  1,  2, 15     # '?' / 'LATIN CAPITAL LETTER N WITH TILDE'
+$210, 103,   1, 13, 27,  1,  0, 15     # '?' / 'LATIN CAPITAL LETTER O WITH GRAVE'
+$211, 117,   1, 13, 27,  1,  0, 15     # '?' / 'LATIN CAPITAL LETTER O WITH ACUTE'
+$212,  68,  29, 13, 25,  1,  2, 15     # '?' / 'LATIN CAPITAL LETTER O WITH CIRCUMFLEX'
+$213,  82,  29, 13, 25,  1,  2, 15     # '?' / 'LATIN CAPITAL LETTER O WITH TILDE'
+$214,  96,  29, 13, 25,  1,  2, 15     # '?' / 'LATIN CAPITAL LETTER O WITH DIAERESIS'
+$216,  17, 101, 13, 22,  1,  5, 15     # '?' / 'LATIN CAPITAL LETTER O WITH STROKE'
+$217, 131,   1, 13, 27,  1,  0, 15     # '?' / 'LATIN CAPITAL LETTER U WITH GRAVE'
+$218, 145,   1, 13, 27,  1,  0, 15     # '?' / 'LATIN CAPITAL LETTER U WITH ACUTE'
+$219, 110,  29, 13, 25,  1,  2, 15     # '?' / 'LATIN CAPITAL LETTER U WITH CIRCUMFLEX'
+$220, 124,  29, 13, 25,  1,  2, 15     # '?' / 'LATIN CAPITAL LETTER U WITH DIAERESIS'
+$221, 159,   1, 16, 27, -1,  0, 15     # '?' / 'LATIN CAPITAL LETTER Y WITH ACUTE'
+$222,  31, 101, 10, 22,  1,  5, 12     # '?' / 'LATIN CAPITAL LETTER THORN'
+$223, 169, 145, 21, 17,  0, 10, 22     # '?' / 'LATIN SMALL LETTER SHARP S'
+$224, 244,  78, 11, 22,  0,  5, 11     # '?' / 'LATIN SMALL LETTER A WITH GRAVE'
+$225,  42, 101, 11, 22,  0,  5, 11     # '?' / 'LATIN SMALL LETTER A WITH ACUTE'
+$226, 197, 101, 11, 20,  0,  7, 11     # '?' / 'LATIN SMALL LETTER A WITH CIRCUMFLEX'
+$227, 209, 101, 11, 20,  0,  7, 11     # '?' / 'LATIN SMALL LETTER A WITH TILDE'
+$228, 221, 101, 12, 20,  0,  7, 12     # '?' / 'LATIN SMALL LETTER A WITH DIAERESIS'
+$229,  54, 101, 12, 22,  0,  5, 12     # '?' / 'LATIN SMALL LETTER A WITH RING ABOVE'
+$230, 191, 145, 14, 17,  0, 10, 15     # '?' / 'LATIN SMALL LETTER AE'
+$231, 234, 101, 10, 20,  1, 10, 11     # '?' / 'LATIN SMALL LETTER C WITH CEDILLA'
+$232,  67, 101,  8, 22,  1,  5, 10     # '?' / 'LATIN SMALL LETTER E WITH GRAVE'
+$233,  76, 101,  8, 22,  1,  5, 10     # '?' / 'LATIN SMALL LETTER E WITH ACUTE'
+$234, 245, 101,  8, 20,  1,  7, 10     # '?' / 'LATIN SMALL LETTER E WITH CIRCUMFLEX'
+$235,   1, 124,  8, 20,  1,  7, 10     # '?' / 'LATIN SMALL LETTER E WITH DIAERESIS'
+$236,  85, 101,  7, 22, -1,  5,  6     # '?' / 'LATIN SMALL LETTER I WITH GRAVE'
+$237,  93, 101,  8, 22, -1,  5,  6     # '?' / 'LATIN SMALL LETTER I WITH ACUTE'
+$238,  10, 124,  8, 20, -1,  7,  6     # '?' / 'LATIN SMALL LETTER I WITH CIRCUMFLEX'
+$239,  19, 124,  8, 20,  0,  7,  7     # '?' / 'LATIN SMALL LETTER I WITH DIAERESIS'
+$240, 102, 101, 14, 22,  1,  5, 16     # '?' / 'LATIN SMALL LETTER ETH'
+$241,  28, 124, 10, 20,  1,  7, 12     # '?' / 'LATIN SMALL LETTER N WITH TILDE'
+$242, 117, 101, 10, 22,  1,  5, 12     # '?' / 'LATIN SMALL LETTER O WITH GRAVE'
+$243, 128, 101, 10, 22,  1,  5, 12     # '?' / 'LATIN SMALL LETTER O WITH ACUTE'
+$244,  39, 124, 10, 20,  1,  7, 12     # '?' / 'LATIN SMALL LETTER O WITH CIRCUMFLEX'
+$245,  50, 124, 10, 20,  1,  7, 12     # '?' / 'LATIN SMALL LETTER O WITH TILDE'
+$246,  61, 124, 10, 20,  1,  7, 12     # '?' / 'LATIN SMALL LETTER O WITH DIAERESIS'
+$248, 206, 145, 10, 17,  1, 10, 12     # '?' / 'LATIN SMALL LETTER O WITH STROKE'
+$249, 139, 101, 10, 22,  1,  5, 12     # '?' / 'LATIN SMALL LETTER U WITH GRAVE'
+$250, 150, 101, 10, 22,  1,  5, 12     # '?' / 'LATIN SMALL LETTER U WITH ACUTE'
+$251,  72, 124, 10, 20,  1,  7, 12     # '?' / 'LATIN SMALL LETTER U WITH CIRCUMFLEX'
+$252,  83, 124, 10, 20,  1,  7, 12     # '?' / 'LATIN SMALL LETTER U WITH DIAERESIS'
+$253, 161, 101, 13, 22, -1,  5, 12     # '?' / 'LATIN SMALL LETTER Y WITH ACUTE'
+$254, 175, 101, 10, 22,  1,  5, 12     # '?' / 'LATIN SMALL LETTER THORN'
+$255,  94, 124, 13, 20,  0,  7, 13     # '?' / 'LATIN SMALL LETTER Y WITH DIAERESIS'
+# kerning...
+kern: $034, $065, -3      # '"' -> 'A'
+kern: $065, $034, -3      # 'A' -> '"'
+kern: $065, $039, -2      # 'A' -> '''
+kern: $065, $084, -1      # 'A' -> 'T'
+kern: $065, $086, -2      # 'A' -> 'V'
+kern: $065, $087, -3      # 'A' -> 'W'
+kern: $065, $089, -3      # 'A' -> 'Y'
+kern: $065, $116, -1      # 'A' -> 't'
+kern: $065, $118, -1      # 'A' -> 'v'
+kern: $065, $119, -2      # 'A' -> 'w'
+kern: $065, $121, -2      # 'A' -> 'y'
+kern: $068, $046, -1      # 'D' -> '.'
+kern: $070, $044, -3      # 'F' -> ','
+kern: $070, $046, -4      # 'F' -> '.'
+kern: $070, $065, -2      # 'F' -> 'A'
+kern: $070, $097, -2      # 'F' -> 'a'
+kern: $076, $034, -4      # 'L' -> '"'
+kern: $076, $039, -3      # 'L' -> '''
+kern: $076, $084, -1      # 'L' -> 'T'
+kern: $076, $086, -2      # 'L' -> 'V'
+kern: $076, $087, -2      # 'L' -> 'W'
+kern: $076, $089, -2      # 'L' -> 'Y'
+kern: $076, $121, -1      # 'L' -> 'y'
+kern: $080, $044, -5      # 'P' -> ','
+kern: $080, $046, -5      # 'P' -> '.'
+kern: $080, $065, -1      # 'P' -> 'A'
+kern: $080, $097, -1      # 'P' -> 'a'
+kern: $083, $046, -1      # 'S' -> '.'
+kern: $084, $044, -2      # 'T' -> ','
+kern: $084, $045, -2      # 'T' -> '-'
+kern: $084, $046, -2      # 'T' -> '.'
+kern: $084, $058, -1      # 'T' -> ':'
+kern: $084, $059, -1      # 'T' -> ';'
+kern: $084, $065, -1      # 'T' -> 'A'
+kern: $084, $097, -1      # 'T' -> 'a'
+kern: $084, $101, -1      # 'T' -> 'e'
+kern: $084, $104, -1      # 'T' -> 'h'
+kern: $084, $105, -1      # 'T' -> 'i'
+kern: $084, $111, -1      # 'T' -> 'o'
+kern: $084, $114, -1      # 'T' -> 'r'
+kern: $084, $117, -1      # 'T' -> 'u'
+kern: $084, $119, -1      # 'T' -> 'w'
+kern: $084, $121, -1      # 'T' -> 'y'
+kern: $086, $044, -3      # 'V' -> ','
+kern: $086, $045, -1      # 'V' -> '-'
+kern: $086, $046, -3      # 'V' -> '.'
+kern: $086, $058, -1      # 'V' -> ':'
+kern: $086, $059, -1      # 'V' -> ';'
+kern: $086, $065, -2      # 'V' -> 'A'
+kern: $086, $097, -3      # 'V' -> 'a'
+kern: $086, $111, -1      # 'V' -> 'o'
+kern: $087, $044, -3      # 'W' -> ','
+kern: $087, $045, -1      # 'W' -> '-'
+kern: $087, $046, -3      # 'W' -> '.'
+kern: $087, $058, -1      # 'W' -> ':'
+kern: $087, $059, -1      # 'W' -> ';'
+kern: $087, $065, -3      # 'W' -> 'A'
+kern: $087, $097, -3      # 'W' -> 'a'
+kern: $087, $111, -1      # 'W' -> 'o'
+kern: $089, $044, -3      # 'Y' -> ','
+kern: $089, $045, -2      # 'Y' -> '-'
+kern: $089, $046, -3      # 'Y' -> '.'
+kern: $089, $058, -2      # 'Y' -> ':'
+kern: $089, $059, -1      # 'Y' -> ';'
+kern: $089, $065, -3      # 'Y' -> 'A'
+kern: $089, $083, -1      # 'Y' -> 'S'
+kern: $089, $097, -3      # 'Y' -> 'a'
+kern: $089, $101, -1      # 'Y' -> 'e'
+kern: $089, $105, -1      # 'Y' -> 'i'
+kern: $089, $111, -1      # 'Y' -> 'o'
+kern: $089, $117, -1      # 'Y' -> 'u'
+kern: $097, $116, -1      # 'a' -> 't'
+kern: $097, $118, -2      # 'a' -> 'v'
+kern: $097, $119, -2      # 'a' -> 'w'
+kern: $097, $121, -2      # 'a' -> 'y'
+kern: $098, $121, -1      # 'b' -> 'y'
+kern: $102, $044, -2      # 'f' -> ','
+kern: $102, $046, -2      # 'f' -> '.'
+kern: $102, $097, -1      # 'f' -> 'a'
+kern: $108, $119, -1      # 'l' -> 'w'
+kern: $108, $121, -1      # 'l' -> 'y'
+kern: $112, $044, -3      # 'p' -> ','
+kern: $112, $046, -3      # 'p' -> '.'
+kern: $118, $044, -2      # 'v' -> ','
+kern: $118, $046, -2      # 'v' -> '.'
+kern: $118, $097, -2      # 'v' -> 'a'
+kern: $119, $044, -2      # 'w' -> ','
+kern: $119, $046, -2      # 'w' -> '.'
+kern: $119, $097, -2      # 'w' -> 'a'
+kern: $121, $044, -2      # 'y' -> ','
+kern: $121, $046, -2      # 'y' -> '.'
+kern: $121, $097, -2      # 'y' -> 'a'
+
+----- font\menubig_1024.font -----
+Dimensione: 17378 byte
+# SCS Font
+# Max width: 43
+# Max advance: 43
+# Typical height 'above the line': 39 (height of letter 'M')
+# Max pixels 'above the line': 48
+# Max pixels 'below the line': 8
+vert_span:56  # max difference between lowest and highest pixel in any two glyphs
+line_spacing:2  # suggested number of pixels to put between lines
+image:/font/menubig_1024.mat
+# P_x: starting column of glyph rectangle in the font bitmap
+# P_y: starting row of glyph rectangle in the font bitmap
+# W: width of the glyph rectangle
+# H: height of the glyph rectangle
+# L: left offset of the rectangle when placing it relative to current 'pen position'
+#    (negative value can be thought of as 'hard' kerning, but is used at the beginning of line too!)
+# T: top offset of the rectangle when placing it relative to current 'pen position'
+#    (the 'pen' is expected to be at the level of topmost pixel of highest glyph)
+# A: advance of the 'pen' for rendering of the following glyph
+#NUM, P_x, P_y,  W,  H,  L,  T,  A     # character / glyph name
+$032, 233, 248,  0,  0,  0, 48, 16     # ' ' / 'SPACE'
+$033, 198,  51,  8, 39,  1, 10, 11     # '!' / 'EXCLAMATION MARK'
+$034, 104, 248, 15, 11,  1, 10, 18     # '"' / 'QUOTATION MARK'
+$035,   1, 248, 25, 28,  0, 16, 25     # '#' / 'NUMBER SIGN'
+$036, 207,  51, 23, 39,  0, 10, 26     # '$' / 'DOLLAR SIGN'
+$037, 231,  51, 32, 39,  1, 10, 35     # '%' / 'PERCENT SIGN'
+$038, 264,  51, 28, 39,  1, 10, 30     # '&' / 'AMPERSAND'
+$039, 120, 248,  7, 11,  1, 10,  9     # ''' / 'APOSTROPHE'
+$040,  29,   1, 15, 48,  1,  5, 17     # '(' / 'LEFT PARENTHESIS'
+$041,  45,   1, 16, 48,  1,  5, 18     # ')' / 'RIGHT PARENTHESIS'
+$042, 394, 177, 33, 30,  0, 14, 33     # '*' / 'ASTERISK'
+$043,  80, 248, 14, 15,  1, 22, 16     # '+' / 'PLUS SIGN'
+$044,  95, 248,  8, 12,  1, 42, 10     # ',' / 'COMMA'
+$045, 192, 248, 12,  4,  2, 27, 16     # '-' / 'HYPHEN-MINUS'
+$046, 183, 248,  8,  8,  1, 41, 11     # '.' / 'FULL STOP'
+$047, 293,  51, 18, 39, -1, 10, 16     # '/' / 'SOLIDUS'
+$048, 312,  51, 25, 39,  1, 10, 28     # '0' / 'DIGIT ZERO'
+$049, 338,  51, 10, 39,  1, 10, 13     # '1' / 'DIGIT ONE'
+$050, 349,  51, 23, 39,  0, 10, 24     # '2' / 'DIGIT TWO'
+$051, 373,  51, 26, 39,  0, 10, 28     # '3' / 'DIGIT THREE'
+$052, 400,  51, 26, 39,  0, 10, 28     # '4' / 'DIGIT FOUR'
+$053, 427,  51, 26, 39,  0, 10, 27     # '5' / 'DIGIT FIVE'
+$054, 454,  51, 25, 39,  1, 10, 27     # '6' / 'DIGIT SIX'
+$055, 480,  51, 23, 39,  1, 10, 25     # '7' / 'DIGIT SEVEN'
+$056,   1,  97, 25, 39,  1, 10, 28     # '8' / 'DIGIT EIGHT'
+$057,  27,  97, 25, 39,  1, 10, 28     # '9' / 'DIGIT NINE'
+$058,  27, 248,  8, 25,  1, 24, 11     # ':' / 'COLON'
+$059, 479, 217,  8, 29,  1, 25, 11     # ';' / 'SEMICOLON'
+$060, 488, 217, 18, 22,  1, 18, 21     # '<' / 'LESS-THAN SIGN'
+$061, 153, 248, 15, 10,  2, 24, 18     # '=' / 'EQUALS SIGN'
+$062,  36, 248, 18, 22,  2, 18, 21     # '>' / 'GREATER-THAN SIGN'
+$063,  53,  97, 22, 39,  0, 10, 23     # '?' / 'QUESTION MARK'
+$064, 358, 177, 35, 34,  1, 15, 38     # '@' / 'COMMERCIAL AT'
+$065,  76,  97, 26, 39,  0, 10, 25     # 'A' / 'LATIN CAPITAL LETTER A'
+$066, 487,   1, 24, 39,  2, 10, 28     # 'B' / 'LATIN CAPITAL LETTER B'
+$067, 103,  97, 23, 39,  1, 10, 25     # 'C' / 'LATIN CAPITAL LETTER C'
+$068, 127,  97, 23, 39,  2, 10, 27     # 'D' / 'LATIN CAPITAL LETTER D'
+$069, 151,  97, 19, 39,  2, 10, 22     # 'E' / 'LATIN CAPITAL LETTER E'
+$070, 171,  97, 19, 39,  2, 10, 22     # 'F' / 'LATIN CAPITAL LETTER F'
+$071, 191,  97, 22, 39,  1, 10, 25     # 'G' / 'LATIN CAPITAL LETTER G'
+$072, 214,  97, 23, 39,  2, 10, 27     # 'H' / 'LATIN CAPITAL LETTER H'
+$073, 238,  97,  8, 39,  2, 10, 12     # 'I' / 'LATIN CAPITAL LETTER I'
+$074, 247,  97, 23, 39,  0, 10, 25     # 'J' / 'LATIN CAPITAL LETTER J'
+$075, 271,  97, 24, 39,  2, 10, 27     # 'K' / 'LATIN CAPITAL LETTER K'
+$076, 296,  97, 19, 39,  2, 10, 22     # 'L' / 'LATIN CAPITAL LETTER L'
+$077, 316,  97, 28, 39,  2, 10, 32     # 'M' / 'LATIN CAPITAL LETTER M'
+$078, 345,  97, 23, 39,  2, 10, 27     # 'N' / 'LATIN CAPITAL LETTER N'
+$079, 369,  97, 23, 39,  1, 10, 26     # 'O' / 'LATIN CAPITAL LETTER O'
+$080, 393,  97, 23, 39,  2, 10, 26     # 'P' / 'LATIN CAPITAL LETTER P'
+$081, 310,   1, 23, 46,  1, 10, 26     # 'Q' / 'LATIN CAPITAL LETTER Q'
+$082, 417,  97, 23, 39,  2, 10, 27     # 'R' / 'LATIN CAPITAL LETTER R'
+$083, 441,  97, 24, 39,  0, 10, 26     # 'S' / 'LATIN CAPITAL LETTER S'
+$084, 466,  97, 21, 39,  1, 10, 23     # 'T' / 'LATIN CAPITAL LETTER T'
+$085, 488,  97, 23, 39,  2, 10, 27     # 'U' / 'LATIN CAPITAL LETTER U'
+$086,   1, 137, 26, 39,  0, 10, 25     # 'V' / 'LATIN CAPITAL LETTER V'
+$087,  28, 137, 43, 39,  0, 10, 43     # 'W' / 'LATIN CAPITAL LETTER W'
+$088,  72, 137, 26, 39,  0, 10, 26     # 'X' / 'LATIN CAPITAL LETTER X'
+$089,  99, 137, 29, 39,  0, 10, 29     # 'Y' / 'LATIN CAPITAL LETTER Y'
+$090, 129, 137, 23, 39,  1, 10, 25     # 'Z' / 'LATIN CAPITAL LETTER Z'
+$091, 334,   1, 12, 46,  2,  6, 15     # '[' / 'LEFT SQUARE BRACKET'
+$092, 153, 137, 18, 39, -1, 10, 16     # '\' / 'REVERSE SOLIDUS'
+$093, 347,   1, 13, 46,  1,  6, 16     # ']' / 'RIGHT SQUARE BRACKET'
+$094,  55, 248, 24, 16, -1, 21, 23     # '^' / 'CIRCUMFLEX ACCENT'
+$095, 205, 248, 27,  4,  1, 49, 29     # '_' / 'LOW LINE'
+$096, 169, 248, 13, 10, -2,  1,  9     # '`' / 'GRAVE ACCENT'
+$097, 428, 177, 20, 30,  0, 19, 20     # 'a' / 'LATIN SMALL LETTER A'
+$098, 449, 177, 18, 30,  2, 19, 22     # 'b' / 'LATIN SMALL LETTER B'
+$099, 468, 177, 18, 30,  1, 19, 20     # 'c' / 'LATIN SMALL LETTER C'
+$100, 487, 177, 18, 30,  2, 19, 22     # 'd' / 'LATIN SMALL LETTER D'
+$101,   1, 217, 14, 30,  2, 19, 17     # 'e' / 'LATIN SMALL LETTER E'
+$102,  16, 217, 14, 30,  2, 19, 17     # 'f' / 'LATIN SMALL LETTER F'
+$103,  31, 217, 17, 30,  1, 19, 20     # 'g' / 'LATIN SMALL LETTER G'
+$104,  49, 217, 18, 30,  2, 19, 22     # 'h' / 'LATIN SMALL LETTER H'
+$105, 504,  51,  7, 30,  2, 19, 11     # 'i' / 'LATIN SMALL LETTER I'
+$106,  68, 217, 18, 30,  0, 19, 20     # 'j' / 'LATIN SMALL LETTER J'
+$107,  87, 217, 19, 30,  1, 19, 21     # 'k' / 'LATIN SMALL LETTER K'
+$108, 107, 217, 14, 30,  2, 19, 17     # 'l' / 'LATIN SMALL LETTER L'
+$109, 122, 217, 21, 30,  2, 19, 25     # 'm' / 'LATIN SMALL LETTER M'
+$110, 144, 217, 18, 30,  2, 19, 22     # 'n' / 'LATIN SMALL LETTER N'
+$111, 163, 217, 18, 30,  1, 19, 21     # 'o' / 'LATIN SMALL LETTER O'
+$112, 182, 217, 18, 30,  2, 19, 21     # 'p' / 'LATIN SMALL LETTER P'
+$113,  59, 177, 18, 36,  1, 19, 21     # 'q' / 'LATIN SMALL LETTER Q'
+$114, 201, 217, 18, 30,  2, 19, 22     # 'r' / 'LATIN SMALL LETTER R'
+$115, 220, 217, 18, 30,  1, 19, 21     # 's' / 'LATIN SMALL LETTER S'
+$116, 239, 217, 16, 30,  1, 19, 18     # 't' / 'LATIN SMALL LETTER T'
+$117, 256, 217, 18, 30,  2, 19, 22     # 'u' / 'LATIN SMALL LETTER U'
+$118, 275, 217, 20, 30,  0, 19, 20     # 'v' / 'LATIN SMALL LETTER V'
+$119, 296, 217, 34, 30,  0, 19, 34     # 'w' / 'LATIN SMALL LETTER W'
+$120, 331, 217, 21, 30,  0, 19, 21     # 'x' / 'LATIN SMALL LETTER X'
+$121, 353, 217, 23, 30,  0, 19, 23     # 'y' / 'LATIN SMALL LETTER Y'
+$122, 377, 217, 18, 30,  1, 19, 20     # 'z' / 'LATIN SMALL LETTER Z'
+$124, 194,  51,  3, 44,  1, 10,  6     # '|' / 'VERTICAL LINE'
+$126, 128, 248, 24, 11,  1, 21, 23     # '~' / 'TILDE'
+$128, 172, 137, 25, 39,  1, 10, 27     # '?' / 'EURO SIGN'
+$192,  62,   1, 26, 47,  0,  2, 25     # '?' / 'LATIN CAPITAL LETTER A WITH GRAVE'
+$193,  89,   1, 26, 47,  0,  2, 25     # '?' / 'LATIN CAPITAL LETTER A WITH ACUTE'
+$194, 433,   1, 26, 45,  0,  4, 25     # '?' / 'LATIN CAPITAL LETTER A WITH CIRCUMFLEX'
+$195, 460,   1, 26, 45,  0,  4, 25     # '?' / 'LATIN CAPITAL LETTER A WITH TILDE'
+$196,   1,  51, 26, 45, -1,  4, 25     # '?' / 'LATIN CAPITAL LETTER A WITH DIAERESIS'
+$197,   1,   1, 27, 49, -1,  0, 26     # '?' / 'LATIN CAPITAL LETTER A WITH RING ABOVE'
+$198, 198, 137, 32, 39,  1, 10, 34     # '?' / 'LATIN CAPITAL LETTER AE'
+$199,  28,  51, 23, 45,  1, 10, 25     # '?' / 'LATIN CAPITAL LETTER C WITH CEDILLA'
+$200, 116,   1, 19, 47,  1,  2, 21     # '?' / 'LATIN CAPITAL LETTER E WITH GRAVE'
+$201, 136,   1, 19, 47,  1,  2, 21     # '?' / 'LATIN CAPITAL LETTER E WITH ACUTE'
+$202,  52,  51, 19, 45,  1,  4, 21     # '?' / 'LATIN CAPITAL LETTER E WITH CIRCUMFLEX'
+$203,  72,  51, 19, 45,  1,  4, 21     # '?' / 'LATIN CAPITAL LETTER E WITH DIAERESIS'
+$204, 156,   1, 13, 47, -1,  2, 12     # '?' / 'LATIN CAPITAL LETTER I WITH GRAVE'
+$205, 170,   1, 13, 47, -1,  2, 12     # '?' / 'LATIN CAPITAL LETTER I WITH ACUTE'
+$206,  92,  51, 14, 45, -1,  4, 12     # '?' / 'LATIN CAPITAL LETTER I WITH CIRCUMFLEX'
+$207, 107,  51, 14, 45,  0,  4, 13     # '?' / 'LATIN CAPITAL LETTER I WITH DIAERESIS'
+$208, 231, 137, 25, 39,  1, 10, 27     # '?' / 'LATIN CAPITAL LETTER ETH'
+$209, 122,  51, 23, 45,  2,  4, 27     # '?' / 'LATIN CAPITAL LETTER N WITH TILDE'
+$210, 184,   1, 23, 47,  1,  2, 26     # '?' / 'LATIN CAPITAL LETTER O WITH GRAVE'
+$211, 208,   1, 23, 47,  1,  2, 26     # '?' / 'LATIN CAPITAL LETTER O WITH ACUTE'
+$212, 361,   1, 23, 46,  1,  3, 26     # '?' / 'LATIN CAPITAL LETTER O WITH CIRCUMFLEX'
+$213, 385,   1, 23, 46,  1,  3, 26     # '?' / 'LATIN CAPITAL LETTER O WITH TILDE'
+$214, 146,  51, 23, 45,  1,  4, 26     # '?' / 'LATIN CAPITAL LETTER O WITH DIAERESIS'
+$216, 257, 137, 23, 39,  1, 10, 26     # '?' / 'LATIN CAPITAL LETTER O WITH STROKE'
+$217, 232,   1, 23, 47,  2,  2, 27     # '?' / 'LATIN CAPITAL LETTER U WITH GRAVE'
+$218, 256,   1, 23, 47,  2,  2, 27     # '?' / 'LATIN CAPITAL LETTER U WITH ACUTE'
+$219, 409,   1, 23, 46,  2,  3, 27     # '?' / 'LATIN CAPITAL LETTER U WITH CIRCUMFLEX'
+$220, 170,  51, 23, 45,  2,  4, 27     # '?' / 'LATIN CAPITAL LETTER U WITH DIAERESIS'
+$221, 280,   1, 29, 47,  0,  2, 29     # '?' / 'LATIN CAPITAL LETTER Y WITH ACUTE'
+$222, 281, 137, 19, 39,  1, 10, 22     # '?' / 'LATIN CAPITAL LETTER THORN'
+$223, 396, 217, 37, 30,  1, 19, 40     # '?' / 'LATIN SMALL LETTER SHARP S'
+$224, 301, 137, 20, 39,  0, 10, 20     # '?' / 'LATIN SMALL LETTER A WITH GRAVE'
+$225, 322, 137, 20, 39,  0, 10, 20     # '?' / 'LATIN SMALL LETTER A WITH ACUTE'
+$226,  78, 177, 20, 36,  0, 13, 20     # '?' / 'LATIN SMALL LETTER A WITH CIRCUMFLEX'
+$227,  99, 177, 20, 36,  0, 13, 20     # '?' / 'LATIN SMALL LETTER A WITH TILDE'
+$228, 120, 177, 20, 36,  0, 13, 21     # '?' / 'LATIN SMALL LETTER A WITH DIAERESIS'
+$229, 343, 137, 21, 39,  0, 10, 22     # '?' / 'LATIN SMALL LETTER A WITH RING ABOVE'
+$230, 434, 217, 25, 30,  0, 19, 26     # '?' / 'LATIN SMALL LETTER AE'
+$231, 141, 177, 17, 36,  1, 19, 19     # '?' / 'LATIN SMALL LETTER C WITH CEDILLA'
+$232, 365, 137, 14, 39,  1, 10, 16     # '?' / 'LATIN SMALL LETTER E WITH GRAVE'
+$233, 380, 137, 14, 39,  1, 10, 16     # '?' / 'LATIN SMALL LETTER E WITH ACUTE'
+$234, 159, 177, 14, 36,  1, 13, 16     # '?' / 'LATIN SMALL LETTER E WITH CIRCUMFLEX'
+$235, 174, 177, 14, 36,  1, 13, 16     # '?' / 'LATIN SMALL LETTER E WITH DIAERESIS'
+$236, 395, 137, 12, 39, -1, 10, 10     # '?' / 'LATIN SMALL LETTER I WITH GRAVE'
+$237, 408, 137, 13, 39, -1, 10, 11     # '?' / 'LATIN SMALL LETTER I WITH ACUTE'
+$238, 189, 177, 15, 36, -2, 13, 11     # '?' / 'LATIN SMALL LETTER I WITH CIRCUMFLEX'
+$239, 205, 177, 14, 36, -1, 13, 11     # '?' / 'LATIN SMALL LETTER I WITH DIAERESIS'
+$240, 422, 137, 25, 39,  1, 10, 27     # '?' / 'LATIN SMALL LETTER ETH'
+$241, 220, 177, 18, 36,  2, 13, 22     # '?' / 'LATIN SMALL LETTER N WITH TILDE'
+$242,  21, 177, 18, 38,  1, 11, 21     # '?' / 'LATIN SMALL LETTER O WITH GRAVE'
+$243,  40, 177, 18, 38,  1, 11, 21     # '?' / 'LATIN SMALL LETTER O WITH ACUTE'
+$244, 239, 177, 18, 36,  1, 13, 21     # '?' / 'LATIN SMALL LETTER O WITH CIRCUMFLEX'
+$245, 258, 177, 18, 36,  1, 13, 21     # '?' / 'LATIN SMALL LETTER O WITH TILDE'
+$246, 277, 177, 18, 36,  1, 13, 21     # '?' / 'LATIN SMALL LETTER O WITH DIAERESIS'
+$248, 460, 217, 18, 30,  1, 19, 21     # '?' / 'LATIN SMALL LETTER O WITH STROKE'
+$249, 448, 137, 18, 39,  2, 10, 22     # '?' / 'LATIN SMALL LETTER U WITH GRAVE'
+$250, 467, 137, 18, 39,  2, 10, 22     # '?' / 'LATIN SMALL LETTER U WITH ACUTE'
+$251, 296, 177, 18, 36,  2, 13, 22     # '?' / 'LATIN SMALL LETTER U WITH CIRCUMFLEX'
+$252, 315, 177, 18, 36,  2, 13, 22     # '?' / 'LATIN SMALL LETTER U WITH DIAERESIS'
+$253, 486, 137, 23, 39,  0, 10, 23     # '?' / 'LATIN SMALL LETTER Y WITH ACUTE'
+$254,   1, 177, 19, 39,  1, 10, 22     # '?' / 'LATIN SMALL LETTER THORN'
+$255, 334, 177, 23, 36,  0, 13, 23     # '?' / 'LATIN SMALL LETTER Y WITH DIAERESIS'
+# kerning...
+kern: $034, $065, -5      # '"' -> 'A'
+kern: $065, $034, -4      # 'A' -> '"'
+kern: $065, $039, -4      # 'A' -> '''
+kern: $065, $084, -2      # 'A' -> 'T'
+kern: $065, $086, -4      # 'A' -> 'V'
+kern: $065, $087, -4      # 'A' -> 'W'
+kern: $065, $089, -4      # 'A' -> 'Y'
+kern: $065, $116, -1      # 'A' -> 't'
+kern: $065, $118, -2      # 'A' -> 'v'
+kern: $065, $119, -3      # 'A' -> 'w'
+kern: $065, $121, -3      # 'A' -> 'y'
+kern: $066, $046, -1      # 'B' -> '.'
+kern: $068, $044, -1      # 'D' -> ','
+kern: $068, $046, -1      # 'D' -> '.'
+kern: $068, $089, -1      # 'D' -> 'Y'
+kern: $070, $044, -6      # 'F' -> ','
+kern: $070, $046, -6      # 'F' -> '.'
+kern: $070, $065, -3      # 'F' -> 'A'
+kern: $070, $097, -3      # 'F' -> 'a'
+kern: $070, $101, -1      # 'F' -> 'e'
+kern: $070, $105, -1      # 'F' -> 'i'
+kern: $070, $114, -1      # 'F' -> 'r'
+kern: $074, $044, -1      # 'J' -> ','
+kern: $074, $046, -1      # 'J' -> '.'
+kern: $075, $067, -1      # 'K' -> 'C'
+kern: $075, $079, -1      # 'K' -> 'O'
+kern: $075, $117, -1      # 'K' -> 'u'
+kern: $076, $034, -6      # 'L' -> '"'
+kern: $076, $039, -6      # 'L' -> '''
+kern: $076, $084, -2      # 'L' -> 'T'
+kern: $076, $086, -4      # 'L' -> 'V'
+kern: $076, $087, -4      # 'L' -> 'W'
+kern: $076, $089, -4      # 'L' -> 'Y'
+kern: $076, $121, -2      # 'L' -> 'y'
+kern: $079, $044, -1      # 'O' -> ','
+kern: $079, $046, -1      # 'O' -> '.'
+kern: $079, $084, -1      # 'O' -> 'T'
+kern: $079, $089, -1      # 'O' -> 'Y'
+kern: $080, $044, -9      # 'P' -> ','
+kern: $080, $046,-10      # 'P' -> '.'
+kern: $080, $065, -2      # 'P' -> 'A'
+kern: $080, $097, -2      # 'P' -> 'a'
+kern: $081, $046, -1      # 'Q' -> '.'
+kern: $082, $084, -1      # 'R' -> 'T'
+kern: $083, $044, -1      # 'S' -> ','
+kern: $083, $046, -1      # 'S' -> '.'
+kern: $084, $044, -3      # 'T' -> ','
+kern: $084, $045, -3      # 'T' -> '-'
+kern: $084, $046, -3      # 'T' -> '.'
+kern: $084, $058, -2      # 'T' -> ':'
+kern: $084, $059, -2      # 'T' -> ';'
+kern: $084, $065, -2      # 'T' -> 'A'
+kern: $084, $079, -1      # 'T' -> 'O'
+kern: $084, $097, -2      # 'T' -> 'a'
+kern: $084, $101, -2      # 'T' -> 'e'
+kern: $084, $104, -2      # 'T' -> 'h'
+kern: $084, $105, -2      # 'T' -> 'i'
+kern: $084, $111, -2      # 'T' -> 'o'
+kern: $084, $114, -2      # 'T' -> 'r'
+kern: $084, $117, -2      # 'T' -> 'u'
+kern: $084, $119, -1      # 'T' -> 'w'
+kern: $084, $121, -1      # 'T' -> 'y'
+kern: $085, $044, -1      # 'U' -> ','
+kern: $085, $046, -1      # 'U' -> '.'
+kern: $086, $044, -5      # 'V' -> ','
+kern: $086, $045, -2      # 'V' -> '-'
+kern: $086, $046, -5      # 'V' -> '.'
+kern: $086, $058, -2      # 'V' -> ':'
+kern: $086, $059, -1      # 'V' -> ';'
+kern: $086, $065, -4      # 'V' -> 'A'
+kern: $086, $097, -4      # 'V' -> 'a'
+kern: $086, $111, -1      # 'V' -> 'o'
+kern: $087, $044, -5      # 'W' -> ','
+kern: $087, $045, -2      # 'W' -> '-'
+kern: $087, $046, -5      # 'W' -> '.'
+kern: $087, $058, -2      # 'W' -> ':'
+kern: $087, $059, -2      # 'W' -> ';'
+kern: $087, $065, -5      # 'W' -> 'A'
+kern: $087, $097, -5      # 'W' -> 'a'
+kern: $087, $101, -1      # 'W' -> 'e'
+kern: $087, $104, -1      # 'W' -> 'h'
+kern: $087, $105, -1      # 'W' -> 'i'
+kern: $087, $111, -2      # 'W' -> 'o'
+kern: $087, $117, -1      # 'W' -> 'u'
+kern: $089, $044, -6      # 'Y' -> ','
+kern: $089, $045, -3      # 'Y' -> '-'
+kern: $089, $046, -6      # 'Y' -> '.'
+kern: $089, $058, -3      # 'Y' -> ':'
+kern: $089, $059, -2      # 'Y' -> ';'
+kern: $089, $065, -5      # 'Y' -> 'A'
+kern: $089, $079, -1      # 'Y' -> 'O'
+kern: $089, $083, -1      # 'Y' -> 'S'
+kern: $089, $097, -5      # 'Y' -> 'a'
+kern: $089, $101, -2      # 'Y' -> 'e'
+kern: $089, $105, -2      # 'Y' -> 'i'
+kern: $089, $111, -2      # 'Y' -> 'o'
+kern: $089, $117, -1      # 'Y' -> 'u'
+kern: $097, $116, -1      # 'a' -> 't'
+kern: $097, $118, -3      # 'a' -> 'v'
+kern: $097, $119, -3      # 'a' -> 'w'
+kern: $097, $121, -3      # 'a' -> 'y'
+kern: $098, $118, -1      # 'b' -> 'v'
+kern: $098, $121, -1      # 'b' -> 'y'
+kern: $102, $044, -4      # 'f' -> ','
+kern: $102, $046, -4      # 'f' -> '.'
+kern: $102, $097, -2      # 'f' -> 'a'
+kern: $108, $119, -2      # 'l' -> 'w'
+kern: $108, $121, -2      # 'l' -> 'y'
+kern: $112, $044, -6      # 'p' -> ','
+kern: $112, $046, -6      # 'p' -> '.'
+kern: $118, $044, -3      # 'v' -> ','
+kern: $118, $046, -3      # 'v' -> '.'
+kern: $118, $097, -3      # 'v' -> 'a'
+kern: $119, $044, -3      # 'w' -> ','
+kern: $119, $046, -4      # 'w' -> '.'
+kern: $119, $097, -3      # 'w' -> 'a'
+kern: $121, $044, -3      # 'y' -> ','
+kern: $121, $046, -4      # 'y' -> '.'
+kern: $121, $097, -3      # 'y' -> 'a'
+
+----- font\text_768.font -----
+Dimensione: 8819 byte
+# SCS Font
+# Max width: 14
+# Max advance: 13
+# Typical height 'above the line': 11 (height of letter 'M')
+# Max pixels 'above the line': 14
+# Max pixels 'below the line': 4
+vert_span:18  # max difference between lowest and highest pixel in any two glyphs
+line_spacing:2  # suggested number of pixels to put between lines
+image:/font/text_768.mat
+# P_x: starting column of glyph rectangle in the font bitmap
+# P_y: starting row of glyph rectangle in the font bitmap
+# W: width of the glyph rectangle
+# H: height of the glyph rectangle
+# L: left offset of the rectangle when placing it relative to current 'pen position'
+#    (negative value can be thought of as 'hard' kerning, but is used at the beginning of line too!)'
+# T: top offset of the rectangle when placing it relative to current 'pen position'
+#    (the 'pen' is expected to be at the level of topmost pixel of highest glyph)
+# A: advance of the 'pen' for rendering of the following glyph
+#NUM, P_x, P_y,  W,  H,  L,  T,  A     # char
+$032, 128,   1,  0,  0,  0, 14,  5     # ' '
+$033,  14,  17,  2, 11,  2,  3,  5     # '!'
+$034,  92,  66,  5,  3,  1,  3,  6     # '"'
+$035,  17,  17,  8, 11,  0,  3,  8     # '#'
+$036,  10,   1,  8, 14,  0,  2,  9     # '$'
+$037,  26,  17, 10, 11,  0,  3, 10     # '%'
+$038,  37,  17,  9, 11,  1,  3, 11     # '&'
+$039, 126,  30,  2,  3,  1,  3,  4     # '''
+$040,   1,   1,  4, 15,  1,  3,  6     # '('
+$041,   6,   1,  3, 15,  1,  3,  5     # ')'
+$042,  64,  66,  6,  6,  0,  3,  6     # '*'
+$043,  56,  66,  7,  7,  1,  6,  9     # '+'
+$044,  71,  66,  4,  5,  0, 12,  5     # ','
+$045, 103,  66,  4,  2,  1,  8,  6     # '-'
+$046, 125,  54,  3,  3,  1, 11,  5     # '.'
+$047,  47,  17,  6, 11,  0,  3,  6     # '/'
+$048,  54,  17,  8, 11,  1,  3,  9     # '0'
+$049,  63,  17,  5, 11,  1,  3,  9     # '1'
+$050,  69,  17,  8, 11,  0,  3,  9     # '2'
+$051,  78,  17,  7, 11,  0,  3,  8     # '3'
+$052,  86,  17,  8, 11,  0,  3,  9     # '4'
+$053,  95,  17,  7, 11,  1,  3,  9     # '5'
+$054,  75,   1,  7, 12,  1,  2,  9     # '6'
+$055, 103,  17,  7, 11,  1,  3,  8     # '7'
+$056, 111,  17,  7, 11,  1,  3,  9     # '8'
+$057,  83,   1,  7, 12,  1,  3,  9     # '9'
+$058,  45,  54,  3,  8,  1,  6,  5     # ':'
+$059,  91,   1,  4, 12,  0,  6,  5     # ';'
+$060,  49,  54,  6,  8,  1,  5,  9     # '<'
+$061,  76,  66,  7,  5,  1,  7,  9     # '='
+$062,  56,  54,  6,  8,  2,  5,  9     # '>'
+$063, 119,  17,  6, 11,  0,  3,  7     # '?'
+$064,   1,  30, 11, 11,  1,  4, 12     # '@'
+$065,  13,  30, 10, 11,  0,  3, 10     # 'A'
+$066,  24,  30,  7, 11,  1,  3,  9     # 'B'
+$067,  32,  30,  9, 11,  1,  3, 10     # 'C'
+$068,  42,  30,  8, 11,  1,  3, 10     # 'D'
+$069,  51,  30,  7, 11,  1,  3,  8     # 'E'
+$070,  59,  30,  8, 11,  1,  3,  9     # 'F'
+$071,  68,  30,  9, 11,  1,  3, 11     # 'G'
+$072,  78,  30,  8, 11,  1,  3, 10     # 'H'
+$073, 126,  17,  2, 11,  1,  3,  4     # 'I'
+$074,  87,  30,  7, 11,  0,  3,  8     # 'J'
+$075,  95,  30,  9, 11,  1,  3,  9     # 'K'
+$076, 105,  30,  7, 11,  1,  3,  8     # 'L'
+$077, 113,  30, 12, 11,  0,  3, 11     # 'M'
+$078,   1,  42,  8, 11,  1,  3, 10     # 'N'
+$079,  10,  42,  9, 11,  1,  3, 11     # 'O'
+$080,  20,  42,  7, 11,  1,  3,  9     # 'P'
+$081,  63,   1, 11, 13,  1,  3, 11     # 'Q'
+$082,  28,  42,  9, 11,  1,  3,  9     # 'R'
+$083,  38,  42,  8, 11,  0,  3,  9     # 'S'
+$084,  47,  42,  9, 11,  0,  3,  9     # 'T'
+$085,  57,  42,  8, 11,  1,  3, 10     # 'U'
+$086,  66,  42, 10, 11,  0,  3,  9     # 'V'
+$087,  77,  42, 14, 11,  0,  3, 13     # 'W'
+$088,  92,  42,  9, 11,  0,  3,  9     # 'X'
+$089, 102,  42, 10, 11,  0,  3, 10     # 'Y'
+$090, 113,  42,  7, 11,  1,  3,  9     # 'Z'
+$091,  19,   1,  4, 14,  1,  3,  6     # '['
+$092, 121,  42,  7, 11, -1,  3,  5     # '\'
+$093,  24,   1,  4, 14,  1,  3,  6     # ']'
+$094,  84,  66,  7,  4,  1,  3,  9     # '^'
+$095, 108,  66,  9,  2,  0, 14,  9     # '_'
+$096,  98,  66,  4,  3,  2,  3,  9     # '`'
+$097,  63,  54,  8,  8,  0,  6,  8     # 'a'
+$098,  96,   1,  7, 12,  1,  2,  9     # 'b'
+$099,  72,  54,  7,  8,  0,  6,  7     # 'c'
+$100, 104,   1,  7, 12,  1,  2,  9     # 'd'
+$101,  80,  54,  8,  8,  0,  6,  8     # 'e'
+$102,   1,  54,  7, 11,  0,  3,  6     # 'f'
+$103, 112,   1,  7, 12,  0,  5,  7     # 'g'
+$104, 120,   1,  7, 12,  1,  2,  9     # 'h'
+$105,   9,  54,  3, 11,  0,  3,  4     # 'i'
+$106,  29,   1,  5, 14, -1,  3,  5     # 'j'
+$107,   1,  17,  8, 12,  1,  2,  8     # 'k'
+$108,  10,  17,  3, 12,  1,  2,  4     # 'l'
+$109,  89,  54, 11,  8,  1,  6, 13     # 'm'
+$110, 101,  54,  7,  8,  1,  6,  9     # 'n'
+$111, 109,  54,  8,  8,  0,  6,  8     # 'o'
+$112,  13,  54,  7, 11,  1,  6,  9     # 'p'
+$113,  21,  54,  7, 11,  1,  6,  9     # 'q'
+$114, 118,  54,  6,  8,  1,  6,  7     # 'r'
+$115,   1,  66,  6,  8,  0,  6,  6     # 's'
+$116,  29,  54,  6, 11,  0,  3,  6     # 't'
+$117,   8,  66,  7,  8,  1,  6,  9     # 'u'
+$118,  16,  66,  8,  8,  0,  6,  8     # 'v'
+$119,  25,  66, 12,  8,  0,  6, 12     # 'w'
+$120,  38,  66,  9,  8,  0,  6,  8     # 'x'
+$121,  36,  54,  8, 11,  0,  6,  8     # 'y'
+$122,  48,  66,  7,  8,  0,  6,  8     # 'z'
+$123,  35,   1,  6, 14,  1,  3,  7     # '{'
+$124,  42,   1,  2, 14,  4,  3, 10     # '|'
+$125,  45,   1,  6, 14,  0,  3,  7     # '}'
+$126, 118,  66,  7,  2,  1,  8,  9     # '~'
+$193,  52,   1, 10, 14,  0,  0, 10     # '?'
+# kerning...
+kern: $032, $065, -1      # ' ' -> 'A'
+kern: $065, $032, -1      # 'A' -> ' '
+kern: $065, $084, -1      # 'A' -> 'T'
+kern: $065, $086, -1      # 'A' -> 'V'
+kern: $065, $087, -1      # 'A' -> 'W'
+kern: $065, $089, -1      # 'A' -> 'Y'
+kern: $070, $044, -2      # 'F' -> ','
+kern: $070, $046, -2      # 'F' -> '.'
+kern: $070, $065, -1      # 'F' -> 'A'
+kern: $070, $097, -1      # 'F' -> 'a'
+kern: $070, $101, -1      # 'F' -> 'e'
+kern: $070, $111, -1      # 'F' -> 'o'
+kern: $070, $117, -1      # 'F' -> 'u'
+kern: $076, $032, -1      # 'L' -> ' '
+kern: $076, $084, -1      # 'L' -> 'T'
+kern: $076, $086, -1      # 'L' -> 'V'
+kern: $076, $087, -1      # 'L' -> 'W'
+kern: $076, $089, -1      # 'L' -> 'Y'
+kern: $076, $121, -1      # 'L' -> 'y'
+kern: $080, $044, -2      # 'P' -> ','
+kern: $080, $046, -2      # 'P' -> '.'
+kern: $080, $065, -1      # 'P' -> 'A'
+kern: $080, $097, -1      # 'P' -> 'a'
+kern: $080, $101, -1      # 'P' -> 'e'
+kern: $080, $111, -1      # 'P' -> 'o'
+kern: $082, $084, -1      # 'R' -> 'T'
+kern: $082, $086, -1      # 'R' -> 'V'
+kern: $082, $087, -1      # 'R' -> 'W'
+kern: $082, $089, -1      # 'R' -> 'Y'
+kern: $084, $044, -2      # 'T' -> ','
+kern: $084, $045, -1      # 'T' -> '-'
+kern: $084, $046, -2      # 'T' -> '.'
+kern: $084, $058, -2      # 'T' -> ':'
+kern: $084, $059, -2      # 'T' -> ';'
+kern: $084, $065, -1      # 'T' -> 'A'
+kern: $084, $079, -1      # 'T' -> 'O'
+kern: $084, $097, -2      # 'T' -> 'a'
+kern: $084, $099, -2      # 'T' -> 'c'
+kern: $084, $101, -2      # 'T' -> 'e'
+kern: $084, $105, -1      # 'T' -> 'i'
+kern: $084, $111, -2      # 'T' -> 'o'
+kern: $084, $114, -2      # 'T' -> 'r'
+kern: $084, $115, -2      # 'T' -> 's'
+kern: $084, $117, -1      # 'T' -> 'u'
+kern: $084, $119, -1      # 'T' -> 'w'
+kern: $084, $121, -1      # 'T' -> 'y'
+kern: $086, $044, -2      # 'V' -> ','
+kern: $086, $045, -1      # 'V' -> '-'
+kern: $086, $046, -1      # 'V' -> '.'
+kern: $086, $058, -1      # 'V' -> ':'
+kern: $086, $059, -1      # 'V' -> ';'
+kern: $086, $065, -1      # 'V' -> 'A'
+kern: $086, $097, -1      # 'V' -> 'a'
+kern: $086, $101, -1      # 'V' -> 'e'
+kern: $086, $111, -1      # 'V' -> 'o'
+kern: $086, $114, -1      # 'V' -> 'r'
+kern: $086, $117, -1      # 'V' -> 'u'
+kern: $086, $121, -1      # 'V' -> 'y'
+kern: $087, $044, -1      # 'W' -> ','
+kern: $087, $046, -1      # 'W' -> '.'
+kern: $087, $065, -1      # 'W' -> 'A'
+kern: $087, $097, -1      # 'W' -> 'a'
+kern: $089, $044, -2      # 'Y' -> ','
+kern: $089, $045, -1      # 'Y' -> '-'
+kern: $089, $046, -2      # 'Y' -> '.'
+kern: $089, $058, -1      # 'Y' -> ':'
+kern: $089, $059, -1      # 'Y' -> ';'
+kern: $089, $065, -1      # 'Y' -> 'A'
+kern: $089, $097, -1      # 'Y' -> 'a'
+kern: $089, $101, -1      # 'Y' -> 'e'
+kern: $089, $105, -1      # 'Y' -> 'i'
+kern: $089, $111, -1      # 'Y' -> 'o'
+kern: $089, $112, -1      # 'Y' -> 'p'
+kern: $089, $113, -1      # 'Y' -> 'q'
+kern: $089, $117, -1      # 'Y' -> 'u'
+kern: $089, $118, -1      # 'Y' -> 'v'
+kern: $114, $044, -2      # 'r' -> ','
+kern: $114, $046, -2      # 'r' -> '.'
+kern: $118, $044, -2      # 'v' -> ','
+kern: $118, $046, -2      # 'v' -> '.'
+kern: $119, $044, -1      # 'w' -> ','
+kern: $119, $046, -1      # 'w' -> '.'
+kern: $121, $044, -2      # 'y' -> ','
+kern: $121, $046, -2      # 'y' -> '.'
+
+----- font\text_1024.font -----
+Dimensione: 8940 byte
+# SCS Font
+# Max width: 18
+# Max advance: 17
+# Typical height 'above the line': 13 (height of letter 'M')
+# Max pixels 'above the line': 17
+# Max pixels 'below the line': 5
+vert_span:22  # max difference between lowest and highest pixel in any two glyphs
+line_spacing:2  # suggested number of pixels to put between lines
+image:/font/text_1024.mat
+# P_x: starting column of glyph rectangle in the font bitmap
+# P_y: starting row of glyph rectangle in the font bitmap
+# W: width of the glyph rectangle
+# H: height of the glyph rectangle
+# L: left offset of the rectangle when placing it relative to current 'pen position'
+#    (negative value can be thought of as 'hard' kerning, but is used at the beginning of line too!)'
+# T: top offset of the rectangle when placing it relative to current 'pen position'
+#    (the 'pen' is expected to be at the level of topmost pixel of highest glyph)
+# A: advance of the 'pen' for rendering of the following glyph
+#NUM, P_x, P_y,  W,  H,  L,  T,  A     # char
+$032,  71, 104,  0,  0,  0, 17,  6     # ' '
+$033, 125,   1,  3, 14,  2,  3,  7     # '!'
+$034,  21, 104,  6,  4,  1,  4,  8     # '"'
+$035,  27,  21, 11, 14,  1,  3, 12     # '#'
+$036,  13,   1, 10, 18,  1,  1, 12     # '$'
+$037,   1,  37, 13, 13,  0,  4, 13     # '%'
+$038,  15,  37, 11, 13,  1,  4, 13     # '&'
+$039,  28, 104,  3,  4,  1,  4,  5     # '''
+$040,   1,   1,  5, 19,  2,  3,  8     # '('
+$041,   7,   1,  5, 19,  2,  3,  7     # ')'
+$042, 104,  93,  9,  8,  0,  3,  9     # '*'
+$043, 114,  93,  9,  8,  2,  7, 12     # '+'
+$044, 124,  93,  4,  6,  1, 14,  7     # ','
+$045,  52, 104,  5,  2,  1, 11,  7     # '-'
+$046,  32, 104,  3,  3,  2, 14,  7     # '.'
+$047,  27,  37,  8, 13,  0,  4,  8     # '/'
+$048, 118,  21, 10, 13,  1,  4, 12     # '0'
+$049,  36,  37,  6, 13,  2,  4, 11     # '1'
+$050,  43,  37, 10, 13,  0,  4, 11     # '2'
+$051,  54,  37, 10, 13,  0,  4, 12     # '3'
+$052,  65,  37, 10, 13,  1,  4, 12     # '4'
+$053,  76,  37,  9, 13,  1,  4, 11     # '5'
+$054,  39,  21,  9, 14,  1,  3, 11     # '6'
+$055,  86,  37, 10, 13,  1,  4, 11     # '7'
+$056,  97,  37,  9, 13,  1,  4, 11     # '8'
+$057,  49,  21,  9, 14,  1,  4, 11     # '9'
+$058, 125,  65,  3, 10,  2,  7,  7     # ':'
+$059, 107,  37,  4, 13,  1,  7,  7     # ';'
+$060,  67,  79,  8, 10,  2,  6, 12     # '<'
+$061,   1, 104,  9,  6,  2,  8, 12     # '='
+$062,  76,  79,  8, 10,  3,  6, 12     # '>'
+$063, 112,  37,  8, 13,  1,  4,  9     # '?'
+$064,  59,  21, 14, 14,  1,  4, 16     # '@'
+$065,   1,  51, 13, 13,  0,  4, 12     # 'A'
+$066,  15,  51, 10, 13,  1,  4, 11     # 'B'
+$067,  26,  51, 11, 13,  1,  4, 12     # 'C'
+$068,  38,  51, 11, 13,  1,  4, 12     # 'D'
+$069,  50,  51,  9, 13,  1,  4, 11     # 'E'
+$070,  60,  51, 10, 13,  1,  4, 11     # 'F'
+$071,  71,  51, 12, 13,  1,  4, 13     # 'G'
+$072,  84,  51, 11, 13,  1,  4, 13     # 'H'
+$073,  96,  51,  3, 13,  1,  4,  5     # 'I'
+$074, 100,  51, 10, 13,  0,  4, 11     # 'J'
+$075, 111,  51, 11, 13,  1,  4, 12     # 'K'
+$076,   1,  65,  9, 13,  1,  4, 10     # 'L'
+$077,  11,  65, 15, 13,  0,  4, 15     # 'M'
+$078,  27,  65, 11, 13,  1,  4, 13     # 'N'
+$079,  39,  65, 12, 13,  1,  4, 14     # 'O'
+$080,  52,  65, 10, 13,  1,  4, 11     # 'P'
+$081,  78,   1, 14, 16,  1,  4, 14     # 'Q'
+$082,  63,  65, 11, 13,  1,  4, 11     # 'R'
+$083,  75,  65, 10, 13,  0,  4, 10     # 'S'
+$084,  86,  65, 12, 13,  0,  4, 12     # 'T'
+$085,  99,  65, 11, 13,  1,  4, 13     # 'U'
+$086, 111,  65, 13, 13,  0,  4, 12     # 'V'
+$087,   1,  79, 18, 13,  0,  4, 17     # 'W'
+$088,  20,  79, 12, 13,  0,  4, 12     # 'X'
+$089,  33,  79, 13, 13,  0,  4, 12     # 'Y'
+$090,  47,  79,  9, 13,  1,  4, 11     # 'Z'
+$091,  24,   1,  5, 18,  1,  3,  7     # '['
+$092,  57,  79,  9, 13, -1,  4,  7     # '\'
+$093,  30,   1,  6, 18,  1,  3,  8     # ']'
+$094,  11, 104,  9,  5,  1,  4, 11     # '^'
+$095,  58, 104, 12,  2,  0, 18, 12     # '_'
+$096,  36, 104,  5,  3,  3,  3, 11     # '`'
+$097,  85,  79, 10, 10,  1,  7, 11     # 'a'
+$098,  93,   1, 10, 15,  1,  2, 11     # 'b'
+$099,  96,  79,  9, 10,  1,  7, 10     # 'c'
+$100, 104,   1, 10, 15,  1,  2, 12     # 'd'
+$101, 106,  79, 10, 10,  1,  7, 12     # 'e'
+$102,  74,  21,  8, 14,  0,  3,  7     # 'f'
+$103, 115,   1,  9, 15,  0,  6,  9     # 'g'
+$104,   1,  21,  9, 15,  1,  2, 11     # 'h'
+$105, 123,  51,  5, 13,  0,  4,  6     # 'i'
+$106,  57,   1,  6, 17,  0,  4,  8     # 'j'
+$107,  11,  21, 10, 15,  1,  2, 11     # 'k'
+$108,  22,  21,  4, 15,  2,  2,  6     # 'l'
+$109,   1,  93, 15, 10,  1,  7, 17     # 'm'
+$110,  17,  93,  9, 10,  1,  7, 11     # 'n'
+$111,  27,  93, 10, 10,  1,  7, 12     # 'o'
+$112,  83,  21, 10, 14,  1,  7, 11     # 'p'
+$113,  94,  21, 10, 14,  1,  7, 12     # 'q'
+$114,  38,  93,  8, 10,  1,  7,  8     # 'r'
+$115,  47,  93,  7, 10,  1,  7,  9     # 's'
+$116, 121,  37,  7, 13,  0,  4,  7     # 't'
+$117,  55,  93,  9, 10,  1,  7, 11     # 'u'
+$118, 117,  79, 11, 10,  0,  7, 10     # 'v'
+$119,  65,  93, 16, 10,  0,  7, 15     # 'w'
+$120,  82,  93, 11, 10,  0,  7, 11     # 'x'
+$121, 105,  21, 12, 14, -1,  7, 10     # 'y'
+$122,  94,  93,  9, 10,  1,  7, 11     # 'z'
+$123,  37,   1,  7, 18,  1,  3,  8     # '{'
+$124,  45,   1,  3, 18,  5,  3, 12     # '|'
+$125,  49,   1,  7, 18,  0,  3,  8     # '}'
+$126,  42, 104,  9,  3,  1, 10, 11     # '~'
+$193,  64,   1, 13, 17,  0,  0, 12     # '?'
+# kerning...
+kern: $032, $065, -1      # ' ' -> 'A'
+kern: $065, $032, -1      # 'A' -> ' '
+kern: $065, $084, -2      # 'A' -> 'T'
+kern: $065, $086, -1      # 'A' -> 'V'
+kern: $065, $087, -1      # 'A' -> 'W'
+kern: $065, $089, -2      # 'A' -> 'Y'
+kern: $070, $044, -2      # 'F' -> ','
+kern: $070, $046, -2      # 'F' -> '.'
+kern: $070, $065, -1      # 'F' -> 'A'
+kern: $070, $097, -1      # 'F' -> 'a'
+kern: $070, $101, -1      # 'F' -> 'e'
+kern: $070, $111, -1      # 'F' -> 'o'
+kern: $070, $117, -1      # 'F' -> 'u'
+kern: $076, $032, -1      # 'L' -> ' '
+kern: $076, $084, -1      # 'L' -> 'T'
+kern: $076, $086, -1      # 'L' -> 'V'
+kern: $076, $087, -1      # 'L' -> 'W'
+kern: $076, $089, -1      # 'L' -> 'Y'
+kern: $076, $121, -1      # 'L' -> 'y'
+kern: $080, $044, -3      # 'P' -> ','
+kern: $080, $046, -3      # 'P' -> '.'
+kern: $080, $065, -1      # 'P' -> 'A'
+kern: $080, $097, -1      # 'P' -> 'a'
+kern: $080, $101, -1      # 'P' -> 'e'
+kern: $080, $111, -1      # 'P' -> 'o'
+kern: $082, $084, -1      # 'R' -> 'T'
+kern: $082, $086, -1      # 'R' -> 'V'
+kern: $082, $087, -1      # 'R' -> 'W'
+kern: $082, $089, -1      # 'R' -> 'Y'
+kern: $084, $044, -2      # 'T' -> ','
+kern: $084, $045, -2      # 'T' -> '-'
+kern: $084, $046, -2      # 'T' -> '.'
+kern: $084, $058, -2      # 'T' -> ':'
+kern: $084, $059, -2      # 'T' -> ';'
+kern: $084, $065, -2      # 'T' -> 'A'
+kern: $084, $079, -1      # 'T' -> 'O'
+kern: $084, $097, -2      # 'T' -> 'a'
+kern: $084, $099, -2      # 'T' -> 'c'
+kern: $084, $101, -2      # 'T' -> 'e'
+kern: $084, $105, -1      # 'T' -> 'i'
+kern: $084, $111, -3      # 'T' -> 'o'
+kern: $084, $114, -2      # 'T' -> 'r'
+kern: $084, $115, -2      # 'T' -> 's'
+kern: $084, $117, -2      # 'T' -> 'u'
+kern: $084, $119, -2      # 'T' -> 'w'
+kern: $084, $121, -1      # 'T' -> 'y'
+kern: $086, $044, -2      # 'V' -> ','
+kern: $086, $045, -1      # 'V' -> '-'
+kern: $086, $046, -2      # 'V' -> '.'
+kern: $086, $058, -1      # 'V' -> ':'
+kern: $086, $059, -1      # 'V' -> ';'
+kern: $086, $065, -1      # 'V' -> 'A'
+kern: $086, $097, -1      # 'V' -> 'a'
+kern: $086, $101, -1      # 'V' -> 'e'
+kern: $086, $111, -1      # 'V' -> 'o'
+kern: $086, $114, -1      # 'V' -> 'r'
+kern: $086, $117, -1      # 'V' -> 'u'
+kern: $086, $121, -1      # 'V' -> 'y'
+kern: $087, $044, -2      # 'W' -> ','
+kern: $087, $046, -2      # 'W' -> '.'
+kern: $087, $065, -1      # 'W' -> 'A'
+kern: $087, $097, -1      # 'W' -> 'a'
+kern: $089, $044, -3      # 'Y' -> ','
+kern: $089, $045, -2      # 'Y' -> '-'
+kern: $089, $046, -3      # 'Y' -> '.'
+kern: $089, $058, -1      # 'Y' -> ':'
+kern: $089, $059, -1      # 'Y' -> ';'
+kern: $089, $065, -2      # 'Y' -> 'A'
+kern: $089, $097, -1      # 'Y' -> 'a'
+kern: $089, $101, -2      # 'Y' -> 'e'
+kern: $089, $105, -1      # 'Y' -> 'i'
+kern: $089, $111, -2      # 'Y' -> 'o'
+kern: $089, $112, -1      # 'Y' -> 'p'
+kern: $089, $113, -2      # 'Y' -> 'q'
+kern: $089, $117, -1      # 'Y' -> 'u'
+kern: $089, $118, -1      # 'Y' -> 'v'
+kern: $107, $097, -1      # 'k' -> 'a'
+kern: $114, $044, -2      # 'r' -> ','
+kern: $114, $046, -2      # 'r' -> '.'
+kern: $114, $097, -1      # 'r' -> 'a'
+kern: $118, $044, -3      # 'v' -> ','
+kern: $118, $046, -3      # 'v' -> '.'
+kern: $118, $105,  1      # 'v' -> 'i'
+kern: $119, $044, -2      # 'w' -> ','
+kern: $119, $046, -2      # 'w' -> '.'
+kern: $121, $044, -2      # 'y' -> ','
+kern: $121, $046, -2      # 'y' -> '.'
+
+----- font\caps_1024.font -----
+Dimensione: 8940 byte
+# SCS Font
+# Max width: 20
+# Max advance: 19
+# Typical height 'above the line': 17 (height of letter 'M')
+# Max pixels 'above the line': 23
+# Max pixels 'below the line': 6
+vert_span:29  # max difference between lowest and highest pixel in any two glyphs
+line_spacing:2  # suggested number of pixels to put between lines
+image:/font/caps_1024.mat
+# P_x: starting column of glyph rectangle in the font bitmap
+# P_y: starting row of glyph rectangle in the font bitmap
+# W: width of the glyph rectangle
+# H: height of the glyph rectangle
+# L: left offset of the rectangle when placing it relative to current 'pen position'
+#    (negative value can be thought of as 'hard' kerning, but is used at the beginning of line too!)'
+# T: top offset of the rectangle when placing it relative to current 'pen position'
+#    (the 'pen' is expected to be at the level of topmost pixel of highest glyph)
+# A: advance of the 'pen' for rendering of the following glyph
+#NUM, P_x, P_y,  W,  H,  L,  T,  A     # char
+$032, 127,  83,  0,  0,  0, 23,  7     # ' '
+$033, 124,   1,  4, 18,  2,  5,  8     # '!'
+$034, 121,  46,  7,  5,  1,  6,  9     # '"'
+$035,  53,  26, 12, 18,  1,  5, 13     # '#'
+$036,  13,   1, 11, 23,  1,  3, 14     # '$'
+$037,  27,  46, 14, 17,  0,  6, 15     # '%'
+$038,  42,  46, 13, 17,  1,  6, 15     # '&'
+$039,   1, 151,  3,  5,  1,  6,  5     # '''
+$040,   1,   1,  5, 24,  2,  5,  8     # '('
+$041,   7,   1,  5, 24,  2,  5,  8     # ')'
+$042,  89, 137,  9, 10,  0,  5,  9     # '*'
+$043,  78, 137, 10, 11,  2, 10, 13     # '+'
+$044,  99, 137,  5,  8,  1, 20,  8     # ','
+$045, 122,  26,  6,  3,  1, 14,  8     # '-'
+$046,   5, 151,  4,  4,  2, 19,  8     # '.'
+$047,  56,  46,  9, 17,  0,  6,  9     # '/'
+$048,  66,  46, 11, 17,  1,  6, 13     # '0'
+$049,  78,  46,  7, 17,  2,  6, 13     # '1'
+$050,  86,  46, 11, 17,  1,  6, 13     # '2'
+$051,  98,  46, 10, 17,  1,  6, 13     # '3'
+$052, 109,  46, 11, 17,  1,  6, 13     # '4'
+$053,   1,  65, 10, 17,  1,  6, 12     # '5'
+$054, 101,   1, 10, 19,  1,  4, 12     # '6'
+$055,  12,  65, 11, 17,  2,  6, 14     # '7'
+$056,  24,  65, 10, 17,  1,  6, 12     # '8'
+$057,  66,  26, 10, 18,  1,  6, 12     # '9'
+$058,  28, 119,  4, 13,  2, 10,  8     # ':'
+$059,  77,  26,  5, 18,  1, 10,  8     # ';'
+$060,  58, 137,  9, 12,  2,  9, 13     # '<'
+$061, 105, 137, 10,  8,  2, 11, 13     # '='
+$062,  68, 137,  9, 12,  3,  9, 13     # '>'
+$063,  35,  65,  8, 17,  1,  6, 10     # '?'
+$064,  83,  26, 16, 18,  1,  7, 17     # '@'
+$065,  44,  65, 14, 17,  0,  6, 14     # 'A'
+$066,  59,  65, 11, 17,  2,  6, 14     # 'B'
+$067,  71,  65, 12, 17,  1,  6, 13     # 'C'
+$068,  84,  65, 12, 17,  2,  6, 15     # 'D'
+$069,  97,  65, 10, 17,  2,  6, 13     # 'E'
+$070, 108,  65, 11, 17,  2,  6, 13     # 'F'
+$071,   1,  83, 13, 17,  1,  6, 15     # 'G'
+$072,  15,  83, 12, 17,  2,  6, 15     # 'H'
+$073,  28,  83,  3, 17,  2,  6,  6     # 'I'
+$074,  32,  83, 11, 17, -1,  6, 11     # 'J'
+$075,  44,  83, 13, 17,  2,  6, 14     # 'K'
+$076,  58,  83, 10, 17,  2,  6, 13     # 'L'
+$077,  69,  83, 17, 17,  0,  6, 16     # 'M'
+$078,  87,  83, 12, 17,  2,  6, 15     # 'N'
+$079, 100,  83, 14, 17,  1,  6, 16     # 'O'
+$080, 115,  83, 11, 17,  2,  6, 14     # 'P'
+$081,  84,   1, 16, 20,  1,  6, 16     # 'Q'
+$082,   1, 101, 12, 17,  2,  6, 13     # 'R'
+$083,  14, 101, 11, 17,  0,  6, 12     # 'S'
+$084,  26, 101, 13, 17,  0,  6, 13     # 'T'
+$085,  40, 101, 12, 17,  2,  6, 15     # 'U'
+$086,  53, 101, 14, 17,  0,  6, 14     # 'V'
+$087,  68, 101, 20, 17,  0,  6, 19     # 'W'
+$088,  89, 101, 14, 17,  0,  6, 13     # 'X'
+$089, 104, 101, 15, 17, -1,  6, 13     # 'Y'
+$090,   1, 119, 10, 17,  1,  6, 12     # 'Z'
+$091,  25,   1,  6, 23,  2,  5,  9     # '['
+$092,  12, 119,  9, 17, -1,  6,  8     # '\'
+$093,  32,   1,  6, 23,  1,  5,  8     # ']'
+$094, 116, 137,  9,  7,  2,  6, 13     # '^'
+$095,  21, 151, 13,  3,  0, 24, 13     # '_'
+$096,  35, 151,  6,  3,  3,  5, 13     # '`'
+$097,  33, 119, 11, 13,  1, 10, 12     # 'a'
+$098, 112,   1, 11, 19,  1,  4, 13     # 'b'
+$099,  45, 119, 10, 13,  1, 10, 12     # 'c'
+$100,   1,  26, 11, 19,  1,  4, 13     # 'd'
+$101,  56, 119, 12, 13,  1, 10, 13     # 'e'
+$102, 100,  26,  9, 18,  0,  5,  8     # 'f'
+$103,  13,  26, 10, 19,  1,  9, 11     # 'g'
+$104,  24,  26, 10, 19,  1,  4, 12     # 'h'
+$105,  22, 119,  5, 17,  0,  6,  6     # 'i'
+$106,  76,   1,  7, 22, -1,  6,  8     # 'j'
+$107,  35,  26, 11, 19,  1,  4, 12     # 'k'
+$108,  47,  26,  5, 19,  2,  4,  7     # 'l'
+$109,  69, 119, 16, 13,  1, 10, 18     # 'm'
+$110,  86, 119, 10, 13,  1, 10, 12     # 'n'
+$111,  97, 119, 11, 13,  1, 10, 13     # 'o'
+$112, 110,  26, 11, 18,  1, 10, 13     # 'p'
+$113,   1,  46, 11, 18,  1, 10, 13     # 'q'
+$114, 120, 101,  8, 13,  1, 10,  9     # 'r'
+$115, 109, 119,  8, 13,  1, 10, 10     # 's'
+$116, 120,  65,  8, 17,  1,  6,  9     # 't'
+$117, 118, 119, 10, 13,  1, 10, 12     # 'u'
+$118,   1, 137, 12, 13,  0, 10, 12     # 'v'
+$119,  14, 137, 18, 13,  0, 10, 17     # 'w'
+$120,  33, 137, 13, 13,  0, 10, 12     # 'x'
+$121,  13,  46, 13, 18, -1, 10, 11     # 'y'
+$122,  47, 137, 10, 13,  1, 10, 12     # 'z'
+$123,  39,   1,  8, 23,  1,  5,  9     # '{'
+$124,  48,   1,  3, 23,  5,  5, 13     # '|'
+$125,  52,   1,  8, 23,  1,  5, 10     # '}'
+$126,  10, 151, 10,  4,  1, 13, 13     # '~'
+$193,  61,   1, 14, 23,  0,  0, 14     # '?'
+# kerning...
+kern: $032, $065, -1      # ' ' -> 'A'
+kern: $065, $032, -1      # 'A' -> ' '
+kern: $065, $084, -2      # 'A' -> 'T'
+kern: $065, $086, -2      # 'A' -> 'V'
+kern: $065, $087, -1      # 'A' -> 'W'
+kern: $065, $089, -2      # 'A' -> 'Y'
+kern: $070, $044, -2      # 'F' -> ','
+kern: $070, $046, -2      # 'F' -> '.'
+kern: $070, $065, -1      # 'F' -> 'A'
+kern: $070, $097, -1      # 'F' -> 'a'
+kern: $070, $101, -1      # 'F' -> 'e'
+kern: $070, $111, -1      # 'F' -> 'o'
+kern: $070, $117, -1      # 'F' -> 'u'
+kern: $076, $032, -1      # 'L' -> ' '
+kern: $076, $084, -2      # 'L' -> 'T'
+kern: $076, $086, -2      # 'L' -> 'V'
+kern: $076, $087, -2      # 'L' -> 'W'
+kern: $076, $089, -2      # 'L' -> 'Y'
+kern: $076, $121, -1      # 'L' -> 'y'
+kern: $080, $044, -3      # 'P' -> ','
+kern: $080, $046, -3      # 'P' -> '.'
+kern: $080, $065, -2      # 'P' -> 'A'
+kern: $080, $097, -1      # 'P' -> 'a'
+kern: $080, $101, -1      # 'P' -> 'e'
+kern: $080, $111, -1      # 'P' -> 'o'
+kern: $082, $084, -1      # 'R' -> 'T'
+kern: $082, $086, -1      # 'R' -> 'V'
+kern: $082, $087, -1      # 'R' -> 'W'
+kern: $082, $089, -1      # 'R' -> 'Y'
+kern: $084, $044, -2      # 'T' -> ','
+kern: $084, $045, -2      # 'T' -> '-'
+kern: $084, $046, -2      # 'T' -> '.'
+kern: $084, $058, -2      # 'T' -> ':'
+kern: $084, $059, -2      # 'T' -> ';'
+kern: $084, $065, -2      # 'T' -> 'A'
+kern: $084, $079, -1      # 'T' -> 'O'
+kern: $084, $097, -2      # 'T' -> 'a'
+kern: $084, $099, -2      # 'T' -> 'c'
+kern: $084, $101, -2      # 'T' -> 'e'
+kern: $084, $105, -1      # 'T' -> 'i'
+kern: $084, $111, -3      # 'T' -> 'o'
+kern: $084, $114, -2      # 'T' -> 'r'
+kern: $084, $115, -2      # 'T' -> 's'
+kern: $084, $117, -2      # 'T' -> 'u'
+kern: $084, $119, -2      # 'T' -> 'w'
+kern: $084, $121, -2      # 'T' -> 'y'
+kern: $086, $044, -2      # 'V' -> ','
+kern: $086, $045, -1      # 'V' -> '-'
+kern: $086, $046, -2      # 'V' -> '.'
+kern: $086, $058, -1      # 'V' -> ':'
+kern: $086, $059, -1      # 'V' -> ';'
+kern: $086, $065, -2      # 'V' -> 'A'
+kern: $086, $097, -2      # 'V' -> 'a'
+kern: $086, $101, -1      # 'V' -> 'e'
+kern: $086, $111, -1      # 'V' -> 'o'
+kern: $086, $114, -1      # 'V' -> 'r'
+kern: $086, $117, -1      # 'V' -> 'u'
+kern: $086, $121, -1      # 'V' -> 'y'
+kern: $087, $044, -2      # 'W' -> ','
+kern: $087, $046, -2      # 'W' -> '.'
+kern: $087, $065, -1      # 'W' -> 'A'
+kern: $087, $097, -1      # 'W' -> 'a'
+kern: $089, $044, -3      # 'Y' -> ','
+kern: $089, $045, -2      # 'Y' -> '-'
+kern: $089, $046, -3      # 'Y' -> '.'
+kern: $089, $058, -1      # 'Y' -> ':'
+kern: $089, $059, -1      # 'Y' -> ';'
+kern: $089, $065, -2      # 'Y' -> 'A'
+kern: $089, $097, -2      # 'Y' -> 'a'
+kern: $089, $101, -2      # 'Y' -> 'e'
+kern: $089, $105, -1      # 'Y' -> 'i'
+kern: $089, $111, -2      # 'Y' -> 'o'
+kern: $089, $112, -2      # 'Y' -> 'p'
+kern: $089, $113, -2      # 'Y' -> 'q'
+kern: $089, $117, -1      # 'Y' -> 'u'
+kern: $089, $118, -1      # 'Y' -> 'v'
+kern: $107, $097, -1      # 'k' -> 'a'
+kern: $114, $044, -2      # 'r' -> ','
+kern: $114, $046, -3      # 'r' -> '.'
+kern: $114, $097, -1      # 'r' -> 'a'
+kern: $118, $044, -3      # 'v' -> ','
+kern: $118, $046, -3      # 'v' -> '.'
+kern: $118, $105,  1      # 'v' -> 'i'
+kern: $119, $044, -2      # 'w' -> ','
+kern: $119, $046, -2      # 'w' -> '.'
+kern: $121, $044, -2      # 'y' -> ','
+kern: $121, $046, -2      # 'y' -> '.'
+
+----- system\font\default.font -----
+Dimensione: 4660 byte
+vert_span:9  
+# max difference between lowest and highest pixel in any two glyphs
+line_spacing:0  # suggested number of pixels to put between lines
+image:/system/font/default.mat
+$000,   0,   0,  8,  9,  0,  0,  8
+$001,   0,   0,  8,  9,  0,  0,  8
+$002,   0,   0,  8,  9,  0,  0,  8
+$003,   0,   0,  8,  9,  0,  0,  8
+$004,   0,   0,  8,  9,  0,  0,  8
+$005,   0,   0,  8,  9,  0,  0,  8
+$006,   0,   0,  8,  9,  0,  0,  8
+$007,   0,   0,  8,  9,  0,  0,  8
+$008,   0,   0,  8,  9,  0,  0,  8
+$009,   0,   0,  8,  9,  0,  0,  8
+$010,   0,   0,  8,  9,  0,  0,  8
+$011,   0,   0,  8,  9,  0,  0,  8
+$012,   0,   0,  8,  9,  0,  0,  8
+$013,   0,   0,  8,  9,  0,  0,  8
+$014,   0,   0,  8,  9,  0,  0,  8
+$015,   0,   0,  8,  9,  0,  0,  8
+$016,   0,   0,  8,  9,  0,  0,  8
+$017,   0,   0,  8,  9,  0,  0,  8
+$018,   0,   0,  8,  9,  0,  0,  8
+$019,   0,   0,  8,  9,  0,  0,  8
+$020,   0,   0,  8,  9,  0,  0,  8
+$021,   0,   0,  8,  9,  0,  0,  8
+$022,   0,   0,  8,  9,  0,  0,  8
+$023,   0,   0,  8,  9,  0,  0,  8
+$024,   0,   0,  8,  9,  0,  0,  8
+$025,   0,   0,  8,  9,  0,  0,  8
+$026,   0,   0,  8,  9,  0,  0,  8
+$027,   0,   0,  8,  9,  0,  0,  8
+$028,   0,   0,  8,  9,  0,  0,  8
+$029,   0,   0,  8,  9,  0,  0,  8
+$030,   0,   0,  8,  9,  0,  0,  8
+$031,   0,   0,  8,  9,  0,  0,  8
+$032,   0,   0,  8,  9,  0,  0,  8
+$033,   8,   0,  8,  9,  0,  0,  8
+$034,  16,   0,  8,  9,  0,  0,  8
+$035,  24,   0,  8,  9,  0,  0,  8
+$036,  32,   0,  8,  9,  0,  0,  8
+$037,  40,   0,  8,  9,  0,  0,  8
+$038,  48,   0,  8,  9,  0,  0,  8
+$039,  56,   0,  8,  9,  0,  0,  8
+$040,  64,   0,  8,  9,  0,  0,  8
+$041,  72,   0,  8,  9,  0,  0,  8
+$042,  80,   0,  8,  9,  0,  0,  8
+$043,  88,   0,  8,  9,  0,  0,  8
+$044,  96,   0,  8,  9,  0,  0,  8
+$045, 104,   0,  8,  9,  0,  0,  8
+$046, 112,   0,  8,  9,  0,  0,  8
+$047, 120,   0,  8,  9,  0,  0,  8
+$048,   0,   9,  8,  9,  0,  0,  8
+$049,   8,   9,  8,  9,  0,  0,  8
+$050,  16,   9,  8,  9,  0,  0,  8
+$051,  24,   9,  8,  9,  0,  0,  8
+$052,  32,   9,  8,  9,  0,  0,  8
+$053,  40,   9,  8,  9,  0,  0,  8
+$054,  48,   9,  8,  9,  0,  0,  8
+$055,  56,   9,  8,  9,  0,  0,  8
+$056,  64,   9,  8,  9,  0,  0,  8
+$057,  72,   9,  8,  9,  0,  0,  8
+$058,  80,   9,  8,  9,  0,  0,  8
+$059,  88,   9,  8,  9,  0,  0,  8
+$060,  96,   9,  8,  9,  0,  0,  8
+$061, 104,   9,  8,  9,  0,  0,  8
+$062, 112,   9,  8,  9,  0,  0,  8
+$063, 120,   9,  8,  9,  0,  0,  8
+$064,   0,  18,  8,  9,  0,  0,  8
+$065,   8,  18,  8,  9,  0,  0,  8
+$066,  16,  18,  8,  9,  0,  0,  8
+$067,  24,  18,  8,  9,  0,  0,  8
+$068,  32,  18,  8,  9,  0,  0,  8
+$069,  40,  18,  8,  9,  0,  0,  8
+$070,  48,  18,  8,  9,  0,  0,  8
+$071,  56,  18,  8,  9,  0,  0,  8
+$072,  64,  18,  8,  9,  0,  0,  8
+$073,  72,  18,  8,  9,  0,  0,  8
+$074,  80,  18,  8,  9,  0,  0,  8
+$075,  88,  18,  8,  9,  0,  0,  8
+$076,  96,  18,  8,  9,  0,  0,  8
+$077, 104,  18,  8,  9,  0,  0,  8
+$078, 112,  18,  8,  9,  0,  0,  8
+$079, 120,  18,  8,  9,  0,  0,  8
+$080,   0,  27,  8,  9,  0,  0,  8
+$081,   8,  27,  8,  9,  0,  0,  8
+$082,  16,  27,  8,  9,  0,  0,  8
+$083,  24,  27,  8,  9,  0,  0,  8
+$084,  32,  27,  8,  9,  0,  0,  8
+$085,  40,  27,  8,  9,  0,  0,  8
+$086,  48,  27,  8,  9,  0,  0,  8
+$087,  56,  27,  8,  9,  0,  0,  8
+$088,  64,  27,  8,  9,  0,  0,  8
+$089,  72,  27,  8,  9,  0,  0,  8
+$090,  80,  27,  8,  9,  0,  0,  8
+$091,  88,  27,  8,  9,  0,  0,  8
+$092,  96,  27,  8,  9,  0,  0,  8
+$093, 104,  27,  8,  9,  0,  0,  8
+$094, 112,  27,  8,  9,  0,  0,  8
+$095, 120,  27,  8,  9,  0,  0,  8
+$096,   0,  36,  8,  9,  0,  0,  8
+$097,   8,  36,  8,  9,  0,  0,  8
+$098,  16,  36,  8,  9,  0,  0,  8
+$099,  24,  36,  8,  9,  0,  0,  8
+$100,  32,  36,  8,  9,  0,  0,  8
+$101,  40,  36,  8,  9,  0,  0,  8
+$102,  48,  36,  8,  9,  0,  0,  8
+$103,  56,  36,  8,  9,  0,  0,  8
+$104,  64,  36,  8,  9,  0,  0,  8
+$105,  72,  36,  8,  9,  0,  0,  8
+$106,  80,  36,  8,  9,  0,  0,  8
+$107,  88,  36,  8,  9,  0,  0,  8
+$108,  96,  36,  8,  9,  0,  0,  8
+$109, 104,  36,  8,  9,  0,  0,  8
+$110, 112,  36,  8,  9,  0,  0,  8
+$111, 120,  36,  8,  9,  0,  0,  8
+$112,   0,  45,  8,  9,  0,  0,  8
+$113,   8,  45,  8,  9,  0,  0,  8
+$114,  16,  45,  8,  9,  0,  0,  8
+$115,  24,  45,  8,  9,  0,  0,  8
+$116,  32,  45,  8,  9,  0,  0,  8
+$117,  40,  45,  8,  9,  0,  0,  8
+$118,  48,  45,  8,  9,  0,  0,  8
+$119,  56,  45,  8,  9,  0,  0,  8
+$120,  64,  45,  8,  9,  0,  0,  8
+$121,  72,  45,  8,  9,  0,  0,  8
+$122,  80,  45,  8,  9,  0,  0,  8
+$123,  88,  45,  8,  9,  0,  0,  8
+$124,  96,  45,  8,  9,  0,  0,  8
+$125, 104,  45,  8,  9,  0,  0,  8
+$126, 112,  45,  8,  9,  0,  0,  8
+$127, 120,  45,  8,  9,  0,  0,  8
+
+========== FINE ANALISI ==========
+Nessun archivio originale o file di gioco modificato.
